@@ -1,0 +1,207 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 3 new sharp-money sides",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 10:41am CT",
+   "sections": [
+    {
+     "heading": "NBA - 4:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Magic at Wizards",
+       "time": "4:10pm CT",
+       "tag": {
+        "t": "EDGE - WIZARDS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Wizards ML +150",
+       "price": "+150",
+       "for": {
+        "team": "WIZARDS",
+        "rows": [
+         {
+          "team": "Wizards",
+          "wallet": "CFOTL #d6ca9b",
+          "wid": "d6ca9b",
+          "market": "ML +150",
+          "mk": "ML",
+          "record": "14-9",
+          "roi": 58,
+          "dollars": 3743,
+          "note": "1.9x usual, L10 5-5",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Wizards",
+          "wallet": "suntori #a0cff6",
+          "wid": "a0cff6",
+          "market": "SPREAD +4.5 -114",
+          "mk": "SPREAD",
+          "record": "121-84",
+          "roi": 27.2,
+          "dollars": 992,
+          "note": "1.3x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Wizards",
+          "wallet": "F #955c26",
+          "wid": "955c26",
+          "market": "SPREAD +2.5 +118",
+          "mk": "SPREAD",
+          "record": "40-34",
+          "roi": 4,
+          "dollars": 585,
+          "note": "0.2x usual, L10 4-6",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "WIZARDS",
+         "dollars": 5320,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 9,
+       "callout": {
+        "plain": "Quality wallet 14-9 (+58% ROI) on WIZARDS - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "NEW $1.6K on Wizards - kickoff in 5h 4m - SITE LOCK: Wizards ML 1u (wallet money behind it)"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 8:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Nevada at UNLV",
+       "time": "8:00pm CT",
+       "tag": {
+        "t": "EDGE - UNLV",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "UNLV -3.5 -113",
+       "price": "-113",
+       "for": {
+        "team": "UNLV",
+        "rows": [
+         {
+          "team": "UNLV",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "SPREAD -3.5 -113",
+          "mk": "SPREAD",
+          "record": "9-5",
+          "roi": 29,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "UNLV",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 6,
+       "callout": {
+        "plain": "Quality wallet 9-5 (+29% ROI) on UNLV - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "NEW $1K on UNLV -3.5 - kickoff in 8h 54m"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 11:30AM CT",
+     "picks": [
+      {
+       "eyebrow": "Illinois at Northwestern",
+       "time": "11:30am CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - Over",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Total 49.5",
+       "price": null,
+       "for": {
+        "team": "Over",
+        "rows": [
+         {
+          "team": "Over",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "OVER 49.5 +122",
+          "mk": "TOTAL",
+          "record": "12-8",
+          "roi": 11.4,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Over",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "NEW $1K on Over 49.5 - kickoff in 24 min"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
