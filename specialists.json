@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "scannedAt": "2026-11-28T16:16:40.983Z",
+ "scannedAt": "2026-11-28T16:28:59.801Z",
  "sports": {
   "NFL": [
    {
@@ -153,9 +153,9 @@
       "pick": "Knicks",
       "line": null,
       "price": "-237",
-      "dollars": 1086,
+      "dollars": 1135,
       "vsUsual": 0.7,
-      "vsUsualAll": 7.3
+      "vsUsualAll": 7.7
      },
      {
       "matchup": "Clippers at Warriors",
@@ -210,6 +210,16 @@
       "vsUsualAll": 0.2
      },
      {
+      "matchup": "Magic at Wizards",
+      "market": "SPREAD",
+      "pick": "Wizards +4.5",
+      "line": 4.5,
+      "price": "-114",
+      "dollars": 992,
+      "vsUsual": 1.3,
+      "vsUsualAll": 0.3
+     },
+     {
       "matchup": "Celtics at Spurs",
       "market": "ML",
       "pick": "Spurs",
@@ -236,7 +246,7 @@
       "pick": "Wizards",
       "line": null,
       "price": "+150",
-      "dollars": 3483,
+      "dollars": 3518,
       "vsUsual": 1.8,
       "vsUsualAll": 2.5
      }
@@ -265,6 +275,27 @@
    }
   ],
   "NHL": [
+   {
+    "id": "69f882",
+    "gap": 15.4,
+    "overall": "973-881",
+    "sport": "19-9",
+    "returnPct": 29.5,
+    "last10": "6-4",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Capitals at Blues",
+      "market": "ML",
+      "pick": "Capitals",
+      "line": null,
+      "price": "-113",
+      "dollars": 667,
+      "vsUsual": 2.5,
+      "vsUsualAll": 0.6
+     }
+    ]
+   },
    {
     "id": "2f2a9e",
     "gap": 8.7,
@@ -295,6 +326,16 @@
     "last10": "2-8",
     "bettingBig": false,
     "tonight": [
+     {
+      "matchup": "Maple Leafs at Penguins",
+      "market": "ML",
+      "pick": "Penguins",
+      "line": null,
+      "price": "-121",
+      "dollars": 1380,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.4
+     },
      {
       "matchup": "Predators at Red Wings",
       "market": "SPREAD",
@@ -366,7 +407,7 @@
       "pick": "Penn State -7.5",
       "line": -7.5,
       "price": "-100",
-      "dollars": 11647,
+      "dollars": 11649,
       "vsUsual": 1.2,
       "vsUsualAll": 2.5
      }
@@ -523,6 +564,16 @@
       "vsUsualAll": 1.7
      },
      {
+      "matchup": "UConn at Wyoming",
+      "market": "SPREAD",
+      "pick": "Wyoming +4.5",
+      "line": 4.5,
+      "price": "-117",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
       "matchup": "Central Michigan at Ball State",
       "market": "TOTAL",
       "pick": "Over 49.5",
@@ -543,11 +594,11 @@
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "UConn at Wyoming",
-      "market": "SPREAD",
-      "pick": "Wyoming +4.5",
-      "line": 4.5,
-      "price": "-117",
+      "matchup": "Tulane at South Florida",
+      "market": "TOTAL",
+      "pick": "Under 43.5",
+      "line": 43.5,
+      "price": "+117",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
@@ -653,14 +704,14 @@
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "Tulane at South Florida",
-      "market": "TOTAL",
-      "pick": "Under 43.5",
-      "line": 43.5,
-      "price": "+117",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
+      "matchup": "Cincinnati at BYU",
+      "market": "SPREAD",
+      "pick": "Cincinnati +16.5",
+      "line": 16.5,
+      "price": "+113",
+      "dollars": 540,
+      "vsUsual": 0.6,
+      "vsUsualAll": 0.9
      },
      {
       "matchup": "Michigan State at Rutgers",
@@ -797,6 +848,16 @@
       "dollars": 910,
       "vsUsual": 1.8,
       "vsUsualAll": 2
+     },
+     {
+      "matchup": "Prairie View A&M Panthers at Iowa Hawkeyes",
+      "market": "ML",
+      "pick": "Iowa Hawkeyes",
+      "line": null,
+      "price": "-3233",
+      "dollars": 787,
+      "vsUsual": 1.5,
+      "vsUsualAll": 1.7
      },
      {
       "matchup": "Stonehill Skyhawks at Notre Dame Fighting Irish",
