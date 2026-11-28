@@ -1,0 +1,137 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 2 new sharp-money sides",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 1:30pm CT",
+   "sections": [
+    {
+     "heading": "CFB - 3:15PM CT",
+     "picks": [
+      {
+       "eyebrow": "Michigan State at Rutgers",
+       "time": "3:15pm CT",
+       "tag": {
+        "t": "EDGE - MICHIGAN STATE",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Michigan State ML -122",
+       "price": "-122",
+       "for": {
+        "team": "MICHIGAN STATE",
+        "rows": [
+         {
+          "team": "Michigan State",
+          "wallet": "ic4cream #bc44b0",
+          "wid": "bc44b0",
+          "market": "ML -122",
+          "mk": "ML",
+          "record": "12-8",
+          "roi": 36,
+          "dollars": 3735,
+          "note": "0.9x usual, L10 5-5",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB ML · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "MICHIGAN STATE",
+         "dollars": 3735,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 8,
+       "callout": {
+        "plain": "Quality wallet 12-8 (+36% ROI) on MICHIGAN STATE - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "AGAINST OUR POSTED PLAY: Rutgers ML (1:27pm slate) - NEW $3.7K on Michigan State - kickoff in 89 min"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 2:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Virginia at Virginia Tech",
+       "time": "2:00pm CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - VIRGINIA",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Virginia",
+       "price": null,
+       "for": {
+        "team": "VIRGINIA",
+        "rows": [
+         {
+          "team": "Virginia",
+          "wallet": "C #487b8b",
+          "wid": "487b8b",
+          "market": "SPREAD +3.5 -165",
+          "mk": "SPREAD",
+          "record": "54-39",
+          "roi": 12,
+          "dollars": 1246,
+          "note": "2.1x usual, L10 5-5",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         },
+         {
+          "team": "Virginia",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "ML -122",
+          "mk": "ML",
+          "record": "2-3",
+          "roi": -30.5,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "CFB ML · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "VIRGINIA",
+         "dollars": 2246,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "NEW $1.2K on Virginia +3.5 - kickoff in 14 min - SITE LOCK: Virginia +2.5 2u (wallet money behind it) | SITE LOCK: Virginia ML 2u (wallet money behind it)"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
