@@ -1,0 +1,144 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 4:53pm CT",
+   "sections": [
+    {
+     "heading": "NBA - 5:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Nets at Hornets",
+       "time": "5:10pm CT",
+       "tag": {
+        "t": "EDGE - Under",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Under TOTAL",
+       "price": null,
+       "for": {
+        "team": "Under",
+        "rows": [
+         {
+          "team": "Under",
+          "wallet": "P #e54fcb",
+          "wid": "e54fcb",
+          "market": "UNDER",
+          "mk": "TOTAL",
+          "record": "20-8",
+          "roi": 45.4,
+          "dollars": 20198,
+          "note": "0.9x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA TOTAL · all-time record"
+         },
+         {
+          "team": "Under",
+          "wallet": "J #2d86c2",
+          "wid": "2d86c2",
+          "market": "UNDER -100",
+          "mk": "TOTAL",
+          "record": "3-0",
+          "roi": 101.2,
+          "dollars": 7194,
+          "note": "1.1x usual, only 3 bets here",
+          "status": {
+           "t": "THIN - 3 bets here",
+           "c": "grey"
+          },
+          "recLabel": "NBA TOTAL · all-time record"
+         },
+         {
+          "team": "Under",
+          "wallet": "N #caca29",
+          "wid": "caca29",
+          "market": "UNDER +104",
+          "mk": "TOTAL",
+          "record": "11-10",
+          "roi": 5.8,
+          "dollars": 4422,
+          "note": "1.2x usual, L10 8-2",
+          "status": {
+           "t": "HOT (last 10: 8-2)",
+           "c": "gold"
+          },
+          "recLabel": "NBA TOTAL · all-time record"
+         },
+         {
+          "team": "Under",
+          "wallet": "I #90617d",
+          "wid": "90617d",
+          "market": "UNDER -100",
+          "mk": "TOTAL",
+          "record": "22-18",
+          "roi": 11.3,
+          "dollars": 2000,
+          "note": "1.3x usual, L10 9-1",
+          "status": {
+           "t": "HOT (last 10: 9-1)",
+           "c": "gold"
+          },
+          "recLabel": "NBA TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "Over",
+        "rows": [
+         {
+          "team": "Over",
+          "wallet": "hi774c #bc35e3",
+          "wid": "bc35e3",
+          "market": "OVER 213.5 +108",
+          "mk": "TOTAL",
+          "record": "38-27",
+          "roi": 21.2,
+          "dollars": 2400,
+          "note": "0.8x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA TOTAL · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "Under",
+         "dollars": 35814,
+         "pct": 94,
+         "c": "green"
+        },
+        {
+         "team": "Over",
+         "dollars": 2400,
+         "pct": 6,
+         "c": "grey"
+        }
+       ],
+       "confidence": 8,
+       "callout": {
+        "plain": "Quality wallet 20-8 (+45% ROI) on Under - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "GREW $11K to $36K - LATE: kickoff in 4 min"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
