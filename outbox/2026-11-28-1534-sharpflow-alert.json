@@ -1,0 +1,192 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 3:09pm CT",
+   "sections": [
+    {
+     "heading": "NBA - 4:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Magic at Wizards",
+       "time": "4:10pm CT",
+       "tag": {
+        "t": "EDGE - WIZARDS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Wizards ML +150",
+       "price": "+150",
+       "for": {
+        "team": "WIZARDS",
+        "rows": [
+         {
+          "team": "Wizards",
+          "wallet": "hewhodoesit #3da1a1",
+          "wid": "3da1a1",
+          "market": "ML +156",
+          "mk": "ML",
+          "record": "13-9",
+          "roi": -2.8,
+          "dollars": 14476,
+          "note": "1.3x usual, L10 6-4",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Wizards",
+          "wallet": "CFOTL #d6ca9b",
+          "wid": "d6ca9b",
+          "market": "ML +150",
+          "mk": "ML",
+          "record": "14-9",
+          "roi": 58,
+          "dollars": 5200,
+          "note": "2.6x usual, L10 5-5",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Wizards",
+          "wallet": "G #90617d",
+          "wid": "90617d",
+          "market": "SPREAD +5.5 -104",
+          "mk": "SPREAD",
+          "record": "22-13",
+          "roi": 24.9,
+          "dollars": 2040,
+          "note": "1.3x usual, L10 9-1",
+          "status": {
+           "t": "HOT (last 10: 9-1)",
+           "c": "gold"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Wizards",
+          "wallet": "C #415b58",
+          "wid": "415b58",
+          "market": "SPREAD +5.5 +108",
+          "mk": "SPREAD",
+          "record": "4-2",
+          "roi": 59,
+          "dollars": 1440,
+          "note": "0.1x usual, L10 5-2",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "MAGIC",
+        "rows": [
+         {
+          "team": "Magic",
+          "wallet": "hewhodoesit #3da1a1",
+          "wid": "3da1a1",
+          "market": "SPREAD -3.5 -117",
+          "mk": "SPREAD",
+          "record": "8-6",
+          "roi": 57.1,
+          "dollars": 5399,
+          "note": "0.5x usual, L10 6-4 · SAME WALLET as its ML row",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Magic",
+          "wallet": "hewhodoesit #3da1a1",
+          "wid": "3da1a1",
+          "market": "ML -163",
+          "mk": "ML",
+          "record": "13-9",
+          "roi": -2.8,
+          "dollars": 2497,
+          "note": "0.2x usual, L10 6-4 · SAME WALLET as its SPREAD row",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Magic",
+          "wallet": "J #955c26",
+          "wid": "955c26",
+          "market": "SPREAD -4.5 -117",
+          "mk": "SPREAD",
+          "record": "40-34",
+          "roi": 4,
+          "dollars": 860,
+          "note": "0.3x usual, L10 4-6",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Magic",
+          "wallet": "hi774c #bc35e3",
+          "wid": "bc35e3",
+          "market": "ML -144",
+          "mk": "ML",
+          "record": "41-34",
+          "roi": 17.5,
+          "dollars": 590,
+          "note": "0.2x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA ML · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "WIZARDS",
+         "dollars": 27012,
+         "pct": 74,
+         "c": "green"
+        },
+        {
+         "team": "MAGIC",
+         "dollars": 9346,
+         "pct": 26,
+         "c": "red"
+        }
+       ],
+       "confidence": 9,
+       "callout": {
+        "plain": "Quality wallet 14-9 (+58% ROI) on WIZARDS vs a cold wallet on MAGIC - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "GREW $1.9K to $5.3K - kickoff in 35 min - SITE LOCK: Magic -6 2u (wallet money behind it) | SITE LOCK: Magic ML 2u (wallet money AGAINST it)"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
