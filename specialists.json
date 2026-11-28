@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "scannedAt": "2026-11-28T15:52:12.361Z",
+ "scannedAt": "2026-11-28T16:16:40.983Z",
  "sports": {
   "NFL": [
    {
@@ -153,7 +153,7 @@
       "pick": "Knicks",
       "line": null,
       "price": "-237",
-      "dollars": 1079,
+      "dollars": 1086,
       "vsUsual": 0.7,
       "vsUsualAll": 7.3
      },
@@ -163,9 +163,9 @@
       "pick": "Warriors",
       "line": null,
       "price": "-170",
-      "dollars": 630,
+      "dollars": 701,
       "vsUsual": 0.4,
-      "vsUsualAll": 4.3
+      "vsUsualAll": 4.7
      }
     ]
    },
@@ -236,9 +236,9 @@
       "pick": "Wizards",
       "line": null,
       "price": "+150",
-      "dollars": 2957,
-      "vsUsual": 1.5,
-      "vsUsualAll": 2.1
+      "dollars": 3483,
+      "vsUsual": 1.8,
+      "vsUsualAll": 2.5
      }
     ]
    },
@@ -366,9 +366,9 @@
       "pick": "Penn State -7.5",
       "line": -7.5,
       "price": "-100",
-      "dollars": 931,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.2
+      "dollars": 11647,
+      "vsUsual": 1.2,
+      "vsUsualAll": 2.5
      }
     ]
    },
@@ -523,10 +523,30 @@
       "vsUsualAll": 1.7
      },
      {
+      "matchup": "Central Michigan at Ball State",
+      "market": "TOTAL",
+      "pick": "Over 49.5",
+      "line": 49.5,
+      "price": "-104",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
       "matchup": "Tennessee at Vanderbilt",
       "market": "TOTAL",
       "pick": "Over 41.5",
       "line": 41.5,
+      "price": "-117",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "UConn at Wyoming",
+      "market": "SPREAD",
+      "pick": "Wyoming +4.5",
+      "line": 4.5,
       "price": "-117",
       "dollars": 1000,
       "vsUsual": 1.1,
@@ -543,16 +563,6 @@
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "UConn at Wyoming",
-      "market": "SPREAD",
-      "pick": "Wyoming +4.5",
-      "line": 4.5,
-      "price": "-117",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
       "matchup": "Southern Miss at Old Dominion",
       "market": "SPREAD",
       "pick": "Southern Miss +6.5",
@@ -563,11 +573,31 @@
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "Central Michigan at Ball State",
+      "matchup": "UCF at Colorado",
       "market": "TOTAL",
       "pick": "Over 49.5",
       "line": 49.5,
       "price": "-104",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "SMU at Stanford",
+      "market": "TOTAL",
+      "pick": "Over 61.5",
+      "line": 61.5,
+      "price": "+113",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "Notre Dame at Syracuse",
+      "market": "SPREAD",
+      "pick": "Notre Dame -25.5",
+      "line": -25.5,
+      "price": "+104",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
@@ -598,6 +628,16 @@
       "pick": "Hawai'i -13.5",
       "line": -13.5,
       "price": "-100",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "Navy at Charlotte",
+      "market": "TOTAL",
+      "pick": "Over 53.5",
+      "line": 53.5,
+      "price": "+108",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
@@ -643,11 +683,11 @@
       "vsUsualAll": 1.2
      },
      {
-      "matchup": "SMU at Stanford",
+      "matchup": "Penn State at Maryland",
       "market": "TOTAL",
-      "pick": "Over 61.5",
-      "line": 61.5,
-      "price": "+113",
+      "pick": "Over 49.5",
+      "line": 49.5,
+      "price": "+122",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
@@ -757,16 +797,6 @@
       "dollars": 910,
       "vsUsual": 1.8,
       "vsUsualAll": 2
-     },
-     {
-      "matchup": "Prairie View A&M Panthers at Iowa Hawkeyes",
-      "market": "ML",
-      "pick": "Iowa Hawkeyes",
-      "line": null,
-      "price": "-3233",
-      "dollars": 787,
-      "vsUsual": 1.5,
-      "vsUsualAll": 1.7
      },
      {
       "matchup": "Stonehill Skyhawks at Notre Dame Fighting Irish",
