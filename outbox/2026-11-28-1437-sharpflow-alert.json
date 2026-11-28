@@ -1,0 +1,388 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 4 new sharp-money sides",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 2:15pm CT",
+   "sections": [
+    {
+     "heading": "NHL - 6:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Maple Leafs at Penguins",
+       "time": "6:10pm CT",
+       "tag": {
+        "t": "EDGE - MAPLE LEAFS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Maple Leafs ML +108",
+       "price": "+108",
+       "for": {
+        "team": "MAPLE LEAFS",
+        "rows": [
+         {
+          "team": "Maple Leafs",
+          "wallet": "keeptheblueflagflyinghigh #85aa98",
+          "wid": "85aa98",
+          "market": "SPREAD +1.5 -194",
+          "mk": "SPREAD",
+          "record": "12-6",
+          "roi": 16.7,
+          "dollars": 18159,
+          "note": "1.1x usual, L10 2-8",
+          "status": {
+           "t": "COLD",
+           "c": "red"
+          },
+          "recLabel": "NHL SPREAD · all-time record"
+         },
+         {
+          "team": "Maple Leafs",
+          "wallet": "purplegatto #2f2a9e",
+          "wid": "2f2a9e",
+          "market": "ML +108",
+          "mk": "ML",
+          "record": "13-4",
+          "roi": 15.5,
+          "dollars": 1737,
+          "note": "0.6x usual, L10 4-6",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NHL ML · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "PENGUINS",
+        "rows": [
+         {
+          "team": "Penguins",
+          "wallet": "keeptheblueflagflyinghigh #85aa98",
+          "wid": "85aa98",
+          "market": "ML -121",
+          "mk": "ML",
+          "record": "15-15",
+          "roi": 4.9,
+          "dollars": 1380,
+          "note": "0.1x usual, L10 2-8",
+          "status": {
+           "t": "COLD",
+           "c": "red"
+          },
+          "recLabel": "NHL ML · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "MAPLE LEAFS",
+         "dollars": 19896,
+         "pct": 94,
+         "c": "green"
+        },
+        {
+         "team": "PENGUINS",
+         "dollars": 1380,
+         "pct": 6,
+         "c": "grey"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 13-4 (+16% ROI) on MAPLE LEAFS - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "NEW $18K on Maple Leafs +1.5 - kickoff in 3h 33m - SITE LOCK: Maple Leafs ML 2.5u (wallet money behind it)"
+      },
+      {
+       "eyebrow": "Senators at Hurricanes",
+       "time": "6:10pm CT",
+       "tag": {
+        "t": "EDGE - HURRICANES",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Hurricanes -1.5 +108",
+       "price": "+108",
+       "for": {
+        "team": "HURRICANES",
+        "rows": [
+         {
+          "team": "Hurricanes",
+          "wallet": "keeptheblueflagflyinghigh #85aa98",
+          "wid": "85aa98",
+          "market": "SPREAD -1.5 +108",
+          "mk": "SPREAD",
+          "record": "12-6",
+          "roi": 16.7,
+          "dollars": 12832,
+          "note": "0.8x usual, L10 2-8",
+          "status": {
+           "t": "COLD",
+           "c": "red"
+          },
+          "recLabel": "NHL SPREAD · all-time record"
+         },
+         {
+          "team": "Hurricanes",
+          "wallet": "dv-pm #0cd77e",
+          "wid": "0cd77e",
+          "market": "SPREAD -1.5 +113",
+          "mk": "SPREAD",
+          "record": "10-13",
+          "roi": 19.3,
+          "dollars": 713,
+          "note": "0.4x usual, L10 7-3",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "NHL SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "HURRICANES",
+         "dollars": 13545,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 12-6 (+17% ROI) on HURRICANES - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "NEW $13K on Hurricanes -1.5 - kickoff in 3h 33m"
+      }
+     ]
+    },
+    {
+     "heading": "NBA - 4:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Magic at Wizards",
+       "time": "4:10pm CT",
+       "tag": {
+        "t": "SPLIT - BOTH SIDES",
+        "icon": "⚖️"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Wizards vs Magic",
+       "price": null,
+       "for": {
+        "team": "WIZARDS",
+        "rows": [
+         {
+          "team": "Wizards",
+          "wallet": "hewhodoesit #3da1a1",
+          "wid": "3da1a1",
+          "market": "ML +156",
+          "mk": "ML",
+          "record": "13-9",
+          "roi": -2.8,
+          "dollars": 14476,
+          "note": "1.3x usual, L10 6-4",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Wizards",
+          "wallet": "CFOTL #d6ca9b",
+          "wid": "d6ca9b",
+          "market": "ML +150",
+          "mk": "ML",
+          "record": "14-9",
+          "roi": 58,
+          "dollars": 5200,
+          "note": "2.6x usual, L10 5-5",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Wizards",
+          "wallet": "suntori #a0cff6",
+          "wid": "a0cff6",
+          "market": "SPREAD +4.5 -113",
+          "mk": "SPREAD",
+          "record": "121-84",
+          "roi": 27.2,
+          "dollars": 1087,
+          "note": "1.4x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Wizards",
+          "wallet": "H #955c26",
+          "wid": "955c26",
+          "market": "SPREAD +2.5 +118",
+          "mk": "SPREAD",
+          "record": "40-34",
+          "roi": 4,
+          "dollars": 585,
+          "note": "0.2x usual, L10 4-6",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "MAGIC",
+        "rows": [
+         {
+          "team": "Magic",
+          "wallet": "hewhodoesit #3da1a1",
+          "wid": "3da1a1",
+          "market": "SPREAD -3.5 -117",
+          "mk": "SPREAD",
+          "record": "8-6",
+          "roi": 57.1,
+          "dollars": 5399,
+          "note": "0.5x usual, L10 6-4 · SAME WALLET as its ML row",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Magic",
+          "wallet": "hewhodoesit #3da1a1",
+          "wid": "3da1a1",
+          "market": "ML -163",
+          "mk": "ML",
+          "record": "13-9",
+          "roi": -2.8,
+          "dollars": 2497,
+          "note": "0.2x usual, L10 6-4 · SAME WALLET as its SPREAD row",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Magic",
+          "wallet": "hi774c #bc35e3",
+          "wid": "bc35e3",
+          "market": "ML -144",
+          "mk": "ML",
+          "record": "41-34",
+          "roi": 17.5,
+          "dollars": 590,
+          "note": "0.2x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA ML · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "WIZARDS",
+         "dollars": 21348,
+         "pct": 72,
+         "c": "green"
+        },
+        {
+         "team": "MAGIC",
+         "dollars": 8486,
+         "pct": 28,
+         "c": "red"
+        }
+       ],
+       "confidence": 4,
+       "callout": {
+        "plain": "Quality wallets on both sides - ",
+        "highlight": "no clean lean here."
+       },
+       "footerLabel": "NEW $5.4K on Magic -3.5 - kickoff in 1h 33m"
+      }
+     ]
+    },
+    {
+     "heading": "NHL - 3:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Canadiens at Golden Knights",
+       "time": "3:10pm CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - CANADIENS",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Canadiens",
+       "price": null,
+       "for": {
+        "team": "CANADIENS",
+        "rows": [
+         {
+          "team": "Canadiens",
+          "wallet": "robloxgamblemaster-2008-10-18 #ab4b6e",
+          "wid": "ab4b6e",
+          "market": "ML -100",
+          "mk": "ML",
+          "record": "6-2",
+          "roi": 63.1,
+          "dollars": 29484,
+          "note": "1.2x usual, L10 6-2",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NHL ML · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "CANADIENS",
+         "dollars": 29484,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "NEW $29K on Canadiens - kickoff in 33 min"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
