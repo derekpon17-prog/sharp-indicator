@@ -1,0 +1,169 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 2 new sharp-money sides",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 4:12pm CT",
+   "sections": [
+    {
+     "heading": "NBA - 5:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Nets at Hornets",
+       "time": "5:10pm CT",
+       "tag": {
+        "t": "EDGE - Under",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Under TOTAL -100",
+       "price": "-100",
+       "for": {
+        "team": "Under",
+        "rows": [
+         {
+          "team": "Under",
+          "wallet": "J #2d86c2",
+          "wid": "2d86c2",
+          "market": "UNDER -100",
+          "mk": "TOTAL",
+          "record": "3-0",
+          "roi": 101.2,
+          "dollars": 7150,
+          "note": "1.1x usual, only 3 bets here",
+          "status": {
+           "t": "THIN - 3 bets here",
+           "c": "grey"
+          },
+          "recLabel": "NBA TOTAL · all-time record"
+         },
+         {
+          "team": "Under",
+          "wallet": "I #90617d",
+          "wid": "90617d",
+          "market": "UNDER -100",
+          "mk": "TOTAL",
+          "record": "22-18",
+          "roi": 11.3,
+          "dollars": 2000,
+          "note": "1.3x usual, L10 9-1",
+          "status": {
+           "t": "HOT (last 10: 9-1)",
+           "c": "gold"
+          },
+          "recLabel": "NBA TOTAL · all-time record"
+         },
+         {
+          "team": "Under",
+          "wallet": "Gongsij #bc915a",
+          "wid": "bc915a",
+          "market": "UNDER -104",
+          "mk": "TOTAL",
+          "record": "7-2",
+          "roi": 41,
+          "dollars": 1500,
+          "note": "0.9x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA TOTAL · all-time record"
+         },
+         {
+          "team": "Under",
+          "wallet": "hi774c #bc35e3",
+          "wid": "bc35e3",
+          "market": "UNDER -100",
+          "mk": "TOTAL",
+          "record": "38-27",
+          "roi": 21.2,
+          "dollars": 500,
+          "note": "0.2x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Under",
+         "dollars": 11150,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 38-27 (+21% ROI) on Under - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "GREW $2K to $11K - kickoff in 36 min"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 6:30PM CT",
+     "picks": [
+      {
+       "eyebrow": "Auburn at Alabama",
+       "time": "6:30pm CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - Under",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Total 51.5",
+       "price": null,
+       "for": {
+        "team": "Under",
+        "rows": [
+         {
+          "team": "Under",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "UNDER 51.5 +117",
+          "mk": "TOTAL",
+          "record": "12-8",
+          "roi": 11.4,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Under",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "NEW $1K on Under 51.5 - kickoff in 1h 56m"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
