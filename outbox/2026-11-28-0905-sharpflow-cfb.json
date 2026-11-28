@@ -1,0 +1,1451 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow - CFB - first game 11:00am CT** - 24 sharp-money sides",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW",
+   "title": "CFB - sharp wallets",
+   "subtitle": "Wallets with positive CFB market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 8:46am CT - board 1",
+   "sections": [
+    {
+     "heading": "CFB - 11:00AM CT",
+     "picks": [
+      {
+       "eyebrow": "Central Michigan at Ball State",
+       "time": "11:00am CT",
+       "tag": {
+        "t": "EDGE - CENTRAL MICHIGAN",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Central Michigan -3.5 -107",
+       "price": "-107",
+       "for": {
+        "team": "CENTRAL MICHIGAN",
+        "rows": [
+         {
+          "team": "Central Michigan",
+          "wallet": "G #858392",
+          "wid": "858392",
+          "market": "SPREAD -3.5 -107",
+          "mk": "SPREAD",
+          "record": "34-18",
+          "roi": 15.9,
+          "dollars": 9934,
+          "note": "2.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "CENTRAL MICHIGAN",
+         "dollars": 9934,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 34-18 (+16% ROI) on CENTRAL MICHIGAN - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ"
+      },
+      {
+       "eyebrow": "Louisville at Kentucky",
+       "time": "11:00am CT",
+       "tag": {
+        "t": "EDGE - KENTUCKY",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Kentucky +2.5 +113",
+       "price": "+113",
+       "for": {
+        "team": "KENTUCKY",
+        "rows": [
+         {
+          "team": "Kentucky",
+          "wallet": "E #ba8492",
+          "wid": "ba8492",
+          "market": "SPREAD +2.5 +113",
+          "mk": "SPREAD",
+          "record": "46-29",
+          "roi": 17.7,
+          "dollars": 4964,
+          "note": "0.5x usual, L10 7-3 · SAME WALLET as its ML row",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         },
+         {
+          "team": "Kentucky",
+          "wallet": "E #ba8492",
+          "wid": "ba8492",
+          "market": "ML +133",
+          "mk": "ML",
+          "record": "11-12",
+          "roi": 28.7,
+          "dollars": 4931,
+          "note": "0.5x usual, L10 7-3 · SAME WALLET as its SPREAD row",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB ML · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "LOUISVILLE",
+        "rows": [
+         {
+          "team": "Louisville",
+          "wallet": "0x9674de4A6Cf9988c629CafaC79C6803984E11302-1764965311959 #e11302",
+          "wid": "e11302",
+          "market": "ML -135",
+          "mk": "ML",
+          "record": "3-0",
+          "roi": 80.5,
+          "dollars": 710,
+          "note": "1.1x usual, only 3 bets here",
+          "status": {
+           "t": "THIN - 3 bets here",
+           "c": "grey"
+          },
+          "recLabel": "CFB ML · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "KENTUCKY",
+         "dollars": 9895,
+         "pct": 93,
+         "c": "green"
+        },
+        {
+         "team": "LOUISVILLE",
+         "dollars": 710,
+         "pct": 7,
+         "c": "grey"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 46-29 (+18% ROI) on KENTUCKY - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ - SITE LOCK: Louisville ML 3u (wallet money AGAINST it)"
+      },
+      {
+       "eyebrow": "Boston College at Miami (FL)",
+       "time": "11:00am CT",
+       "tag": {
+        "t": "EDGE - MIAMI (FL)",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Miami (FL) ML -1718",
+       "price": "-1718",
+       "for": {
+        "team": "MIAMI (FL)",
+        "rows": [
+         {
+          "team": "Miami (FL)",
+          "wallet": "RollAwayTheDew #aaedcd",
+          "wid": "aaedcd",
+          "market": "ML -1718",
+          "mk": "ML",
+          "record": "16-6",
+          "roi": 28.9,
+          "dollars": 1120,
+          "note": "4.3x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB ML · all-time record"
+         },
+         {
+          "team": "Miami (FL)",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "ML -1900",
+          "mk": "ML",
+          "record": "2-3",
+          "roi": -30.5,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "CFB ML · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "MIAMI (FL)",
+         "dollars": 2120,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 16-6 (+29% ROI) on MIAMI (FL) - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ"
+      },
+      {
+       "eyebrow": "UConn at Wyoming",
+       "time": "11:00am CT",
+       "tag": {
+        "t": "EDGE - WYOMING",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Wyoming +4.5 -117",
+       "price": "-117",
+       "for": {
+        "team": "WYOMING",
+        "rows": [
+         {
+          "team": "Wyoming",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "SPREAD +4.5 -117",
+          "mk": "SPREAD",
+          "record": "9-5",
+          "roi": 29,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "WYOMING",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 6,
+       "callout": {
+        "plain": "Quality wallet 9-5 (+29% ROI) on WYOMING - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 11:30AM CT",
+     "picks": [
+      {
+       "eyebrow": "Illinois at Northwestern",
+       "time": "11:30am CT",
+       "tag": {
+        "t": "EDGE - NORTHWESTERN",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Northwestern -2.5 -144",
+       "price": "-144",
+       "for": {
+        "team": "NORTHWESTERN",
+        "rows": [
+         {
+          "team": "Northwestern",
+          "wallet": "E #ba8492",
+          "wid": "ba8492",
+          "market": "SPREAD -2.5 -144",
+          "mk": "SPREAD",
+          "record": "46-29",
+          "roi": 17.7,
+          "dollars": 911,
+          "note": "0.1x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         },
+         {
+          "team": "Northwestern",
+          "wallet": "ic4cream #bc44b0",
+          "wid": "bc44b0",
+          "market": "SPREAD -2.5 -127",
+          "mk": "SPREAD",
+          "record": "24-18",
+          "roi": 0.7,
+          "dollars": 631,
+          "note": "0.1x usual, L10 5-5",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "NORTHWESTERN",
+         "dollars": 1542,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 46-29 (+18% ROI) on NORTHWESTERN - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ - SITE LOCK: Northwestern -4.5 1u (wallet money behind it)"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 11:45AM CT",
+     "picks": [
+      {
+       "eyebrow": "LSU at Arkansas",
+       "time": "11:45am CT",
+       "tag": {
+        "t": "EDGE - Over",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Over TOTAL",
+       "price": null,
+       "for": {
+        "team": "Over",
+        "rows": [
+         {
+          "team": "Over",
+          "wallet": "G #858392",
+          "wid": "858392",
+          "market": "OVER",
+          "mk": "TOTAL",
+          "record": "12-9",
+          "roi": 28.4,
+          "dollars": 5210,
+          "note": "0.7x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Over",
+         "dollars": 5210,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 12-9 (+28% ROI) on Over - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 1:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Kansas State at Iowa State",
+       "time": "1:00pm CT",
+       "tag": {
+        "t": "EDGE - IOWA STATE",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Iowa State SPREAD",
+       "price": null,
+       "for": {
+        "team": "IOWA STATE",
+        "rows": [
+         {
+          "team": "Iowa State",
+          "wallet": "G #858392",
+          "wid": "858392",
+          "market": "SPREAD",
+          "mk": "SPREAD",
+          "record": "34-18",
+          "roi": 15.9,
+          "dollars": 15766,
+          "note": "1.9x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         },
+         {
+          "team": "Iowa State",
+          "wallet": "E #ba8492",
+          "wid": "ba8492",
+          "market": "ML -178",
+          "mk": "ML",
+          "record": "11-12",
+          "roi": 28.7,
+          "dollars": 7066,
+          "note": "0.8x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB ML · all-time record"
+         },
+         {
+          "team": "Iowa State",
+          "wallet": "ic4cream #bc44b0",
+          "wid": "bc44b0",
+          "market": "ML -186",
+          "mk": "ML",
+          "record": "12-8",
+          "roi": 36,
+          "dollars": 2216,
+          "note": "0.5x usual, L10 5-5",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB ML · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "IOWA STATE",
+         "dollars": 25048,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 34-18 (+16% ROI) on IOWA STATE - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ - SITE LOCK: Iowa State ML 2u (wallet money behind it)"
+      },
+      {
+       "eyebrow": "Liberty at Missouri State",
+       "time": "1:00pm CT",
+       "tag": {
+        "t": "EDGE - MISSOURI STATE",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Missouri State +17.5 -113",
+       "price": "-113",
+       "for": {
+        "team": "MISSOURI STATE",
+        "rows": [
+         {
+          "team": "Missouri State",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "SPREAD +17.5 -113",
+          "mk": "SPREAD",
+          "record": "9-5",
+          "roi": 29,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         },
+         {
+          "team": "Missouri State",
+          "wallet": "ic4cream #bc44b0",
+          "wid": "bc44b0",
+          "market": "SPREAD +17.5 -107",
+          "mk": "SPREAD",
+          "record": "24-18",
+          "roi": 0.7,
+          "dollars": 990,
+          "note": "0.2x usual, L10 5-5",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "MISSOURI STATE",
+         "dollars": 1990,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 6,
+       "callout": {
+        "plain": "Quality wallet 9-5 (+29% ROI) on MISSOURI STATE - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ"
+      },
+      {
+       "eyebrow": "Coastal Carolina at James Madison",
+       "time": "1:00pm CT",
+       "tag": {
+        "t": "EDGE - COASTAL CAROLINA",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Coastal Carolina +17.5 -104",
+       "price": "-104",
+       "for": {
+        "team": "COASTAL CAROLINA",
+        "rows": [
+         {
+          "team": "Coastal Carolina",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "SPREAD +17.5 -104",
+          "mk": "SPREAD",
+          "record": "9-5",
+          "roi": 29,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "COASTAL CAROLINA",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 6,
+       "callout": {
+        "plain": "Quality wallet 9-5 (+29% ROI) on COASTAL CAROLINA - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 2:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "South Carolina at Clemson",
+       "time": "2:00pm CT",
+       "tag": {
+        "t": "EDGE - CLEMSON",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Clemson SPREAD",
+       "price": null,
+       "for": {
+        "team": "CLEMSON",
+        "rows": [
+         {
+          "team": "Clemson",
+          "wallet": "G #858392",
+          "wid": "858392",
+          "market": "SPREAD",
+          "mk": "SPREAD",
+          "record": "34-18",
+          "roi": 15.9,
+          "dollars": 10928,
+          "note": "2.0x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         },
+         {
+          "team": "Clemson",
+          "wallet": "ic4cream #bc44b0",
+          "wid": "bc44b0",
+          "market": "SPREAD +6.5 -104",
+          "mk": "SPREAD",
+          "record": "24-18",
+          "roi": 0.7,
+          "dollars": 1332,
+          "note": "0.3x usual, L10 5-5",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         },
+         {
+          "team": "Clemson",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "SPREAD +5.5 +113",
+          "mk": "SPREAD",
+          "record": "9-5",
+          "roi": 29,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "CLEMSON",
+         "dollars": 13260,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 34-18 (+16% ROI) on CLEMSON - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ - SITE LOCK: Clemson +6.5 3u (wallet money behind it)"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 12:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Southern Miss at Old Dominion",
+       "time": "12:00pm CT",
+       "tag": {
+        "t": "EDGE - SOUTHERN MISS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Southern Miss +6.5 -113",
+       "price": "-113",
+       "for": {
+        "team": "SOUTHERN MISS",
+        "rows": [
+         {
+          "team": "Southern Miss",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "SPREAD +6.5 -113",
+          "mk": "SPREAD",
+          "record": "9-5",
+          "roi": 29,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "SOUTHERN MISS",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 6,
+       "callout": {
+        "plain": "Quality wallet 9-5 (+29% ROI) on SOUTHERN MISS - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 3:15PM CT",
+     "picks": [
+      {
+       "eyebrow": "Michigan State at Rutgers",
+       "time": "3:15pm CT",
+       "tag": {
+        "t": "EDGE - MICHIGAN STATE",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Michigan State -2.5 -117",
+       "price": "-117",
+       "for": {
+        "team": "MICHIGAN STATE",
+        "rows": [
+         {
+          "team": "Michigan State",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "SPREAD -2.5 -117",
+          "mk": "SPREAD",
+          "record": "9-5",
+          "roi": 29,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "MICHIGAN STATE",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 6,
+       "callout": {
+        "plain": "Quality wallet 9-5 (+29% ROI) on MICHIGAN STATE - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability. Quality wallet = 10+ bets here at +15% ROI. ★ = good tail",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  },
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW",
+   "title": "CFB - sharp wallets",
+   "subtitle": "Wallets with positive CFB market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 8:46am CT - board 2",
+   "sections": [
+    {
+     "heading": "CFB - 5:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Boise State at Colorado State",
+       "time": "5:00pm CT",
+       "tag": {
+        "t": "EDGE - COLORADO STATE",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Colorado State +23.5 -117",
+       "price": "-117",
+       "for": {
+        "team": "COLORADO STATE",
+        "rows": [
+         {
+          "team": "Colorado State",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "SPREAD +23.5 -117",
+          "mk": "SPREAD",
+          "record": "9-5",
+          "roi": 29,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "COLORADO STATE",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 6,
+       "callout": {
+        "plain": "Quality wallet 9-5 (+29% ROI) on COLORADO STATE - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 8:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Arizona State at Arizona",
+       "time": "8:00pm CT",
+       "tag": {
+        "t": "EDGE - ARIZONA STATE",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Arizona State +7.5 -100",
+       "price": "-100",
+       "for": {
+        "team": "ARIZONA STATE",
+        "rows": [
+         {
+          "team": "Arizona State",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "SPREAD +7.5 -100",
+          "mk": "SPREAD",
+          "record": "9-5",
+          "roi": 29,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "ARIZONA STATE",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 6,
+       "callout": {
+        "plain": "Quality wallet 9-5 (+29% ROI) on ARIZONA STATE - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 10:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Sacramento State at Hawai'i",
+       "time": "10:00pm CT",
+       "tag": {
+        "t": "EDGE - HAWAI'I",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Hawai'i -13.5 -100",
+       "price": "-100",
+       "for": {
+        "team": "HAWAI'I",
+        "rows": [
+         {
+          "team": "Hawai'i",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "SPREAD -13.5 -100",
+          "mk": "SPREAD",
+          "record": "9-5",
+          "roi": 29,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "HAWAI'I",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 6,
+       "callout": {
+        "plain": "Quality wallet 9-5 (+29% ROI) on HAWAI'I - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 11:00AM CT",
+     "picks": [
+      {
+       "eyebrow": "Boston College at Miami (FL)",
+       "time": "11:00am CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - Under",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Total 53.5",
+       "price": null,
+       "for": {
+        "team": "Under",
+        "rows": [
+         {
+          "team": "Under",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "UNDER 53.5 +113",
+          "mk": "TOTAL",
+          "record": "12-8",
+          "roi": 11.4,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Under",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "SHARP FLOW READ"
+      },
+      {
+       "eyebrow": "Michigan at Ohio State",
+       "time": "11:00am CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - Over",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Total 37.5",
+       "price": null,
+       "for": {
+        "team": "Over",
+        "rows": [
+         {
+          "team": "Over",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "OVER 37.5 -104",
+          "mk": "TOTAL",
+          "record": "12-8",
+          "roi": 11.4,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Over",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 12:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Kennesaw State at Western Kentucky",
+       "time": "12:00pm CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - Over",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Total 55.5",
+       "price": null,
+       "for": {
+        "team": "Over",
+        "rows": [
+         {
+          "team": "Over",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "OVER 55.5 +122",
+          "mk": "TOTAL",
+          "record": "12-8",
+          "roi": 11.4,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Over",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 1:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "UCF at Colorado",
+       "time": "1:00pm CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - Under",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Total 47.5",
+       "price": null,
+       "for": {
+        "team": "Under",
+        "rows": [
+         {
+          "team": "Under",
+          "wallet": "E #ba8492",
+          "wid": "ba8492",
+          "market": "UNDER 47.5 -108",
+          "mk": "TOTAL",
+          "record": "5-3",
+          "roi": 35.2,
+          "dollars": 3309,
+          "note": "0.4x usual, L10 7-3",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "CFB TOTAL · all-time record"
+         },
+         {
+          "team": "Under",
+          "wallet": "ic4cream #bc44b0",
+          "wid": "bc44b0",
+          "market": "UNDER 47.5 -113",
+          "mk": "TOTAL",
+          "record": "10-7",
+          "roi": 9.1,
+          "dollars": 3033,
+          "note": "0.7x usual, L10 5-5",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Under",
+         "dollars": 6342,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "SHARP FLOW READ"
+      },
+      {
+       "eyebrow": "Louisiana at Georgia State",
+       "time": "1:00pm CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - Over",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Total 53.5",
+       "price": null,
+       "for": {
+        "team": "Over",
+        "rows": [
+         {
+          "team": "Over",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "OVER 53.5 -127",
+          "mk": "TOTAL",
+          "record": "12-8",
+          "roi": 11.4,
+          "dollars": 665,
+          "note": "0.7x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Over",
+         "dollars": 665,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 2:30PM CT",
+     "picks": [
+      {
+       "eyebrow": "Tulane at South Florida",
+       "time": "2:30pm CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - Under",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Total 43.5",
+       "price": null,
+       "for": {
+        "team": "Under",
+        "rows": [
+         {
+          "team": "Under",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "UNDER 43.5 +117",
+          "mk": "TOTAL",
+          "record": "12-8",
+          "roi": 11.4,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Under",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 6:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Tennessee at Vanderbilt",
+       "time": "6:00pm CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - Over",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Total 41.5",
+       "price": null,
+       "for": {
+        "team": "Over",
+        "rows": [
+         {
+          "team": "Over",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "OVER 41.5 -117",
+          "mk": "TOTAL",
+          "record": "12-8",
+          "roi": 11.4,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Over",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    },
+    {
+     "heading": "CFB - 6:30PM CT",
+     "picks": [
+      {
+       "eyebrow": "Pittsburgh at California",
+       "time": "6:30pm CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - Over",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Total 45.5",
+       "price": null,
+       "for": {
+        "team": "Over",
+        "rows": [
+         {
+          "team": "Over",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "OVER 45.5 -122",
+          "mk": "TOTAL",
+          "record": "12-8",
+          "roi": 11.4,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Over",
+         "dollars": 1000,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "SHARP FLOW READ"
+      },
+      {
+       "eyebrow": "Auburn at Alabama",
+       "time": "6:30pm CT",
+       "tag": {
+        "t": "NO READ",
+        "icon": "⚠️"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Alabama vs Auburn",
+       "price": null,
+       "for": {
+        "team": "ALABAMA",
+        "rows": [
+         {
+          "team": "Alabama",
+          "wallet": "I #30935c",
+          "wid": "30935c",
+          "market": "ML -567",
+          "mk": "ML",
+          "record": "8-1",
+          "roi": 22.7,
+          "dollars": 3060,
+          "note": "2.9x usual, L10 8-1",
+          "status": {
+           "t": "HOT (last 10: 8-1)",
+           "c": "gold"
+          },
+          "recLabel": "CFB ML · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "AUBURN",
+        "rows": [
+         {
+          "team": "Auburn",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "ML +567",
+          "mk": "ML",
+          "record": "2-3",
+          "roi": -30.5,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "CFB ML · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "ALABAMA",
+         "dollars": 3060,
+         "pct": 75,
+         "c": "gold"
+        },
+        {
+         "team": "AUBURN",
+         "dollars": 1000,
+         "pct": 25,
+         "c": "red"
+        }
+       ],
+       "confidence": 2,
+       "callout": null,
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    }
+   ],
+   "legend": "Not counted (negative market ROI or cold last 30 days): Auburn ML $1K (2-3 here, -30% ROI); Ohio State ML $1K (2-3 here, -30% ROI); Oregon ML $1K (2-3 here, -30% ROI) | Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability. Quality wallet = 10+ bets here at +15% ROI. ★ = good tail",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
