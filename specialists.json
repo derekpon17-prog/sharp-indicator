@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "scannedAt": "2026-11-28T15:35:21.503Z",
+ "scannedAt": "2026-11-28T15:52:12.361Z",
  "sports": {
   "NFL": [
    {
@@ -143,9 +143,9 @@
       "pick": "Suns",
       "line": null,
       "price": "-190",
-      "dollars": 643,
+      "dollars": 662,
       "vsUsual": 0.4,
-      "vsUsualAll": 4.3
+      "vsUsualAll": 4.5
      },
      {
       "matchup": "Hawks at Knicks",
@@ -236,9 +236,9 @@
       "pick": "Wizards",
       "line": null,
       "price": "+150",
-      "dollars": 2862,
+      "dollars": 2957,
       "vsUsual": 1.5,
-      "vsUsualAll": 2
+      "vsUsualAll": 2.1
      }
     ]
    },
@@ -306,6 +306,27 @@
       "vsUsualAll": 3.3
      }
     ]
+   },
+   {
+    "id": "0cd77e",
+    "gap": 4.7,
+    "overall": "360-352",
+    "sport": "42-34",
+    "returnPct": 13,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Senators at Hurricanes",
+      "market": "SPREAD",
+      "pick": "Hurricanes -1.5",
+      "line": -1.5,
+      "price": "+113",
+      "dollars": 713,
+      "vsUsual": 0.4,
+      "vsUsualAll": 1.7
+     }
+    ]
    }
   ],
   "CFB": [
@@ -361,6 +382,16 @@
     "bettingBig": false,
     "tonight": [
      {
+      "matchup": "NC State at North Carolina",
+      "market": "SPREAD",
+      "pick": "NC State +5.5",
+      "line": 5.5,
+      "price": "-100",
+      "dollars": 530,
+      "vsUsual": 0.8,
+      "vsUsualAll": 0.2
+     },
+     {
       "matchup": "Louisville at Kentucky",
       "market": "ML",
       "pick": "Louisville",
@@ -379,16 +410,6 @@
       "dollars": 520,
       "vsUsual": 0.8,
       "vsUsualAll": 0.1
-     },
-     {
-      "matchup": "NC State at North Carolina",
-      "market": "SPREAD",
-      "pick": "NC State +5.5",
-      "line": 5.5,
-      "price": "-100",
-      "dollars": 530,
-      "vsUsual": 0.8,
-      "vsUsualAll": 0.2
      }
     ]
    },
@@ -447,6 +468,16 @@
       "pick": "Over 37.5",
       "line": 37.5,
       "price": "-104",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "Oklahoma at Missouri",
+      "market": "ML",
+      "pick": "Oklahoma",
+      "line": null,
+      "price": "+113",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
@@ -726,6 +757,16 @@
       "dollars": 910,
       "vsUsual": 1.8,
       "vsUsualAll": 2
+     },
+     {
+      "matchup": "Prairie View A&M Panthers at Iowa Hawkeyes",
+      "market": "ML",
+      "pick": "Iowa Hawkeyes",
+      "line": null,
+      "price": "-3233",
+      "dollars": 787,
+      "vsUsual": 1.5,
+      "vsUsualAll": 1.7
      },
      {
       "matchup": "Stonehill Skyhawks at Notre Dame Fighting Irish",
