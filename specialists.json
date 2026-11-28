@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "scannedAt": "2026-11-28T19:09:41.167Z",
+ "scannedAt": "2026-11-28T19:30:07.066Z",
  "sports": {
   "NFL": [
    {
@@ -193,7 +193,7 @@
       "pick": "Spurs",
       "line": null,
       "price": "-173",
-      "dollars": 868,
+      "dollars": 879,
       "vsUsual": 0.5,
       "vsUsualAll": 5.9
      },
@@ -554,16 +554,6 @@
       "vsUsualAll": 0.2
      },
      {
-      "matchup": "NC State at North Carolina",
-      "market": "SPREAD",
-      "pick": "NC State +5.5",
-      "line": 5.5,
-      "price": "-100",
-      "dollars": 530,
-      "vsUsual": 0.8,
-      "vsUsualAll": 0.2
-     },
-     {
       "matchup": "Kansas State at Iowa State",
       "market": "SPREAD",
       "pick": "Iowa State -5.5",
@@ -582,6 +572,16 @@
       "dollars": 770,
       "vsUsual": 1.2,
       "vsUsualAll": 0.2
+     },
+     {
+      "matchup": "NC State at North Carolina",
+      "market": "SPREAD",
+      "pick": "NC State +5.5",
+      "line": 5.5,
+      "price": "-100",
+      "dollars": 530,
+      "vsUsual": 0.8,
+      "vsUsualAll": 0.2
      }
     ]
    },
@@ -594,16 +594,6 @@
     "last10": "6-4",
     "bettingBig": false,
     "tonight": [
-     {
-      "matchup": "Michigan at Ohio State",
-      "market": "ML",
-      "pick": "Ohio State",
-      "line": null,
-      "price": "-335",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
      {
       "matchup": "Navy at Charlotte",
       "market": "TOTAL",
@@ -645,11 +635,41 @@
       "vsUsualAll": 1.7
      },
      {
+      "matchup": "Kansas State at Iowa State",
+      "market": "SPREAD",
+      "pick": "Kansas State +4.5",
+      "line": 4.5,
+      "price": "+113",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
       "matchup": "Kennesaw State at Western Kentucky",
       "market": "TOTAL",
       "pick": "Over 55.5",
       "line": 55.5,
       "price": "+122",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "Liberty at Missouri State",
+      "market": "SPREAD",
+      "pick": "Missouri State +17.5",
+      "line": 17.5,
+      "price": "-113",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "LSU at Arkansas",
+      "market": "TOTAL",
+      "pick": "Under 51.5",
+      "line": 51.5,
+      "price": "-113",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
@@ -705,16 +725,6 @@
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "Kansas State at Iowa State",
-      "market": "SPREAD",
-      "pick": "Kansas State +4.5",
-      "line": 4.5,
-      "price": "+113",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
       "matchup": "Auburn at Alabama",
       "market": "ML",
       "pick": "Auburn",
@@ -735,26 +745,6 @@
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "Penn State at Maryland",
-      "market": "TOTAL",
-      "pick": "Over 49.5",
-      "line": 49.5,
-      "price": "+122",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
-      "matchup": "Liberty at Missouri State",
-      "market": "SPREAD",
-      "pick": "Missouri State +17.5",
-      "line": 17.5,
-      "price": "-113",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
       "matchup": "Tennessee at Vanderbilt",
       "market": "TOTAL",
       "pick": "Over 41.5",
@@ -770,16 +760,6 @@
       "pick": "Under 43.5",
       "line": 43.5,
       "price": "+117",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
-      "matchup": "LSU at Arkansas",
-      "market": "TOTAL",
-      "pick": "Under 51.5",
-      "line": 51.5,
-      "price": "-113",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
@@ -923,7 +903,7 @@
     "sport": "46-33",
     "returnPct": 18,
     "last10": "5-5",
-    "bettingBig": false,
+    "bettingBig": true,
     "tonight": [
      {
       "matchup": "Illinois at Northwestern",
@@ -946,6 +926,16 @@
       "vsUsualAll": 0.6
      },
      {
+      "matchup": "Kansas State at Iowa State",
+      "market": "ML",
+      "pick": "Iowa State",
+      "line": null,
+      "price": "-186",
+      "dollars": 2216,
+      "vsUsual": 0.5,
+      "vsUsualAll": 1
+     },
+     {
       "matchup": "Marshall at Louisiana-Monroe",
       "market": "ML",
       "pick": "Marshall",
@@ -956,14 +946,24 @@
       "vsUsualAll": 1.1
      },
      {
-      "matchup": "Kansas State at Iowa State",
-      "market": "ML",
-      "pick": "Iowa State",
-      "line": null,
-      "price": "-186",
-      "dollars": 2216,
-      "vsUsual": 0.5,
-      "vsUsualAll": 1
+      "matchup": "Liberty at Missouri State",
+      "market": "SPREAD",
+      "pick": "Missouri State +17.5",
+      "line": 17.5,
+      "price": "-107",
+      "dollars": 990,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.5
+     },
+     {
+      "matchup": "UCF at Colorado",
+      "market": "TOTAL",
+      "pick": "Under 47.5",
+      "line": 47.5,
+      "price": "-113",
+      "dollars": 3033,
+      "vsUsual": 0.7,
+      "vsUsualAll": 1.4
      },
      {
       "matchup": "South Carolina at Clemson",
@@ -986,24 +986,14 @@
       "vsUsualAll": 0.6
      },
      {
-      "matchup": "UCF at Colorado",
-      "market": "TOTAL",
-      "pick": "Under 47.5",
-      "line": 47.5,
-      "price": "-113",
-      "dollars": 3033,
-      "vsUsual": 0.7,
-      "vsUsualAll": 1.4
-     },
-     {
-      "matchup": "Liberty at Missouri State",
-      "market": "SPREAD",
-      "pick": "Missouri State +17.5",
-      "line": 17.5,
-      "price": "-107",
-      "dollars": 990,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.5
+      "matchup": "Michigan State at Rutgers",
+      "market": "ML",
+      "pick": "Michigan State",
+      "line": null,
+      "price": "-122",
+      "dollars": 3735,
+      "vsUsual": 0.9,
+      "vsUsualAll": 1.7
      },
      {
       "matchup": "San Diego State at Washington State",
@@ -1024,6 +1014,16 @@
       "dollars": 1671,
       "vsUsual": 0.4,
       "vsUsualAll": 0.8
+     },
+     {
+      "matchup": "Georgia Tech at Georgia",
+      "market": "SPREAD",
+      "pick": "Georgia Tech",
+      "line": null,
+      "price": null,
+      "dollars": 11548,
+      "vsUsual": 1.7,
+      "vsUsualAll": 3.4
      }
     ]
    }
@@ -1068,16 +1068,6 @@
       "dollars": 910,
       "vsUsual": 1.8,
       "vsUsualAll": 2
-     },
-     {
-      "matchup": "Stonehill Skyhawks at Notre Dame Fighting Irish",
-      "market": "TOTAL",
-      "pick": "Over 149.5",
-      "line": 149.5,
-      "price": "+122",
-      "dollars": 2080,
-      "vsUsual": 4.1,
-      "vsUsualAll": 4.5
      }
     ]
    }
