@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "scannedAt": "2026-11-28T18:48:33.221Z",
+ "scannedAt": "2026-11-28T19:09:41.167Z",
  "sports": {
   "NFL": [
    {
@@ -138,6 +138,36 @@
       "vsUsualAll": 5.6
      },
      {
+      "matchup": "Nuggets at Raptors",
+      "market": "ML",
+      "pick": "Nuggets",
+      "line": null,
+      "price": "-156",
+      "dollars": 610,
+      "vsUsual": 0.4,
+      "vsUsualAll": 4.1
+     },
+     {
+      "matchup": "Lakers at Grizzlies",
+      "market": "ML",
+      "pick": "Lakers",
+      "line": null,
+      "price": "-149",
+      "dollars": 1100,
+      "vsUsual": 0.7,
+      "vsUsualAll": 7.4
+     },
+     {
+      "matchup": "Clippers at Warriors",
+      "market": "ML",
+      "pick": "Warriors",
+      "line": null,
+      "price": "-168",
+      "dollars": 940,
+      "vsUsual": 0.6,
+      "vsUsualAll": 6.4
+     },
+     {
       "matchup": "Suns at Jazz",
       "market": "ML",
       "pick": "Suns",
@@ -148,34 +178,14 @@
       "vsUsualAll": 4.5
      },
      {
-      "matchup": "Clippers at Warriors",
-      "market": "ML",
-      "pick": "Warriors",
-      "line": null,
-      "price": "-168",
-      "dollars": 852,
-      "vsUsual": 0.5,
-      "vsUsualAll": 5.8
-     },
-     {
       "matchup": "Hawks at Knicks",
       "market": "ML",
       "pick": "Knicks",
       "line": null,
-      "price": "-236",
-      "dollars": 1213,
-      "vsUsual": 0.7,
-      "vsUsualAll": 8.2
-     },
-     {
-      "matchup": "Timberwolves at Kings",
-      "market": "ML",
-      "pick": "Timberwolves",
-      "line": null,
-      "price": "-376",
-      "dollars": 790,
-      "vsUsual": 0.5,
-      "vsUsualAll": 5.3
+      "price": "-234",
+      "dollars": 1324,
+      "vsUsual": 0.8,
+      "vsUsualAll": 8.9
      },
      {
       "matchup": "Celtics at Spurs",
@@ -183,9 +193,19 @@
       "pick": "Spurs",
       "line": null,
       "price": "-173",
-      "dollars": 866,
+      "dollars": 868,
       "vsUsual": 0.5,
       "vsUsualAll": 5.9
+     },
+     {
+      "matchup": "Timberwolves at Kings",
+      "market": "ML",
+      "pick": "Timberwolves",
+      "line": null,
+      "price": "-376",
+      "dollars": 1185,
+      "vsUsual": 0.7,
+      "vsUsualAll": 8
      }
     ]
    },
@@ -372,7 +392,7 @@
       "pick": "Avalanche -1.5",
       "line": -1.5,
       "price": "+117",
-      "dollars": 794,
+      "dollars": 936,
       "vsUsual": 0.3,
       "vsUsualAll": 0.1
      },
@@ -605,6 +625,16 @@
       "vsUsualAll": 1.7
      },
      {
+      "matchup": "Southern Miss at Old Dominion",
+      "market": "SPREAD",
+      "pick": "Southern Miss +6.5",
+      "line": 6.5,
+      "price": "-113",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
       "matchup": "Central Michigan at Ball State",
       "market": "TOTAL",
       "pick": "Over 49.5",
@@ -705,6 +735,26 @@
       "vsUsualAll": 1.7
      },
      {
+      "matchup": "Penn State at Maryland",
+      "market": "TOTAL",
+      "pick": "Over 49.5",
+      "line": 49.5,
+      "price": "+122",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "Liberty at Missouri State",
+      "market": "SPREAD",
+      "pick": "Missouri State +17.5",
+      "line": 17.5,
+      "price": "-113",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
       "matchup": "Tennessee at Vanderbilt",
       "market": "TOTAL",
       "pick": "Over 41.5",
@@ -725,16 +775,6 @@
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "Liberty at Missouri State",
-      "market": "SPREAD",
-      "pick": "Missouri State +17.5",
-      "line": 17.5,
-      "price": "-113",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
       "matchup": "LSU at Arkansas",
       "market": "TOTAL",
       "pick": "Under 51.5",
@@ -745,11 +785,31 @@
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "Southern Miss at Old Dominion",
+      "matchup": "Coastal Carolina at James Madison",
       "market": "SPREAD",
-      "pick": "Southern Miss +6.5",
-      "line": 6.5,
-      "price": "-113",
+      "pick": "Coastal Carolina +17.5",
+      "line": 17.5,
+      "price": "-104",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "New Mexico State at Middle Tennessee",
+      "market": "SPREAD",
+      "pick": "New Mexico State -2.5",
+      "line": -2.5,
+      "price": "-117",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "New Mexico State at Middle Tennessee",
+      "market": "TOTAL",
+      "pick": "Under 51.5",
+      "line": 51.5,
+      "price": "-104",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
@@ -770,16 +830,6 @@
       "pick": "Over 61.5",
       "line": 61.5,
       "price": "+113",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
-      "matchup": "Coastal Carolina at James Madison",
-      "market": "SPREAD",
-      "pick": "Coastal Carolina +17.5",
-      "line": 17.5,
-      "price": "-104",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
@@ -825,21 +875,21 @@
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "New Mexico State at Middle Tennessee",
+      "matchup": "Notre Dame at Syracuse",
       "market": "SPREAD",
-      "pick": "New Mexico State -2.5",
-      "line": -2.5,
-      "price": "-117",
+      "pick": "Notre Dame -25.5",
+      "line": -25.5,
+      "price": "+104",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "New Mexico State at Middle Tennessee",
+      "matchup": "Boston College at Miami (FL)",
       "market": "TOTAL",
-      "pick": "Under 51.5",
-      "line": 51.5,
-      "price": "-104",
+      "pick": "Under 53.5",
+      "line": 53.5,
+      "price": "+113",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
@@ -860,26 +910,6 @@
       "pick": "Over 53.5",
       "line": 53.5,
       "price": "-127",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
-      "matchup": "Notre Dame at Syracuse",
-      "market": "SPREAD",
-      "pick": "Notre Dame -25.5",
-      "line": -25.5,
-      "price": "+104",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
-      "matchup": "Boston College at Miami (FL)",
-      "market": "TOTAL",
-      "pick": "Under 53.5",
-      "line": 53.5,
-      "price": "+113",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
@@ -956,6 +986,16 @@
       "vsUsualAll": 0.6
      },
      {
+      "matchup": "UCF at Colorado",
+      "market": "TOTAL",
+      "pick": "Under 47.5",
+      "line": 47.5,
+      "price": "-113",
+      "dollars": 3033,
+      "vsUsual": 0.7,
+      "vsUsualAll": 1.4
+     },
+     {
       "matchup": "Liberty at Missouri State",
       "market": "SPREAD",
       "pick": "Missouri State +17.5",
@@ -976,16 +1016,6 @@
       "vsUsualAll": 0.2
      },
      {
-      "matchup": "UCF at Colorado",
-      "market": "TOTAL",
-      "pick": "Under 47.5",
-      "line": 47.5,
-      "price": "-113",
-      "dollars": 3033,
-      "vsUsual": 0.7,
-      "vsUsualAll": 1.4
-     },
-     {
       "matchup": "Purdue at Indiana",
       "market": "SPREAD",
       "pick": "Purdue +23.5",
@@ -999,27 +1029,6 @@
    }
   ],
   "CBB": [
-   {
-    "id": "bc44b0",
-    "gap": 13.8,
-    "overall": "300-248",
-    "sport": "24-11",
-    "returnPct": 39.1,
-    "last10": "6-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Fordham Rams at Harvard Crimson",
-      "market": "TOTAL",
-      "pick": "Over 138.5",
-      "line": 138.5,
-      "price": "-103",
-      "dollars": 788,
-      "vsUsual": 1.1,
-      "vsUsualAll": 0.4
-     }
-    ]
-   },
    {
     "id": "51176e",
     "gap": 8.1,
@@ -1059,6 +1068,16 @@
       "dollars": 910,
       "vsUsual": 1.8,
       "vsUsualAll": 2
+     },
+     {
+      "matchup": "Stonehill Skyhawks at Notre Dame Fighting Irish",
+      "market": "TOTAL",
+      "pick": "Over 149.5",
+      "line": 149.5,
+      "price": "+122",
+      "dollars": 2080,
+      "vsUsual": 4.1,
+      "vsUsualAll": 4.5
      }
     ]
    }
