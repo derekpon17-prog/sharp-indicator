@@ -1,0 +1,166 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 2 new sharp-money sides",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 10:28am CT",
+   "sections": [
+    {
+     "heading": "NBA - 4:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Magic at Wizards",
+       "time": "4:10pm CT",
+       "tag": {
+        "t": "EDGE - WIZARDS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Wizards ML +150",
+       "price": "+150",
+       "for": {
+        "team": "WIZARDS",
+        "rows": [
+         {
+          "team": "Wizards",
+          "wallet": "CFOTL #d6ca9b",
+          "wid": "d6ca9b",
+          "market": "ML +150",
+          "mk": "ML",
+          "record": "14-9",
+          "roi": 58,
+          "dollars": 3518,
+          "note": "1.8x usual, L10 5-5",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Wizards",
+          "wallet": "suntori #a0cff6",
+          "wid": "a0cff6",
+          "market": "SPREAD +4.5 -114",
+          "mk": "SPREAD",
+          "record": "121-84",
+          "roi": 27.2,
+          "dollars": 992,
+          "note": "1.3x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "WIZARDS",
+         "dollars": 4510,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 9,
+       "callout": {
+        "plain": "Quality wallet 14-9 (+58% ROI) on WIZARDS - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "NEW $992 on Wizards +4.5 - kickoff in 5h 24m - SITE LOCK: Wizards ML 1u (wallet money behind it)"
+      }
+     ]
+    },
+    {
+     "heading": "NHL - 6:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Maple Leafs at Penguins",
+       "time": "6:10pm CT",
+       "tag": {
+        "t": "EDGE - MAPLE LEAFS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Maple Leafs ML +108",
+       "price": "+108",
+       "for": {
+        "team": "MAPLE LEAFS",
+        "rows": [
+         {
+          "team": "Maple Leafs",
+          "wallet": "purplegatto #2f2a9e",
+          "wid": "2f2a9e",
+          "market": "ML +108",
+          "mk": "ML",
+          "record": "13-4",
+          "roi": 15.5,
+          "dollars": 1737,
+          "note": "0.6x usual, L10 4-6",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NHL ML · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "PENGUINS",
+        "rows": [
+         {
+          "team": "Penguins",
+          "wallet": "keeptheblueflagflyinghigh #85aa98",
+          "wid": "85aa98",
+          "market": "ML -121",
+          "mk": "ML",
+          "record": "15-15",
+          "roi": 4.9,
+          "dollars": 1380,
+          "note": "0.1x usual, L10 2-8",
+          "status": {
+           "t": "COLD",
+           "c": "red"
+          },
+          "recLabel": "NHL ML · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "MAPLE LEAFS",
+         "dollars": 1737,
+         "pct": 56,
+         "c": "green"
+        },
+        {
+         "team": "PENGUINS",
+         "dollars": 1380,
+         "pct": 44,
+         "c": "grey"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 13-4 (+16% ROI) on MAPLE LEAFS - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "NEW $1.4K on Penguins - kickoff in 7h 24m"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
