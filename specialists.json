@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "scannedAt": "2026-11-28T14:14:18.840Z",
+ "scannedAt": "2026-11-28T14:46:54.101Z",
  "sports": {
   "NFL": [
    {
@@ -153,7 +153,7 @@
       "pick": "Knicks",
       "line": null,
       "price": "-237",
-      "dollars": 1077,
+      "dollars": 1079,
       "vsUsual": 0.7,
       "vsUsualAll": 7.3
      },
@@ -478,16 +478,6 @@
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "UCF at Colorado",
-      "market": "TOTAL",
-      "pick": "Over 49.5",
-      "line": 49.5,
-      "price": "-104",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
       "matchup": "Boise State at Colorado State",
       "market": "SPREAD",
       "pick": "Colorado State +23.5",
@@ -580,6 +570,16 @@
       "vsUsualAll": 0.6
      },
      {
+      "matchup": "Kansas State at Iowa State",
+      "market": "ML",
+      "pick": "Iowa State",
+      "line": null,
+      "price": "-186",
+      "dollars": 2216,
+      "vsUsual": 0.5,
+      "vsUsualAll": 1
+     },
+     {
       "matchup": "Illinois at Northwestern",
       "market": "SPREAD",
       "pick": "Northwestern -2.5",
@@ -641,6 +641,27 @@
       "dollars": 788,
       "vsUsual": 1.1,
       "vsUsualAll": 0.4
+     }
+    ]
+   },
+   {
+    "id": "51176e",
+    "gap": 8.1,
+    "overall": "257-215",
+    "sport": "5-3",
+    "returnPct": 37.6,
+    "last10": "5-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Delaware Fightin' Blue Hens at Stony Brook Seawolves",
+      "market": "SPREAD",
+      "pick": "Delaware Fightin' Blue Hens +6.5",
+      "line": 6.5,
+      "price": "-111",
+      "dollars": 3000,
+      "vsUsual": 1,
+      "vsUsualAll": 2.6
      }
     ]
    },
