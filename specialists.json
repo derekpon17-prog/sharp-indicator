@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-29T19:32:25.456Z",
+ "scannedAt": "2026-11-29T19:47:43.013Z",
  "sports": {
   "NFL": [
    {
@@ -96,6 +96,16 @@
     "bettingBig": true,
     "tonight": [
      {
+      "matchup": "Falcons at Vikings",
+      "market": "SPREAD",
+      "pick": "Falcons",
+      "line": null,
+      "price": null,
+      "dollars": 14113,
+      "vsUsual": 0.4,
+      "vsUsualAll": 2.6
+     },
+     {
       "matchup": "Ravens at Texans",
       "market": "ML",
       "pick": "Ravens",
@@ -116,24 +126,14 @@
       "vsUsualAll": 1.6
      },
      {
-      "matchup": "Falcons at Vikings",
-      "market": "SPREAD",
-      "pick": "Falcons",
-      "line": 6.5,
-      "price": "+129",
-      "dollars": 5313,
-      "vsUsual": 0.2,
-      "vsUsualAll": 1.6
-     },
-     {
       "matchup": "Giants at Colts",
       "market": "ML",
       "pick": "Giants",
       "line": null,
-      "price": "-151",
-      "dollars": 45113,
+      "price": "-149",
+      "dollars": 46183,
       "vsUsual": 1.9,
-      "vsUsualAll": 13.4
+      "vsUsualAll": 13.7
      },
      {
       "matchup": "Jets at Dolphins",
@@ -185,6 +185,16 @@
       "dollars": 2111,
       "vsUsual": 0.2,
       "vsUsualAll": 0.2
+     },
+     {
+      "matchup": "Seahawks at 49ers",
+      "market": "ML",
+      "pick": "49ers",
+      "line": null,
+      "price": "+113",
+      "dollars": 852,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.1
      },
      {
       "matchup": "Commanders at Cardinals",
@@ -274,7 +284,7 @@
      {
       "matchup": "Pelicans at Trail Blazers",
       "market": "TOTAL",
-      "pick": "Over",
+      "pick": "Over 230.5",
       "line": null,
       "price": null,
       "dollars": 1010,
@@ -318,7 +328,7 @@
       "pick": "Heat",
       "line": null,
       "price": "-104",
-      "dollars": 1924,
+      "dollars": 1938,
       "vsUsual": 0.4,
       "vsUsualAll": 0.3
      }
@@ -342,6 +352,16 @@
       "dollars": 1827,
       "vsUsual": 2.4,
       "vsUsualAll": 0.5
+     },
+     {
+      "matchup": "Pelicans at Trail Blazers",
+      "market": "TOTAL",
+      "pick": "Over 230.5",
+      "line": 230.5,
+      "price": "+104",
+      "dollars": 829,
+      "vsUsual": 1.1,
+      "vsUsualAll": 0.2
      },
      {
       "matchup": "Heat at Cavaliers",
@@ -372,9 +392,9 @@
       "pick": "Bruins",
       "line": null,
       "price": "-270",
-      "dollars": 2379,
+      "dollars": 2553,
       "vsUsual": 0.9,
-      "vsUsualAll": 0.2
+      "vsUsualAll": 0.3
      },
      {
       "matchup": "Wild at Blackhawks",
@@ -392,7 +412,7 @@
       "pick": "Hurricanes",
       "line": null,
       "price": "-199",
-      "dollars": 549,
+      "dollars": 598,
       "vsUsual": 0.2,
       "vsUsualAll": 0.1
      }
@@ -471,6 +491,39 @@
     ]
    }
   ],
+  "CFB": [
+   {
+    "id": "858392",
+    "gap": 0.9,
+    "overall": "86-47",
+    "sport": "59-31",
+    "returnPct": 23.5,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Texas Tech at Utah",
+      "market": "ML",
+      "pick": "Texas Tech",
+      "line": null,
+      "price": "+133",
+      "dollars": 2735,
+      "vsUsual": 0.6,
+      "vsUsualAll": 0.9
+     },
+     {
+      "matchup": "Toledo at Buffalo",
+      "market": "SPREAD",
+      "pick": "Buffalo +7.5",
+      "line": 7.5,
+      "price": "-110",
+      "dollars": 1887,
+      "vsUsual": 0.4,
+      "vsUsualAll": 0.6
+     }
+    ]
+   }
+  ],
   "CBB": [
    {
     "id": "9bc9a1",
@@ -511,39 +564,6 @@
       "dollars": 2143,
       "vsUsual": 4.3,
       "vsUsualAll": 4.7
-     }
-    ]
-   }
-  ],
-  "CFB": [
-   {
-    "id": "858392",
-    "gap": 0.9,
-    "overall": "86-47",
-    "sport": "59-31",
-    "returnPct": 23.5,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Texas Tech at Utah",
-      "market": "ML",
-      "pick": "Texas Tech",
-      "line": null,
-      "price": "+133",
-      "dollars": 2735,
-      "vsUsual": 0.6,
-      "vsUsualAll": 0.9
-     },
-     {
-      "matchup": "Toledo at Buffalo",
-      "market": "SPREAD",
-      "pick": "Buffalo +7.5",
-      "line": 7.5,
-      "price": "-110",
-      "dollars": 1887,
-      "vsUsual": 0.4,
-      "vsUsualAll": 0.6
      }
     ]
    }
