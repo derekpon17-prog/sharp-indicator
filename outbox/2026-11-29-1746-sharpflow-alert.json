@@ -1,0 +1,144 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 5:33pm CT",
+   "sections": [
+    {
+     "heading": "NFL - 7:20PM CT",
+     "picks": [
+      {
+       "eyebrow": "Raiders at Browns",
+       "time": "7:20pm CT",
+       "tag": {
+        "t": "EDGE - BROWNS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Browns -3.5 -113",
+       "price": "-113",
+       "for": {
+        "team": "BROWNS",
+        "rows": [
+         {
+          "team": "Browns",
+          "wallet": "ic4cream #bc44b0",
+          "wid": "bc44b0",
+          "market": "SPREAD -3.5 -113",
+          "mk": "SPREAD",
+          "record": "15-8",
+          "roi": 31,
+          "dollars": 3504,
+          "note": "0.5x usual, L10 7-3",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "NFL SPREAD · all-time record"
+         },
+         {
+          "team": "Browns",
+          "wallet": "ferdinand2 #70be3f",
+          "wid": "70be3f",
+          "market": "SPREAD -3.5 -113",
+          "mk": "SPREAD",
+          "record": "10-4",
+          "roi": 27.8,
+          "dollars": 1060,
+          "note": "0.4x usual, L10 6-4 · SAME WALLET as its ML row",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NFL SPREAD · all-time record"
+         },
+         {
+          "team": "Browns",
+          "wallet": "ferdinand2 #70be3f",
+          "wid": "70be3f",
+          "market": "ML -213",
+          "mk": "ML",
+          "record": "2-2",
+          "roi": -9.4,
+          "dollars": 680,
+          "note": "0.2x usual, only 4 bets here · SAME WALLET as its SPREAD row",
+          "status": {
+           "t": "THIN - 4 bets here - not counted",
+           "c": "red"
+          },
+          "recLabel": "NFL ML · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "RAIDERS",
+        "rows": [
+         {
+          "team": "Raiders",
+          "wallet": "royalestake #dfa240",
+          "wid": "dfa240",
+          "market": "SPREAD +6.5 -108",
+          "mk": "SPREAD",
+          "record": "10-6",
+          "roi": 5.9,
+          "dollars": 2600,
+          "note": "0.9x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NFL SPREAD · all-time record"
+         },
+         {
+          "team": "Raiders",
+          "wallet": "C #b77626",
+          "wid": "b77626",
+          "market": "SPREAD +14.5 -355",
+          "mk": "SPREAD",
+          "record": "22-4",
+          "roi": 6.4,
+          "dollars": 2000,
+          "note": "1.4x usual, L10 10-0",
+          "status": {
+           "t": "HOT (last 10: 10-0)",
+           "c": "gold"
+          },
+          "recLabel": "NFL SPREAD · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "RAIDERS",
+         "dollars": 4600,
+         "pct": 47,
+         "c": "grey"
+        },
+        {
+         "team": "BROWNS",
+         "dollars": 5244,
+         "pct": 53,
+         "c": "green"
+        }
+       ],
+       "confidence": 6,
+       "callout": {
+        "plain": "Quality wallet 10-4 (+28% ROI) on BROWNS - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "NEW $4.6K on Raiders - kickoff in 1h 33m - SITE LOCK: Browns ML 2u (wallet money behind it)"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
