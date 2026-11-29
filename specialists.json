@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-29T19:10:49.606Z",
+ "scannedAt": "2026-11-29T19:32:25.456Z",
  "sports": {
   "NFL": [
    {
@@ -101,7 +101,7 @@
       "pick": "Ravens",
       "line": null,
       "price": "+178",
-      "dollars": 61311,
+      "dollars": 61399,
       "vsUsual": 2.5,
       "vsUsualAll": 18.2
      },
@@ -136,16 +136,6 @@
       "vsUsualAll": 13.4
      },
      {
-      "matchup": "Giants at Colts",
-      "market": "TOTAL",
-      "pick": "Under 42.5",
-      "line": 42.5,
-      "price": "-113",
-      "dollars": 10647,
-      "vsUsual": 0.4,
-      "vsUsualAll": 3.2
-     },
-     {
       "matchup": "Jets at Dolphins",
       "market": "ML",
       "pick": "Dolphins",
@@ -154,16 +144,6 @@
       "dollars": 57485,
       "vsUsual": 2.4,
       "vsUsualAll": 17.1
-     },
-     {
-      "matchup": "Titans at Jaguars",
-      "market": "ML",
-      "pick": "Jaguars",
-      "line": null,
-      "price": "-669",
-      "dollars": 50103,
-      "vsUsual": 2.1,
-      "vsUsualAll": 14.9
      },
      {
       "matchup": "Saints at Bengals",
@@ -392,8 +372,8 @@
       "pick": "Bruins",
       "line": null,
       "price": "-270",
-      "dollars": 2238,
-      "vsUsual": 0.8,
+      "dollars": 2379,
+      "vsUsual": 0.9,
       "vsUsualAll": 0.2
      },
      {
@@ -412,7 +392,7 @@
       "pick": "Hurricanes",
       "line": null,
       "price": "-199",
-      "dollars": 524,
+      "dollars": 549,
       "vsUsual": 0.2,
       "vsUsualAll": 0.1
      }
@@ -491,39 +471,6 @@
     ]
    }
   ],
-  "CFB": [
-   {
-    "id": "858392",
-    "gap": 0.9,
-    "overall": "86-47",
-    "sport": "59-31",
-    "returnPct": 23.5,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Texas Tech at Utah",
-      "market": "ML",
-      "pick": "Texas Tech",
-      "line": null,
-      "price": "+133",
-      "dollars": 2735,
-      "vsUsual": 0.6,
-      "vsUsualAll": 0.9
-     },
-     {
-      "matchup": "Toledo at Buffalo",
-      "market": "SPREAD",
-      "pick": "Buffalo +7.5",
-      "line": 7.5,
-      "price": "-110",
-      "dollars": 1887,
-      "vsUsual": 0.4,
-      "vsUsualAll": 0.6
-     }
-    ]
-   }
-  ],
   "CBB": [
    {
     "id": "9bc9a1",
@@ -564,6 +511,39 @@
       "dollars": 2143,
       "vsUsual": 4.3,
       "vsUsualAll": 4.7
+     }
+    ]
+   }
+  ],
+  "CFB": [
+   {
+    "id": "858392",
+    "gap": 0.9,
+    "overall": "86-47",
+    "sport": "59-31",
+    "returnPct": 23.5,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Texas Tech at Utah",
+      "market": "ML",
+      "pick": "Texas Tech",
+      "line": null,
+      "price": "+133",
+      "dollars": 2735,
+      "vsUsual": 0.6,
+      "vsUsualAll": 0.9
+     },
+     {
+      "matchup": "Toledo at Buffalo",
+      "market": "SPREAD",
+      "pick": "Buffalo +7.5",
+      "line": 7.5,
+      "price": "-110",
+      "dollars": 1887,
+      "vsUsual": 0.4,
+      "vsUsualAll": 0.6
      }
     ]
    }
