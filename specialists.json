@@ -1,8 +1,29 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-29T23:20:23.161Z",
+ "scannedAt": "2026-11-29T23:33:43.792Z",
  "sports": {
   "NFL": [
+   {
+    "id": "b77626",
+    "gap": 22,
+    "overall": "101-78",
+    "sport": "29-8",
+    "returnPct": 5.1,
+    "last10": "10-0",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Raiders at Browns",
+      "market": "SPREAD",
+      "pick": "Raiders",
+      "line": 14.5,
+      "price": "-355",
+      "dollars": 2000,
+      "vsUsual": 1.4,
+      "vsUsualAll": 0.6
+     }
+    ]
+   },
    {
     "id": "06c80c",
     "gap": 11.3,
@@ -44,16 +65,6 @@
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Seahawks at 49ers",
-      "market": "ML",
-      "pick": "49ers",
-      "line": null,
-      "price": "+113",
-      "dollars": 852,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.1
-     },
-     {
       "matchup": "Commanders at Cardinals",
       "market": "ML",
       "pick": "Cardinals",
@@ -61,6 +72,16 @@
       "price": "+285",
       "dollars": 524,
       "vsUsual": 0,
+      "vsUsualAll": 0.1
+     },
+     {
+      "matchup": "Seahawks at 49ers",
+      "market": "ML",
+      "pick": "49ers",
+      "line": null,
+      "price": "+113",
+      "dollars": 852,
+      "vsUsual": 0.1,
       "vsUsualAll": 0.1
      }
     ]
@@ -74,16 +95,6 @@
     "last10": "4-6",
     "bettingBig": false,
     "tonight": [
-     {
-      "matchup": "Seahawks at 49ers",
-      "market": "ML",
-      "pick": "49ers",
-      "line": null,
-      "price": "-148",
-      "dollars": 634,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.6
-     },
      {
       "matchup": "Commanders at Cardinals",
       "market": "ML",
@@ -103,6 +114,16 @@
       "dollars": 874,
       "vsUsual": 0.1,
       "vsUsualAll": 0.8
+     },
+     {
+      "matchup": "Seahawks at 49ers",
+      "market": "ML",
+      "pick": "49ers",
+      "line": null,
+      "price": "-148",
+      "dollars": 634,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.6
      }
     ]
    },
@@ -134,27 +155,6 @@
       "dollars": 3504,
       "vsUsual": 0.5,
       "vsUsualAll": 1.7
-     }
-    ]
-   },
-   {
-    "id": "918f62",
-    "gap": 7.3,
-    "overall": "29-18",
-    "sport": "29-13",
-    "returnPct": 33.9,
-    "last10": "5-5",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Seahawks at 49ers",
-      "market": "ML",
-      "pick": "49ers",
-      "line": null,
-      "price": "+104",
-      "dollars": 1969,
-      "vsUsual": 1.2,
-      "vsUsualAll": 2.6
      }
     ]
    }
@@ -212,16 +212,6 @@
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Lakers at Grizzlies",
-      "market": "ML",
-      "pick": "Grizzlies",
-      "line": null,
-      "price": "+178",
-      "dollars": 720,
-      "vsUsual": 0.3,
-      "vsUsualAll": 0.7
-     },
-     {
       "matchup": "Pelicans at Trail Blazers",
       "market": "ML",
       "pick": "Trail Blazers",
@@ -234,7 +224,7 @@
      {
       "matchup": "Pelicans at Trail Blazers",
       "market": "TOTAL",
-      "pick": "Over 230.5",
+      "pick": "Over",
       "line": null,
       "price": null,
       "dollars": 1010,
@@ -292,16 +282,6 @@
       "dollars": 2000,
       "vsUsual": 1.2,
       "vsUsualAll": 0.9
-     },
-     {
-      "matchup": "Celtics at Spurs",
-      "market": "SPREAD",
-      "pick": "Celtics +4.5",
-      "line": 4.5,
-      "price": "-113",
-      "dollars": 2120,
-      "vsUsual": 1.3,
-      "vsUsualAll": 1
      }
     ]
    }
