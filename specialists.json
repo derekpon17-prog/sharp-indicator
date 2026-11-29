@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-29T17:36:16.413Z",
+ "scannedAt": "2026-11-29T17:49:03.022Z",
  "sports": {
   "NFL": [
    {
@@ -41,6 +41,37 @@
       "price": "-104",
       "dollars": 1020,
       "vsUsual": 0.3,
+      "vsUsualAll": 0.3
+     }
+    ]
+   },
+   {
+    "id": "06c80c",
+    "gap": 11.3,
+    "overall": "180-191",
+    "sport": "79-53",
+    "returnPct": 15.4,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Giants at Colts",
+      "market": "SPREAD",
+      "pick": "Colts +4.5",
+      "line": null,
+      "price": null,
+      "dollars": 32958,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.3
+     },
+     {
+      "matchup": "Jets at Dolphins",
+      "market": "TOTAL",
+      "pick": "Under 38.5",
+      "line": 38.5,
+      "price": "+117",
+      "dollars": 21281,
+      "vsUsual": 0.1,
       "vsUsualAll": 0.3
      }
     ]
@@ -87,12 +118,32 @@
      {
       "matchup": "Falcons at Vikings",
       "market": "TOTAL",
-      "pick": "Under 40.5",
+      "pick": "Under",
       "line": 40.5,
       "price": "+117",
       "dollars": 63349,
       "vsUsual": 2.6,
       "vsUsualAll": 18.8
+     },
+     {
+      "matchup": "Ravens at Texans",
+      "market": "ML",
+      "pick": "Ravens",
+      "line": null,
+      "price": "+270",
+      "dollars": 22175,
+      "vsUsual": 0.9,
+      "vsUsualAll": 6.6
+     },
+     {
+      "matchup": "Titans at Jaguars",
+      "market": "ML",
+      "pick": "Jaguars",
+      "line": null,
+      "price": "-669",
+      "dollars": 34571,
+      "vsUsual": 1.4,
+      "vsUsualAll": 10.3
      }
     ]
    },
@@ -114,107 +165,6 @@
       "dollars": 524,
       "vsUsual": 0,
       "vsUsualAll": 0.1
-     }
-    ]
-   },
-   {
-    "id": "5fcee5",
-    "gap": 8.6,
-    "overall": "315-177",
-    "sport": "53-20",
-    "returnPct": 7.4,
-    "last10": "4-6",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Giants at Colts",
-      "market": "ML",
-      "pick": "Giants",
-      "line": null,
-      "price": "-285",
-      "dollars": 5108,
-      "vsUsual": 0.7,
-      "vsUsualAll": 4.4
-     },
-     {
-      "matchup": "Giants at Colts",
-      "market": "SPREAD",
-      "pick": "Giants -2.5",
-      "line": -2.5,
-      "price": "-163",
-      "dollars": 534,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.5
-     },
-     {
-      "matchup": "Seahawks at 49ers",
-      "market": "ML",
-      "pick": "49ers",
-      "line": null,
-      "price": "-148",
-      "dollars": 634,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.6
-     },
-     {
-      "matchup": "Falcons at Vikings",
-      "market": "ML",
-      "pick": "Vikings",
-      "line": null,
-      "price": "-288",
-      "dollars": 807,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.7
-     },
-     {
-      "matchup": "Ravens at Texans",
-      "market": "ML",
-      "pick": "Texans",
-      "line": null,
-      "price": "-270",
-      "dollars": 1768,
-      "vsUsual": 0.2,
-      "vsUsualAll": 1.5
-     },
-     {
-      "matchup": "Commanders at Cardinals",
-      "market": "ML",
-      "pick": "Commanders",
-      "line": null,
-      "price": "-317",
-      "dollars": 864,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.8
-     },
-     {
-      "matchup": "Titans at Jaguars",
-      "market": "ML",
-      "pick": "Jaguars",
-      "line": null,
-      "price": "-801",
-      "dollars": 1077,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.9
-     },
-     {
-      "matchup": "Saints at Bengals",
-      "market": "ML",
-      "pick": "Bengals",
-      "line": null,
-      "price": "-525",
-      "dollars": 3017,
-      "vsUsual": 0.4,
-      "vsUsualAll": 2.6
-     },
-     {
-      "matchup": "Saints at Bengals",
-      "market": "SPREAD",
-      "pick": "Bengals",
-      "line": -4.5,
-      "price": "-203",
-      "dollars": 535,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.5
      }
     ]
    }
