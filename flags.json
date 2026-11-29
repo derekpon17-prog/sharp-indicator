@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-29T21:24:15.980Z",
+ "scannedAt": "2026-11-29T21:46:47.785Z",
  "sides": [
   {
    "tail": true,
@@ -9,7 +9,7 @@
    "market": "ML",
    "pick": "Heat",
    "kickoffEt": "Sun, Nov 29, 3:42 PM",
-   "dollars": 81952,
+   "dollars": 81965,
    "oppDollars": 3060,
    "wallets": 4,
    "maxVsUsual": 1.1,
@@ -64,7 +64,7 @@
    "pick": "Seahawks",
    "kickoffEt": "Sun, Nov 29, 4:25 PM",
    "dollars": 41826,
-   "oppDollars": 33233,
+   "oppDollars": 33230,
    "wallets": 2,
    "maxVsUsual": 6.5,
    "price": "-113",
@@ -90,10 +90,10 @@
    "market": "TOTAL",
    "pick": "Under",
    "kickoffEt": "Sun, Nov 29, 4:25 PM",
-   "dollars": 33725,
+   "dollars": 70479,
    "oppDollars": 0,
    "wallets": 1,
-   "maxVsUsual": 0.2,
+   "maxVsUsual": 0.3,
    "size": "under 0.5x",
    "mktRecord": "14-4",
    "mktRoi": 53.6,
@@ -143,7 +143,7 @@
    "market": "ML",
    "pick": "Spurs",
    "kickoffEt": "Sun, Nov 29, 4:12 PM",
-   "dollars": 42336,
+   "dollars": 42346,
    "oppDollars": 11348,
    "wallets": 3,
    "maxVsUsual": 0.5,
@@ -170,7 +170,7 @@
    "market": "ML",
    "pick": "Grizzlies",
    "kickoffEt": "Sun, Nov 29, 4:10 PM",
-   "dollars": 55626,
+   "dollars": 55863,
    "oppDollars": 0,
    "wallets": 3,
    "maxVsUsual": 0.8,
@@ -186,6 +186,33 @@
     "sizing": 0,
     "quality": 0,
     "pooled": 4,
+    "unopposed": 3,
+    "contested": 0
+   }
+  },
+  {
+   "tail": false,
+   "sport": "NBA",
+   "matchup": "Clippers at Warriors",
+   "market": "ML",
+   "pick": "Clippers",
+   "kickoffEt": "Sun, Nov 29, 8:40 PM",
+   "dollars": 3722,
+   "oppDollars": 0,
+   "wallets": 1,
+   "maxVsUsual": 1.5,
+   "price": "+138",
+   "size": "1x",
+   "mktRecord": "17-12",
+   "mktRoi": 34.1,
+   "l30Roi": 33,
+   "contested": false,
+   "sfPoints": 24,
+   "parts": {
+    "money": 8,
+    "sizing": 7,
+    "quality": 6,
+    "pooled": 0,
     "unopposed": 3,
     "contested": 0
    }
@@ -219,46 +246,19 @@
   {
    "tail": false,
    "sport": "NHL",
-   "matchup": "Wild at Blackhawks",
-   "market": "ML",
-   "pick": "Blackhawks",
-   "kickoffEt": "Sun, Nov 29, 2:08 PM",
-   "dollars": 9093,
-   "oppDollars": 0,
-   "wallets": 2,
-   "maxVsUsual": 0.3,
-   "price": "+213",
-   "size": "under 0.5x",
-   "mktRecord": "4-1",
-   "mktRoi": 106.5,
-   "l30Roi": 105.8,
-   "contested": false,
-   "sfPoints": 23,
-   "parts": {
-    "money": 12,
-    "sizing": 0,
-    "quality": 4,
-    "pooled": 4,
-    "unopposed": 3,
-    "contested": 0
-   }
-  },
-  {
-   "tail": false,
-   "sport": "NHL",
    "matchup": "Canucks at Bruins",
    "market": "ML",
    "pick": "Bruins",
    "kickoffEt": "Sun, Nov 29, 5:00 PM",
-   "dollars": 6522,
+   "dollars": 6654,
    "oppDollars": 0,
    "wallets": 3,
    "maxVsUsual": 1,
    "price": "-270",
-   "size": "1x",
-   "mktRecord": "13-7",
-   "mktRoi": 9.3,
-   "l30Roi": 23.1,
+   "size": "under 0.5x",
+   "mktRecord": "13-13",
+   "mktRoi": 23.3,
+   "l30Roi": 42.4,
    "contested": false,
    "sfPoints": 23,
    "parts": {
@@ -304,7 +304,7 @@
    "market": "ML",
    "pick": "49ers",
    "kickoffEt": "Sun, Nov 29, 4:25 PM",
-   "dollars": 33233,
+   "dollars": 33230,
    "oppDollars": 41826,
    "wallets": 6,
    "maxVsUsual": 0.1,
@@ -332,7 +332,7 @@
    "pick": "Celtics",
    "kickoffEt": "Sun, Nov 29, 4:12 PM",
    "dollars": 11348,
-   "oppDollars": 42336,
+   "oppDollars": 42346,
    "wallets": 3,
    "maxVsUsual": 1.5,
    "price": "+163",
@@ -349,32 +349,6 @@
     "pooled": 4,
     "unopposed": 0,
     "contested": -8
-   }
-  },
-  {
-   "tail": false,
-   "sport": "NHL",
-   "matchup": "Wild at Blackhawks",
-   "market": "TOTAL",
-   "pick": "Under",
-   "kickoffEt": "Sun, Nov 29, 2:08 PM",
-   "dollars": 5270,
-   "oppDollars": 0,
-   "wallets": 1,
-   "maxVsUsual": 0.5,
-   "size": "under 0.5x",
-   "mktRecord": "12-6",
-   "mktRoi": 66.6,
-   "l30Roi": 42.4,
-   "contested": false,
-   "sfPoints": 21,
-   "parts": {
-    "money": 12,
-    "sizing": 0,
-    "quality": 6,
-    "pooled": 0,
-    "unopposed": 3,
-    "contested": 0
    }
   },
   {
@@ -428,6 +402,33 @@
     "pooled": 4,
     "unopposed": 0,
     "contested": -8
+   }
+  },
+  {
+   "tail": false,
+   "sport": "NHL",
+   "matchup": "Canucks at Bruins",
+   "market": "SPREAD",
+   "pick": "Bruins -1.5",
+   "kickoffEt": "Sun, Nov 29, 5:00 PM",
+   "dollars": 2553,
+   "oppDollars": 0,
+   "wallets": 1,
+   "maxVsUsual": 0.3,
+   "price": "-108",
+   "size": "under 0.5x",
+   "mktRecord": "6-4",
+   "mktRoi": 74.3,
+   "l30Roi": 42.4,
+   "contested": false,
+   "sfPoints": 17,
+   "parts": {
+    "money": 8,
+    "sizing": 0,
+    "quality": 6,
+    "pooled": 0,
+    "unopposed": 3,
+    "contested": 0
    }
   },
   {
@@ -540,33 +541,6 @@
   },
   {
    "tail": false,
-   "sport": "NBA",
-   "matchup": "Celtics at Spurs",
-   "market": "TOTAL",
-   "pick": "Over 215.5",
-   "kickoffEt": "Sun, Nov 29, 4:12 PM",
-   "dollars": 14314,
-   "oppDollars": 0,
-   "wallets": 1,
-   "maxVsUsual": 0.2,
-   "price": "-104",
-   "size": "under 0.5x",
-   "mktRecord": "11-11",
-   "mktRoi": 22.3,
-   "l30Roi": 16.2,
-   "contested": false,
-   "sfPoints": 15,
-   "parts": {
-    "money": 12,
-    "sizing": 0,
-    "quality": 0,
-    "pooled": 0,
-    "unopposed": 3,
-    "contested": 0
-   }
-  },
-  {
-   "tail": false,
    "sport": "NFL",
    "matchup": "Patriots at Chargers",
    "market": "SPREAD",
@@ -587,33 +561,6 @@
     "sizing": 0,
     "quality": 0,
     "pooled": 0,
-    "unopposed": 3,
-    "contested": 0
-   }
-  },
-  {
-   "tail": false,
-   "sport": "NFL",
-   "matchup": "Ravens at Texans",
-   "market": "ML",
-   "pick": "Texans",
-   "kickoffEt": "Sun, Nov 29, 1:02 PM",
-   "dollars": 4323,
-   "oppDollars": 0,
-   "wallets": 2,
-   "maxVsUsual": 0.9,
-   "price": "-270",
-   "size": "0.5x",
-   "mktRecord": "4-5",
-   "mktRoi": 15.6,
-   "l30Roi": 66.7,
-   "contested": false,
-   "sfPoints": 15,
-   "parts": {
-    "money": 8,
-    "sizing": 0,
-    "quality": 0,
-    "pooled": 4,
     "unopposed": 3,
     "contested": 0
    }
@@ -648,12 +595,65 @@
   {
    "tail": false,
    "sport": "NBA",
+   "matchup": "Pelicans at Trail Blazers",
+   "market": "TOTAL",
+   "pick": "Over 230.5",
+   "kickoffEt": "Sun, Nov 29, 6:10 PM",
+   "dollars": 1839,
+   "oppDollars": 0,
+   "wallets": 2,
+   "maxVsUsual": 1.1,
+   "size": "under 0.5x",
+   "mktRecord": "42-34",
+   "mktRoi": 16.3,
+   "l30Roi": 21.9,
+   "contested": false,
+   "sfPoints": 15,
+   "parts": {
+    "money": 4,
+    "sizing": 4,
+    "quality": 0,
+    "pooled": 4,
+    "unopposed": 3,
+    "contested": 0
+   }
+  },
+  {
+   "tail": false,
+   "sport": "NBA",
+   "matchup": "Lakers at Grizzlies",
+   "market": "TOTAL",
+   "pick": "Over 228.5",
+   "kickoffEt": "Sun, Nov 29, 4:10 PM",
+   "dollars": 1143,
+   "oppDollars": 0,
+   "wallets": 1,
+   "maxVsUsual": 1.5,
+   "price": "+136",
+   "size": "1.5x and up",
+   "mktRecord": "132-112",
+   "mktRoi": -18.7,
+   "l30Roi": 6,
+   "contested": false,
+   "sfPoints": 14,
+   "parts": {
+    "money": 4,
+    "sizing": 7,
+    "quality": 0,
+    "pooled": 0,
+    "unopposed": 3,
+    "contested": 0
+   }
+  },
+  {
+   "tail": false,
+   "sport": "NBA",
    "matchup": "Heat at Cavaliers",
    "market": "ML",
    "pick": "Cavaliers",
    "kickoffEt": "Sun, Nov 29, 3:42 PM",
    "dollars": 3060,
-   "oppDollars": 81952,
+   "oppDollars": 81965,
    "wallets": 1,
    "maxVsUsual": 1.5,
    "price": "-104",
@@ -670,33 +670,6 @@
     "pooled": 0,
     "unopposed": 0,
     "contested": -8
-   }
-  },
-  {
-   "tail": false,
-   "sport": "NBA",
-   "matchup": "Clippers at Warriors",
-   "market": "ML",
-   "pick": "Clippers",
-   "kickoffEt": "Sun, Nov 29, 8:40 PM",
-   "dollars": 1430,
-   "oppDollars": 0,
-   "wallets": 1,
-   "maxVsUsual": 0.6,
-   "price": "+138",
-   "size": "0.5x",
-   "mktRecord": "17-12",
-   "mktRoi": 34.1,
-   "l30Roi": 33,
-   "contested": false,
-   "sfPoints": 13,
-   "parts": {
-    "money": 4,
-    "sizing": 0,
-    "quality": 6,
-    "pooled": 0,
-    "unopposed": 3,
-    "contested": 0
    }
   },
   {
@@ -889,39 +862,13 @@
   },
   {
    "tail": false,
-   "sport": "NBA",
-   "matchup": "Pelicans at Trail Blazers",
-   "market": "TOTAL",
-   "pick": "Over",
-   "kickoffEt": "Sun, Nov 29, 6:10 PM",
-   "dollars": 1010,
-   "oppDollars": 0,
-   "wallets": 1,
-   "maxVsUsual": 0.2,
-   "size": "under 0.5x",
-   "mktRecord": "42-34",
-   "mktRoi": 16.3,
-   "l30Roi": 21.9,
-   "contested": false,
-   "sfPoints": 7,
-   "parts": {
-    "money": 4,
-    "sizing": 0,
-    "quality": 0,
-    "pooled": 0,
-    "unopposed": 3,
-    "contested": 0
-   }
-  },
-  {
-   "tail": false,
    "sport": "NFL",
    "matchup": "Seahawks at 49ers",
    "market": "SPREAD",
    "pick": "Seahawks",
    "kickoffEt": "Sun, Nov 29, 4:25 PM",
    "dollars": 1325,
-   "oppDollars": 745,
+   "oppDollars": 2121,
    "wallets": 1,
    "maxVsUsual": 0.1,
    "size": "under 0.5x",
@@ -965,6 +912,33 @@
     "unopposed": 0,
     "contested": -8
    }
+  },
+  {
+   "tail": false,
+   "sport": "NFL",
+   "matchup": "Seahawks at 49ers",
+   "market": "SPREAD",
+   "pick": "49ers +1.5",
+   "kickoffEt": "Sun, Nov 29, 4:25 PM",
+   "dollars": 2121,
+   "oppDollars": 1325,
+   "wallets": 1,
+   "maxVsUsual": 0,
+   "price": "-107",
+   "size": "under 0.5x",
+   "mktRecord": "29-22",
+   "mktRoi": 16.6,
+   "l30Roi": 5.1,
+   "contested": true,
+   "sfPoints": 0,
+   "parts": {
+    "money": 8,
+    "sizing": 0,
+    "quality": 0,
+    "pooled": 0,
+    "unopposed": 0,
+    "contested": -8
+   }
   }
  ],
  "flags": [
@@ -976,30 +950,13 @@
    "sport": "NFL",
    "type": "STRONG_VS_WEAK",
    "strongDollars": 38966,
-   "oppDollars": 33233,
-   "oppWeakDollars": 29778,
+   "oppDollars": 33230,
+   "oppWeakDollars": 29775,
    "fp": [
     "2-1|6992|2-1"
    ],
    "bestPrice": "-113",
    "maxVsUsual": 6.5
-  },
-  {
-   "matchup": "Wild at Blackhawks",
-   "market": "ML",
-   "pick": "Blackhawks",
-   "kickoffEt": "Sun, Nov 29, 2:08 PM",
-   "sport": "NHL",
-   "type": "STRONG_UNOPPOSED",
-   "strongDollars": 9093,
-   "oppDollars": 0,
-   "oppWeakDollars": 0,
-   "fp": [
-    "5-1|151176|4-1",
-    "31-23|179995|13-13"
-   ],
-   "bestPrice": "+213",
-   "maxVsUsual": 0.3
   },
   {
    "matchup": "Nuggets at Raptors",
@@ -1035,19 +992,20 @@
    "maxVsUsual": 2.4
   },
   {
-   "matchup": "Wild at Blackhawks",
-   "market": "TOTAL",
-   "pick": "Under",
-   "kickoffEt": "Sun, Nov 29, 2:08 PM",
-   "sport": "NHL",
+   "matchup": "Clippers at Warriors",
+   "market": "ML",
+   "pick": "Clippers",
+   "kickoffEt": "Sun, Nov 29, 8:40 PM",
+   "sport": "NBA",
    "type": "STRONG_UNOPPOSED",
-   "strongDollars": 5270,
+   "strongDollars": 3722,
    "oppDollars": 0,
    "oppWeakDollars": 0,
    "fp": [
-    "31-23|179995|12-6"
+    "18-13|25953|17-12"
    ],
-   "maxVsUsual": 0.5
+   "bestPrice": "+138",
+   "maxVsUsual": 1.5
   },
   {
    "matchup": "Celtics at Spurs",
@@ -1072,7 +1030,7 @@
    "kickoffEt": "Sun, Nov 29, 5:00 PM",
    "sport": "NHL",
    "type": "STRONG_UNOPPOSED",
-   "strongDollars": 2733,
+   "strongDollars": 2865,
    "oppDollars": 0,
    "oppWeakDollars": 0,
    "fp": [
@@ -1080,6 +1038,22 @@
    ],
    "bestPrice": "-270",
    "maxVsUsual": 1
+  },
+  {
+   "matchup": "Canucks at Bruins",
+   "market": "SPREAD",
+   "pick": "Bruins -1.5",
+   "kickoffEt": "Sun, Nov 29, 5:00 PM",
+   "sport": "NHL",
+   "type": "STRONG_UNOPPOSED",
+   "strongDollars": 2553,
+   "oppDollars": 0,
+   "oppWeakDollars": 0,
+   "fp": [
+    "31-23|179995|6-4"
+   ],
+   "bestPrice": "-108",
+   "maxVsUsual": 0.3
   },
   {
    "matchup": "Hawks at Knicks",
@@ -1128,22 +1102,6 @@
    ],
    "bestPrice": "-110",
    "maxVsUsual": 0.4
-  },
-  {
-   "matchup": "Clippers at Warriors",
-   "market": "ML",
-   "pick": "Clippers",
-   "kickoffEt": "Sun, Nov 29, 8:40 PM",
-   "sport": "NBA",
-   "type": "STRONG_UNOPPOSED",
-   "strongDollars": 1430,
-   "oppDollars": 0,
-   "oppWeakDollars": 0,
-   "fp": [
-    "18-13|25953|17-12"
-   ],
-   "bestPrice": "+138",
-   "maxVsUsual": 0.6
   },
   {
    "matchup": "Raiders at Browns",
@@ -1317,6 +1275,23 @@
    "fp": "49-35|3271|21-22"
   },
   {
+   "matchup": "Clippers at Warriors",
+   "market": "ML",
+   "pick": "Clippers",
+   "kickoffEt": "Sun, Nov 29, 8:40 PM",
+   "sport": "NBA",
+   "dollars": 3722,
+   "price": "+138",
+   "vsUsual": 1.5,
+   "size": "1x",
+   "form": "L10 5-5",
+   "l30Roi": 33,
+   "mktRecord": "17-12",
+   "mktRoi": 34.1,
+   "opposed": "unopposed",
+   "fp": "18-13|25953|17-12"
+  },
+  {
    "matchup": "Heat at Cavaliers",
    "market": "ML",
    "pick": "Cavaliers",
@@ -1349,6 +1324,40 @@
    "mktRoi": 31.9,
    "opposed": "contested",
    "fp": "9-6|4056|16-4"
+  },
+  {
+   "matchup": "Lakers at Grizzlies",
+   "market": "ML",
+   "pick": "Grizzlies",
+   "kickoffEt": "Sun, Nov 29, 4:10 PM",
+   "sport": "NBA",
+   "dollars": 1143,
+   "price": "+239",
+   "vsUsual": 1.5,
+   "size": "1.5x and up",
+   "form": "L10 6-4",
+   "l30Roi": 6,
+   "mktRecord": "197-154",
+   "mktRoi": 8.1,
+   "opposed": "unopposed",
+   "fp": "325-234|27271|197-154"
+  },
+  {
+   "matchup": "Lakers at Grizzlies",
+   "market": "TOTAL",
+   "pick": "Over 228.5",
+   "kickoffEt": "Sun, Nov 29, 4:10 PM",
+   "sport": "NBA",
+   "dollars": 1143,
+   "price": "+136",
+   "vsUsual": 1.5,
+   "size": "1.5x and up",
+   "form": "L10 6-4",
+   "l30Roi": 6,
+   "mktRecord": "132-112",
+   "mktRoi": -18.7,
+   "opposed": "unopposed",
+   "fp": "325-234|27271|132-112"
   },
   {
    "matchup": "Nuggets at Raptors",
