@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "scannedAt": "2026-11-29T03:57:26.380Z",
+ "scannedAt": "2026-11-29T04:21:20.132Z",
  "sides": [
   {
    "tail": true,
@@ -220,39 +220,12 @@
   },
   {
    "tail": false,
-   "sport": "NHL",
-   "matchup": "Utah at Stars",
-   "market": "SPREAD",
-   "pick": "Stars -1.5",
-   "kickoffEt": "Sat, Nov 28, 8:13 PM",
-   "dollars": 3978,
-   "oppDollars": 0,
-   "wallets": 1,
-   "maxVsUsual": 1.4,
-   "price": "+186",
-   "size": "1x",
-   "mktRecord": "3-7",
-   "mktRoi": -69.2,
-   "l30Roi": 19,
-   "contested": false,
-   "sfPoints": 15,
-   "parts": {
-    "money": 8,
-    "sizing": 4,
-    "quality": 0,
-    "pooled": 0,
-    "unopposed": 3,
-    "contested": 0
-   }
-  },
-  {
-   "tail": false,
    "sport": "CFB",
    "matchup": "Sacramento State at Hawai'i",
    "market": "ML",
    "pick": "Sacramento State",
-   "kickoffEt": "Sat, Nov 28, 11:00 PM",
-   "dollars": 2974,
+   "kickoffEt": "Sat, Nov 28, 11:10 PM",
+   "dollars": 3287,
    "oppDollars": 0,
    "wallets": 1,
    "maxVsUsual": 0.2,
@@ -547,7 +520,7 @@
    "matchup": "Sacramento State at Hawai'i",
    "market": "TOTAL",
    "pick": "Under 39.5",
-   "kickoffEt": "Sat, Nov 28, 11:00 PM",
+   "kickoffEt": "Sat, Nov 28, 11:10 PM",
    "dollars": 1000,
    "oppDollars": 0,
    "wallets": 1,
@@ -871,7 +844,7 @@
    "matchup": "Sacramento State at Hawai'i",
    "market": "SPREAD",
    "pick": "Hawai'i -13.5",
-   "kickoffEt": "Sat, Nov 28, 11:00 PM",
+   "kickoffEt": "Sat, Nov 28, 11:10 PM",
    "dollars": 1000,
    "oppDollars": 960,
    "wallets": 1,
@@ -911,6 +884,22 @@
    "maxVsUsual": 1.2
   },
   {
+   "matchup": "Sacramento State at Hawai'i",
+   "market": "ML",
+   "pick": "Sacramento State",
+   "kickoffEt": "Sat, Nov 28, 11:10 PM",
+   "sport": "CFB",
+   "type": "STRONG_UNOPPOSED",
+   "strongDollars": 3287,
+   "oppDollars": 0,
+   "oppWeakDollars": 0,
+   "fp": [
+    "1-1|4878|2-0"
+   ],
+   "bestPrice": "+456",
+   "maxVsUsual": 0.2
+  },
+  {
    "matchup": "Nuggets at Raptors",
    "market": "ML",
    "pick": "Nuggets",
@@ -925,22 +914,6 @@
    ],
    "bestPrice": "-156",
    "maxVsUsual": 1.5
-  },
-  {
-   "matchup": "Sacramento State at Hawai'i",
-   "market": "ML",
-   "pick": "Sacramento State",
-   "kickoffEt": "Sat, Nov 28, 11:00 PM",
-   "sport": "CFB",
-   "type": "STRONG_UNOPPOSED",
-   "strongDollars": 2974,
-   "oppDollars": 0,
-   "oppWeakDollars": 0,
-   "fp": [
-    "1-1|4878|2-0"
-   ],
-   "bestPrice": "+456",
-   "maxVsUsual": 0.2
   },
   {
    "matchup": "Raiders at Browns",
@@ -1029,23 +1002,6 @@
    "fp": "14-10|25435|14-9"
   },
   {
-   "matchup": "Utah at Stars",
-   "market": "SPREAD",
-   "pick": "Stars -1.5",
-   "kickoffEt": "Sat, Nov 28, 8:13 PM",
-   "sport": "NHL",
-   "dollars": 3978,
-   "price": "+186",
-   "vsUsual": 1.4,
-   "size": "1x",
-   "form": "L10 4-6",
-   "l30Roi": 19,
-   "mktRecord": "3-7",
-   "mktRoi": -69.2,
-   "opposed": "unopposed",
-   "fp": "21-16|20185|3-7"
-  },
-  {
    "matchup": "Celtics at Spurs",
    "market": "ML",
    "pick": "Spurs",
@@ -1131,23 +1087,6 @@
    "fp": "23-16|4525|2-3"
   },
   {
-   "matchup": "Nevada at UNLV",
-   "market": "SPREAD",
-   "pick": "UNLV -3.5",
-   "kickoffEt": "Sat, Nov 28, 9:03 PM",
-   "sport": "CFB",
-   "dollars": 1000,
-   "price": "-113",
-   "vsUsual": 1.1,
-   "size": "1x",
-   "form": "L10 6-4",
-   "l30Roi": 12.2,
-   "mktRecord": "9-5",
-   "mktRoi": 29,
-   "opposed": "contested",
-   "fp": "23-16|4525|9-5"
-  },
-  {
    "matchup": "Baylor at Houston",
    "market": "SPREAD",
    "pick": "Houston -3.5",
@@ -1162,6 +1101,23 @@
    "mktRecord": "9-5",
    "mktRoi": 29,
    "opposed": "unopposed",
+   "fp": "23-16|4525|9-5"
+  },
+  {
+   "matchup": "Nevada at UNLV",
+   "market": "SPREAD",
+   "pick": "UNLV -3.5",
+   "kickoffEt": "Sat, Nov 28, 9:03 PM",
+   "sport": "CFB",
+   "dollars": 1000,
+   "price": "-113",
+   "vsUsual": 1.1,
+   "size": "1x",
+   "form": "L10 6-4",
+   "l30Roi": 12.2,
+   "mktRecord": "9-5",
+   "mktRoi": 29,
+   "opposed": "contested",
    "fp": "23-16|4525|9-5"
   },
   {
@@ -1185,7 +1141,7 @@
    "matchup": "Sacramento State at Hawai'i",
    "market": "SPREAD",
    "pick": "Hawai'i -13.5",
-   "kickoffEt": "Sat, Nov 28, 11:00 PM",
+   "kickoffEt": "Sat, Nov 28, 11:10 PM",
    "sport": "CFB",
    "dollars": 1000,
    "price": "-100",
@@ -1202,7 +1158,7 @@
    "matchup": "Sacramento State at Hawai'i",
    "market": "TOTAL",
    "pick": "Under 39.5",
-   "kickoffEt": "Sat, Nov 28, 11:00 PM",
+   "kickoffEt": "Sat, Nov 28, 11:10 PM",
    "sport": "CFB",
    "dollars": 1000,
    "price": "+113",
