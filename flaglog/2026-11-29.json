@@ -15,7 +15,7 @@
    "maxVsUsual": 0.7,
    "maxDollars": 3570,
    "opposedSeen": false,
-   "snapshots": 5
+   "snapshots": 6
   },
   "Nuggets at Raptors|ML|Nuggets": {
    "sport": "NBA",
@@ -33,7 +33,7 @@
    "maxVsUsual": 3.6,
    "maxDollars": 7151,
    "opposedSeen": false,
-   "snapshots": 10
+   "snapshots": 12
   },
   "Heat at Cavaliers|ML|Heat": {
    "sport": "NBA",
@@ -50,7 +50,7 @@
    "maxVsUsual": 1.4,
    "maxDollars": 2841,
    "opposedSeen": true,
-   "snapshots": 10
+   "snapshots": 12
   },
   "Raiders at Browns|SPREAD|Browns -3.5": {
    "sport": "NFL",
@@ -61,12 +61,13 @@
    "firstSeenAt": "2026-11-29T14:34:55.542Z",
    "firstPrice": "-113",
    "tags": [
-    "STRONG_UNOPPOSED"
+    "STRONG_UNOPPOSED",
+    "STRONG_VS_OTHER"
    ],
    "maxVsUsual": 0.5,
    "maxDollars": 1060,
-   "opposedSeen": false,
-   "snapshots": 5
+   "opposedSeen": true,
+   "snapshots": 6
   },
   "Pelicans at Trail Blazers|ML|Trail Blazers": {
    "sport": "NBA",
@@ -83,7 +84,7 @@
    "maxVsUsual": 9.7,
    "maxDollars": 7466,
    "opposedSeen": false,
-   "snapshots": 7
+   "snapshots": 8
   },
   "Norfolk State Spartans at Washington Huskies|ML|Washington Huskies": {
    "sport": "CBB",
@@ -99,7 +100,7 @@
    "maxVsUsual": 4.2,
    "maxDollars": 2143,
    "opposedSeen": false,
-   "snapshots": 5
+   "snapshots": 6
   },
   "Celtics at Spurs|ML|Spurs": {
    "sport": "NBA",
@@ -116,7 +117,7 @@
    "maxVsUsual": 3.2,
    "maxDollars": 2892,
    "opposedSeen": false,
-   "snapshots": 7
+   "snapshots": 8
   },
   "Patriots at Chargers|ML|Patriots": {
    "sport": "NFL",
@@ -132,7 +133,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 15728,
    "opposedSeen": false,
-   "snapshots": 5
+   "snapshots": 6
   },
   "Falcons at Vikings|SPREAD|Vikings -4.5": {
    "sport": "NFL",
@@ -148,7 +149,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1020,
    "opposedSeen": false,
-   "snapshots": 5
+   "snapshots": 6
   },
   "Oral Roberts Golden Eagles at Creighton Bluejays|ML|Creighton Bluejays": {
    "sport": "CBB",
@@ -164,7 +165,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 1039,
    "opposedSeen": false,
-   "snapshots": 5
+   "snapshots": 6
   },
   "Heat at Cavaliers|TOTAL|Under 239.5": {
    "sport": "NBA",
@@ -180,7 +181,7 @@
    "maxVsUsual": 2.7,
    "maxDollars": 2075,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 5
   },
   "Lakers at Grizzlies|SPREAD|Lakers -3.5": {
    "sport": "NBA",
@@ -196,7 +197,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 1827,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 5
   },
   "Nuggets at Raptors|SPREAD|Raptors +3.5": {
    "sport": "NBA",
@@ -212,7 +213,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 3000,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 5
   }
  }
 }
