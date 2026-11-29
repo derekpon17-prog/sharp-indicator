@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-29T14:52:05.261Z",
+ "scannedAt": "2026-11-29T15:22:17.841Z",
  "sports": {
   "NFL": [
    {
@@ -241,6 +241,26 @@
       "vsUsualAll": 7.5
      },
      {
+      "matchup": "Pelicans at Trail Blazers",
+      "market": "ML",
+      "pick": "Trail Blazers",
+      "line": null,
+      "price": "-415",
+      "dollars": 1765,
+      "vsUsual": 1.1,
+      "vsUsualAll": 11.9
+     },
+     {
+      "matchup": "Suns at Jazz",
+      "market": "ML",
+      "pick": "Suns",
+      "line": null,
+      "price": "-187",
+      "dollars": 1172,
+      "vsUsual": 0.7,
+      "vsUsualAll": 7.9
+     },
+     {
       "matchup": "Magic at Pistons",
       "market": "ML",
       "pick": "Pistons",
@@ -249,16 +269,6 @@
       "dollars": 1045,
       "vsUsual": 0.6,
       "vsUsualAll": 7.1
-     },
-     {
-      "matchup": "Suns at Jazz",
-      "market": "ML",
-      "pick": "Suns",
-      "line": null,
-      "price": "-187",
-      "dollars": 1088,
-      "vsUsual": 0.7,
-      "vsUsualAll": 7.4
      },
      {
       "matchup": "Clippers at Warriors",
@@ -319,16 +329,6 @@
       "dollars": 770,
       "vsUsual": 0.5,
       "vsUsualAll": 5.2
-     },
-     {
-      "matchup": "Pelicans at Trail Blazers",
-      "market": "ML",
-      "pick": "Trail Blazers",
-      "line": null,
-      "price": "-415",
-      "dollars": 1765,
-      "vsUsual": 1.1,
-      "vsUsualAll": 11.9
      }
     ]
    },
@@ -341,6 +341,16 @@
     "last10": "7-3",
     "bettingBig": false,
     "tonight": [
+     {
+      "matchup": "Pelicans at Trail Blazers",
+      "market": "ML",
+      "pick": "Trail Blazers",
+      "line": null,
+      "price": "-376",
+      "dollars": 1580,
+      "vsUsual": 0.5,
+      "vsUsualAll": 1.4
+     },
      {
       "matchup": "Timberwolves at Kings",
       "market": "ML",
@@ -360,16 +370,6 @@
       "dollars": 500,
       "vsUsual": 0.2,
       "vsUsualAll": 0.4
-     },
-     {
-      "matchup": "Pelicans at Trail Blazers",
-      "market": "ML",
-      "pick": "Trail Blazers",
-      "line": null,
-      "price": "-400",
-      "dollars": 800,
-      "vsUsual": 0.3,
-      "vsUsualAll": 0.7
      }
     ]
    },
@@ -393,14 +393,14 @@
       "vsUsualAll": 0.5
      },
      {
-      "matchup": "Celtics at Spurs",
-      "market": "ML",
-      "pick": "Spurs",
-      "line": null,
-      "price": "-171",
-      "dollars": 2439,
-      "vsUsual": 3.2,
-      "vsUsualAll": 0.7
+      "matchup": "Pelicans at Trail Blazers",
+      "market": "TOTAL",
+      "pick": "Over 230.5",
+      "line": 230.5,
+      "price": "+104",
+      "dollars": 829,
+      "vsUsual": 1.1,
+      "vsUsualAll": 0.2
      },
      {
       "matchup": "Heat at Cavaliers",
@@ -411,26 +411,6 @@
       "dollars": 2075,
       "vsUsual": 2.7,
       "vsUsualAll": 0.6
-     },
-     {
-      "matchup": "Pelicans at Trail Blazers",
-      "market": "ML",
-      "pick": "Trail Blazers",
-      "line": null,
-      "price": "-376",
-      "dollars": 7466,
-      "vsUsual": 9.7,
-      "vsUsualAll": 2
-     },
-     {
-      "matchup": "Pelicans at Trail Blazers",
-      "market": "TOTAL",
-      "pick": "Over 230.5",
-      "line": 230.5,
-      "price": "+104",
-      "dollars": 829,
-      "vsUsual": 1.1,
-      "vsUsualAll": 0.2
      }
     ]
    },
@@ -452,52 +432,6 @@
       "dollars": 1924,
       "vsUsual": 0.4,
       "vsUsualAll": 0.2
-     }
-    ]
-   }
-  ],
-  "NHL": [
-   {
-    "id": "0cd77e",
-    "gap": 4.7,
-    "overall": "360-352",
-    "sport": "42-34",
-    "returnPct": 13,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Canucks at Bruins",
-      "market": "ML",
-      "pick": "Bruins",
-      "line": null,
-      "price": "-257",
-      "dollars": 991,
-      "vsUsual": 0.5,
-      "vsUsualAll": 2.3
-     }
-    ]
-   }
-  ],
-  "CFB": [
-   {
-    "id": "858392",
-    "gap": 0.5,
-    "overall": "79-45",
-    "sport": "52-29",
-    "returnPct": 18.7,
-    "last10": "6-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Toledo at Buffalo",
-      "market": "SPREAD",
-      "pick": "Buffalo +7.5",
-      "line": 7.5,
-      "price": "-113",
-      "dollars": 805,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.3
      }
     ]
    }
@@ -542,6 +476,52 @@
       "dollars": 2143,
       "vsUsual": 4.2,
       "vsUsualAll": 4.6
+     }
+    ]
+   }
+  ],
+  "NHL": [
+   {
+    "id": "0cd77e",
+    "gap": 4.7,
+    "overall": "360-352",
+    "sport": "42-34",
+    "returnPct": 13,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Canucks at Bruins",
+      "market": "ML",
+      "pick": "Bruins",
+      "line": null,
+      "price": "-257",
+      "dollars": 991,
+      "vsUsual": 0.5,
+      "vsUsualAll": 2.3
+     }
+    ]
+   }
+  ],
+  "CFB": [
+   {
+    "id": "858392",
+    "gap": 0.5,
+    "overall": "79-45",
+    "sport": "52-29",
+    "returnPct": 18.7,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Toledo at Buffalo",
+      "market": "SPREAD",
+      "pick": "Buffalo +7.5",
+      "line": 7.5,
+      "price": "-110",
+      "dollars": 1879,
+      "vsUsual": 0.4,
+      "vsUsualAll": 0.6
      }
     ]
    }
