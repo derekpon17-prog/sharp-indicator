@@ -1,8 +1,29 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-29T16:43:04.324Z",
+ "scannedAt": "2026-11-29T17:36:16.413Z",
  "sports": {
   "NFL": [
+   {
+    "id": "45232f",
+    "gap": 27.6,
+    "overall": "50-29",
+    "sport": "10-1",
+    "returnPct": 48.9,
+    "last10": "9-1",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Giants at Colts",
+      "market": "SPREAD",
+      "pick": "Colts +4.5",
+      "line": 4.5,
+      "price": "-108",
+      "dollars": 624,
+      "vsUsual": 0.5,
+      "vsUsualAll": 0.5
+     }
+    ]
+   },
    {
     "id": "8ec926",
     "gap": 16.1,
@@ -21,6 +42,57 @@
       "dollars": 1020,
       "vsUsual": 0.3,
       "vsUsualAll": 0.3
+     }
+    ]
+   },
+   {
+    "id": "85aa98",
+    "gap": 9.3,
+    "overall": "154-150",
+    "sport": "15-10",
+    "returnPct": 18.5,
+    "last10": "7-3",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Giants at Colts",
+      "market": "ML",
+      "pick": "Giants",
+      "line": null,
+      "price": "-203",
+      "dollars": 8582,
+      "vsUsual": 0.4,
+      "vsUsualAll": 2.5
+     },
+     {
+      "matchup": "Jets at Dolphins",
+      "market": "ML",
+      "pick": "Dolphins",
+      "line": null,
+      "price": "+257",
+      "dollars": 22996,
+      "vsUsual": 0.9,
+      "vsUsualAll": 6.8
+     },
+     {
+      "matchup": "Falcons at Vikings",
+      "market": "SPREAD",
+      "pick": "Falcons",
+      "line": 6.5,
+      "price": "-100",
+      "dollars": 2247,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.7
+     },
+     {
+      "matchup": "Falcons at Vikings",
+      "market": "TOTAL",
+      "pick": "Under 40.5",
+      "line": 40.5,
+      "price": "+117",
+      "dollars": 63349,
+      "vsUsual": 2.6,
+      "vsUsualAll": 18.8
      }
     ]
    },
@@ -63,6 +135,16 @@
       "dollars": 5108,
       "vsUsual": 0.7,
       "vsUsualAll": 4.4
+     },
+     {
+      "matchup": "Giants at Colts",
+      "market": "SPREAD",
+      "pick": "Giants -2.5",
+      "line": -2.5,
+      "price": "-163",
+      "dollars": 534,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.5
      },
      {
       "matchup": "Seahawks at 49ers",
@@ -123,93 +205,42 @@
       "dollars": 3017,
       "vsUsual": 0.4,
       "vsUsualAll": 2.6
-     }
-    ]
-   },
-   {
-    "id": "bc44b0",
-    "gap": 7.5,
-    "overall": "313-264",
-    "sport": "29-18",
-    "returnPct": 8.8,
-    "last10": "7-3",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Raiders at Browns",
-      "market": "SPREAD",
-      "pick": "Browns -3.5",
-      "line": -3.5,
-      "price": "-113",
-      "dollars": 3504,
-      "vsUsual": 0.5,
-      "vsUsualAll": 1.7
      },
      {
-      "matchup": "Seahawks at 49ers",
+      "matchup": "Saints at Bengals",
       "market": "SPREAD",
-      "pick": "Seahawks",
-      "line": null,
-      "price": null,
-      "dollars": 1325,
+      "pick": "Bengals",
+      "line": -4.5,
+      "price": "-203",
+      "dollars": 535,
       "vsUsual": 0.1,
-      "vsUsualAll": 0.4
-     },
-     {
-      "matchup": "Patriots at Chargers",
-      "market": "ML",
-      "pick": "Patriots",
-      "line": null,
-      "price": "-155",
-      "dollars": 15728,
-      "vsUsual": 2.4,
-      "vsUsualAll": 7.4
-     }
-    ]
-   },
-   {
-    "id": "70be3f",
-    "gap": 6.3,
-    "overall": "208-179",
-    "sport": "15-10",
-    "returnPct": 11.8,
-    "last10": "6-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Raiders at Browns",
-      "market": "ML",
-      "pick": "Browns",
-      "line": null,
-      "price": "-213",
-      "dollars": 680,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.9
-     },
-     {
-      "matchup": "Raiders at Browns",
-      "market": "SPREAD",
-      "pick": "Browns -3.5",
-      "line": -3.5,
-      "price": "-113",
-      "dollars": 1060,
-      "vsUsual": 0.4,
-      "vsUsualAll": 1.4
-     },
-     {
-      "matchup": "Raiders at Browns",
-      "market": "TOTAL",
-      "pick": "Under 36.5",
-      "line": 36.5,
-      "price": "+133",
-      "dollars": 860,
-      "vsUsual": 0.3,
-      "vsUsualAll": 1.1
+      "vsUsualAll": 0.5
      }
     ]
    }
   ],
   "NBA": [
+   {
+    "id": "53f636",
+    "gap": 30.2,
+    "overall": "98-92",
+    "sport": "9-2",
+    "returnPct": 64.9,
+    "last10": "8-2",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Heat at Cavaliers",
+      "market": "ML",
+      "pick": "Heat",
+      "line": null,
+      "price": "-104",
+      "dollars": 2500,
+      "vsUsual": 2.4,
+      "vsUsualAll": 0.6
+     }
+    ]
+   },
    {
     "id": "40d814",
     "gap": 7.8,
@@ -228,117 +259,6 @@
       "dollars": 1970,
       "vsUsual": 0.9,
       "vsUsualAll": 0.9
-     }
-    ]
-   },
-   {
-    "id": "8fda40",
-    "gap": 7.5,
-    "overall": "180-103",
-    "sport": "64-26",
-    "returnPct": 3.3,
-    "last10": "8-2",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Lakers at Grizzlies",
-      "market": "ML",
-      "pick": "Lakers",
-      "line": null,
-      "price": "-149",
-      "dollars": 1104,
-      "vsUsual": 0.7,
-      "vsUsualAll": 7.5
-     },
-     {
-      "matchup": "Pelicans at Trail Blazers",
-      "market": "ML",
-      "pick": "Trail Blazers",
-      "line": null,
-      "price": "-415",
-      "dollars": 1765,
-      "vsUsual": 1.1,
-      "vsUsualAll": 11.9
-     },
-     {
-      "matchup": "Suns at Jazz",
-      "market": "ML",
-      "pick": "Suns",
-      "line": null,
-      "price": "-186",
-      "dollars": 1312,
-      "vsUsual": 0.8,
-      "vsUsualAll": 8.9
-     },
-     {
-      "matchup": "Magic at Pistons",
-      "market": "ML",
-      "pick": "Pistons",
-      "line": null,
-      "price": "-230",
-      "dollars": 1045,
-      "vsUsual": 0.6,
-      "vsUsualAll": 7.1
-     },
-     {
-      "matchup": "Hawks at Knicks",
-      "market": "ML",
-      "pick": "Knicks",
-      "line": null,
-      "price": "-234",
-      "dollars": 1324,
-      "vsUsual": 0.8,
-      "vsUsualAll": 8.9
-     },
-     {
-      "matchup": "Clippers at Warriors",
-      "market": "ML",
-      "pick": "Warriors",
-      "line": null,
-      "price": "-162",
-      "dollars": 1123,
-      "vsUsual": 0.7,
-      "vsUsualAll": 7.6
-     },
-     {
-      "matchup": "Timberwolves at Kings",
-      "market": "ML",
-      "pick": "Timberwolves",
-      "line": null,
-      "price": "-365",
-      "dollars": 1335,
-      "vsUsual": 0.8,
-      "vsUsualAll": 9
-     },
-     {
-      "matchup": "Celtics at Spurs",
-      "market": "ML",
-      "pick": "Spurs",
-      "line": null,
-      "price": "-178",
-      "dollars": 2892,
-      "vsUsual": 1.8,
-      "vsUsualAll": 19.5
-     },
-     {
-      "matchup": "Nuggets at Raptors",
-      "market": "ML",
-      "pick": "Nuggets",
-      "line": null,
-      "price": "-156",
-      "dollars": 915,
-      "vsUsual": 0.6,
-      "vsUsualAll": 6.2
-     },
-     {
-      "matchup": "Heat at Cavaliers",
-      "market": "ML",
-      "pick": "Cavaliers",
-      "line": null,
-      "price": "-105",
-      "dollars": 770,
-      "vsUsual": 0.5,
-      "vsUsualAll": 5.2
      }
     ]
    },
@@ -374,10 +294,10 @@
      {
       "matchup": "Pelicans at Trail Blazers",
       "market": "TOTAL",
-      "pick": "Over",
-      "line": 229.5,
-      "price": "-100",
-      "dollars": 500,
+      "pick": "Over 230.5",
+      "line": null,
+      "price": null,
+      "dollars": 1010,
       "vsUsual": 0.2,
       "vsUsualAll": 0.5
      },
@@ -446,7 +366,7 @@
      {
       "matchup": "Pelicans at Trail Blazers",
       "market": "TOTAL",
-      "pick": "Over",
+      "pick": "Over 230.5",
       "line": 230.5,
       "price": "+104",
       "dollars": 829,
@@ -490,8 +410,8 @@
    },
    {
     "id": "3bdd7e",
-    "gap": 3.9,
-    "overall": "411-357",
+    "gap": 4,
+    "overall": "411-358",
     "sport": "31-23",
     "returnPct": 42.4,
     "last10": "7-3",
@@ -526,7 +446,7 @@
       "pick": "Buffalo +7.5",
       "line": 7.5,
       "price": "-110",
-      "dollars": 1879,
+      "dollars": 1887,
       "vsUsual": 0.4,
       "vsUsualAll": 0.6
      }
@@ -552,27 +472,6 @@
       "dollars": 1039,
       "vsUsual": 1.1,
       "vsUsualAll": 1.1
-     }
-    ]
-   },
-   {
-    "id": "ef68ca",
-    "gap": 9.7,
-    "overall": "116-105",
-    "sport": "23-14",
-    "returnPct": 36.2,
-    "last10": "5-5",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Maine Black Bears at Niagara Purple Eagles",
-      "market": "ML",
-      "pick": "Maine Black Bears",
-      "line": null,
-      "price": "-138",
-      "dollars": 580,
-      "vsUsual": 0.9,
-      "vsUsualAll": 0.5
      }
     ]
    },

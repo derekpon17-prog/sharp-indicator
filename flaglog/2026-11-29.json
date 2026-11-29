@@ -15,7 +15,7 @@
    "maxVsUsual": 0.7,
    "maxDollars": 3570,
    "opposedSeen": false,
-   "snapshots": 7
+   "snapshots": 8
   },
   "Nuggets at Raptors|ML|Nuggets": {
    "sport": "NBA",
@@ -33,7 +33,7 @@
    "maxVsUsual": 3.6,
    "maxDollars": 7151,
    "opposedSeen": false,
-   "snapshots": 14
+   "snapshots": 16
   },
   "Heat at Cavaliers|ML|Heat": {
    "sport": "NBA",
@@ -45,12 +45,14 @@
    "firstPrice": "-100",
    "tags": [
     "STRONG_VS_WEAK",
-    "SIZED_UP"
+    "SIZED_UP",
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
    ],
-   "maxVsUsual": 1.4,
-   "maxDollars": 2841,
+   "maxVsUsual": 2.4,
+   "maxDollars": 5341,
    "opposedSeen": true,
-   "snapshots": 14
+   "snapshots": 17
   },
   "Raiders at Browns|SPREAD|Browns -3.5": {
    "sport": "NFL",
@@ -67,7 +69,7 @@
    "maxVsUsual": 0.5,
    "maxDollars": 1060,
    "opposedSeen": true,
-   "snapshots": 7
+   "snapshots": 8
   },
   "Pelicans at Trail Blazers|ML|Trail Blazers": {
    "sport": "NBA",
@@ -97,10 +99,10 @@
    "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 4.2,
+   "maxVsUsual": 4.3,
    "maxDollars": 2143,
    "opposedSeen": false,
-   "snapshots": 7
+   "snapshots": 8
   },
   "Celtics at Spurs|ML|Spurs": {
    "sport": "NBA",
@@ -133,7 +135,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 15728,
    "opposedSeen": false,
-   "snapshots": 7
+   "snapshots": 8
   },
   "Falcons at Vikings|SPREAD|Vikings -4.5": {
    "sport": "NFL",
@@ -148,8 +150,8 @@
    ],
    "maxVsUsual": 1.3,
    "maxDollars": 1020,
-   "opposedSeen": false,
-   "snapshots": 7
+   "opposedSeen": true,
+   "snapshots": 8
   },
   "Oral Roberts Golden Eagles at Creighton Bluejays|ML|Creighton Bluejays": {
    "sport": "CBB",
@@ -165,7 +167,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 1039,
    "opposedSeen": false,
-   "snapshots": 7
+   "snapshots": 8
   },
   "Heat at Cavaliers|TOTAL|Under 239.5": {
    "sport": "NBA",
@@ -181,7 +183,7 @@
    "maxVsUsual": 2.8,
    "maxDollars": 2075,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 7
   },
   "Lakers at Grizzlies|SPREAD|Lakers -3.5": {
    "sport": "NBA",
@@ -197,7 +199,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 1827,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 7
   },
   "Nuggets at Raptors|SPREAD|Raptors +3.5": {
    "sport": "NBA",
@@ -213,7 +215,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 3000,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 7
   },
   "Toledo at Buffalo|SPREAD|Buffalo +7.5": {
    "sport": "CFB",
@@ -227,9 +229,9 @@
     "STRONG_UNOPPOSED"
    ],
    "maxVsUsual": 0.4,
-   "maxDollars": 1879,
+   "maxDollars": 1887,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Canucks at Bruins|ML|Bruins": {
    "sport": "NHL",
@@ -245,7 +247,7 @@
    "maxVsUsual": 0.5,
    "maxDollars": 1235,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Seahawks at 49ers|ML|Seahawks": {
    "sport": "NFL",
@@ -256,11 +258,44 @@
    "firstSeenAt": "2026-11-29T17:05:16.398Z",
    "firstPrice": "-113",
    "tags": [
+    "SIZED_2X",
+    "STRONG_VS_WEAK"
+   ],
+   "maxVsUsual": 2.6,
+   "maxDollars": 15469,
+   "opposedSeen": true,
+   "snapshots": 3
+  },
+  "Falcons at Vikings|TOTAL|Under 40.5": {
+   "sport": "NFL",
+   "matchup": "Falcons at Vikings",
+   "market": "TOTAL",
+   "pick": "Under 40.5",
+   "kickoffEt": "Sun, Nov 29, 1:00 PM",
+   "firstSeenAt": "2026-11-29T17:45:13.243Z",
+   "firstPrice": "+117",
+   "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 2.1,
-   "maxDollars": 12597,
-   "opposedSeen": true,
+   "maxVsUsual": 2.6,
+   "maxDollars": 63349,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Giants at Colts|TOTAL|Under 42.5": {
+   "sport": "NFL",
+   "matchup": "Giants at Colts",
+   "market": "TOTAL",
+   "pick": "Under 42.5",
+   "kickoffEt": "Sun, Nov 29, 1:00 PM",
+   "firstSeenAt": "2026-11-29T17:45:13.243Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 1560,
+   "opposedSeen": false,
    "snapshots": 1
   }
  }
