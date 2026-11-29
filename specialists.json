@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "scannedAt": "2026-11-29T02:04:37.845Z",
+ "scannedAt": "2026-11-29T02:27:40.689Z",
  "sports": {
   "NFL": [
    {
@@ -21,6 +21,27 @@
       "dollars": 1020,
       "vsUsual": 0.3,
       "vsUsualAll": 0.3
+     }
+    ]
+   },
+   {
+    "id": "2f2a9e",
+    "gap": 8.7,
+    "overall": "505-487",
+    "sport": "28-19",
+    "returnPct": 27.4,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Commanders at Cardinals",
+      "market": "ML",
+      "pick": "Cardinals",
+      "line": null,
+      "price": "+285",
+      "dollars": 501,
+      "vsUsual": 0,
+      "vsUsualAll": 0
      }
     ]
    },
@@ -166,27 +187,6 @@
       "vsUsualAll": 7.2
      }
     ]
-   },
-   {
-    "id": "858392",
-    "gap": 6.3,
-    "overall": "79-45",
-    "sport": "14-6",
-    "returnPct": 14.6,
-    "last10": "6-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Patriots at Chargers",
-      "market": "SPREAD",
-      "pick": "Patriots -3.5",
-      "line": -3.5,
-      "price": "+122",
-      "dollars": 4857,
-      "vsUsual": 0.9,
-      "vsUsualAll": 1.6
-     }
-    ]
    }
   ],
   "NBA": [
@@ -270,6 +270,16 @@
       "vsUsualAll": 6.2
      },
      {
+      "matchup": "Clippers at Warriors",
+      "market": "ML",
+      "pick": "Warriors",
+      "line": null,
+      "price": "-166",
+      "dollars": 1007,
+      "vsUsual": 0.6,
+      "vsUsualAll": 6.8
+     },
+     {
       "matchup": "Lakers at Grizzlies",
       "market": "ML",
       "pick": "Lakers",
@@ -298,16 +308,6 @@
       "dollars": 1324,
       "vsUsual": 0.8,
       "vsUsualAll": 8.9
-     },
-     {
-      "matchup": "Clippers at Warriors",
-      "market": "ML",
-      "pick": "Warriors",
-      "line": null,
-      "price": "-166",
-      "dollars": 1007,
-      "vsUsual": 0.6,
-      "vsUsualAll": 6.8
      },
      {
       "matchup": "Timberwolves at Kings",
@@ -374,22 +374,12 @@
      {
       "matchup": "Thunder at Bucks",
       "market": "SPREAD",
-      "pick": "Thunder",
+      "pick": "Thunder -12.5",
       "line": -12.5,
       "price": "-100",
       "dollars": 500,
       "vsUsual": 0.2,
       "vsUsualAll": 0.4
-     },
-     {
-      "matchup": "Thunder at Bucks",
-      "market": "TOTAL",
-      "pick": "Under",
-      "line": 223.5,
-      "price": "-104",
-      "dollars": 2424,
-      "vsUsual": 0.8,
-      "vsUsualAll": 2.1
      },
      {
       "matchup": "Pacers at Bulls",
@@ -495,16 +485,6 @@
       "dollars": 15001,
       "vsUsual": 0.6,
       "vsUsualAll": 0.5
-     },
-     {
-      "matchup": "Capitals at Blues",
-      "market": "ML",
-      "pick": "Capitals",
-      "line": null,
-      "price": "-132",
-      "dollars": 68430,
-      "vsUsual": 2.7,
-      "vsUsualAll": 2.1
      },
      {
       "matchup": "Senators at Hurricanes",
@@ -695,26 +675,6 @@
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "Pittsburgh at California",
-      "market": "TOTAL",
-      "pick": "Over 45.5",
-      "line": 45.5,
-      "price": "-122",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
-      "matchup": "Nevada at UNLV",
-      "market": "ML",
-      "pick": "UNLV",
-      "line": null,
-      "price": "-156",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
       "matchup": "Nevada at UNLV",
       "market": "SPREAD",
       "pick": "UNLV -3.5",
@@ -725,9 +685,19 @@
       "vsUsualAll": 1.7
      },
      {
+      "matchup": "Pittsburgh at California",
+      "market": "TOTAL",
+      "pick": "Over 45.5",
+      "line": 45.5,
+      "price": "-122",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
       "matchup": "Arizona State at Arizona",
       "market": "SPREAD",
-      "pick": "Arizona State",
+      "pick": "Arizona State +7.5",
       "line": 7.5,
       "price": "-100",
       "dollars": 1000,
@@ -765,16 +735,6 @@
       "vsUsualAll": 1.7
      },
      {
-      "matchup": "Tennessee at Vanderbilt",
-      "market": "TOTAL",
-      "pick": "Over 41.5",
-      "line": 41.5,
-      "price": "-117",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
       "matchup": "Sacramento State at Hawai'i",
       "market": "SPREAD",
       "pick": "Hawai'i -13.5",
@@ -793,37 +753,16 @@
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
-     }
-    ]
-   },
-   {
-    "id": "eeabaf",
-    "gap": 7.7,
-    "overall": "597-627",
-    "sport": "65-50",
-    "returnPct": 5.3,
-    "last10": "3-7",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Arizona State at Arizona",
-      "market": "SPREAD",
-      "pick": "Arizona State",
-      "line": 9.5,
-      "price": "-100",
-      "dollars": 15000,
-      "vsUsual": 1,
-      "vsUsualAll": 0.5
      },
      {
-      "matchup": "Baylor at Houston",
-      "market": "SPREAD",
-      "pick": "Houston -3.5",
-      "line": -3.5,
-      "price": "+113",
-      "dollars": 1705,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.1
+      "matchup": "Tennessee at Vanderbilt",
+      "market": "TOTAL",
+      "pick": "Over 41.5",
+      "line": 41.5,
+      "price": "-117",
+      "dollars": 1000,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
      }
     ]
    },
@@ -875,6 +814,27 @@
       "dollars": 1671,
       "vsUsual": 0.4,
       "vsUsualAll": 0.8
+     }
+    ]
+   },
+   {
+    "id": "487b8b",
+    "gap": 3.1,
+    "overall": "576-485",
+    "sport": "78-58",
+    "returnPct": 3.8,
+    "last10": "5-5",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Baylor at Houston",
+      "market": "SPREAD",
+      "pick": "Houston -3.5",
+      "line": -3.5,
+      "price": "+108",
+      "dollars": 960,
+      "vsUsual": 1.6,
+      "vsUsualAll": 2.1
      }
     ]
    }
