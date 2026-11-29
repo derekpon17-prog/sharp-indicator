@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "scannedAt": "2026-11-29T01:34:39.531Z",
+ "scannedAt": "2026-11-29T01:49:51.902Z",
  "sports": {
   "NFL": [
    {
@@ -372,16 +372,6 @@
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Nets at Hornets",
-      "market": "ML",
-      "pick": "Nets",
-      "line": null,
-      "price": "-223",
-      "dollars": 690,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.6
-     },
-     {
       "matchup": "Thunder at Bucks",
       "market": "SPREAD",
       "pick": "Thunder",
@@ -390,6 +380,16 @@
       "dollars": 500,
       "vsUsual": 0.2,
       "vsUsualAll": 0.4
+     },
+     {
+      "matchup": "Thunder at Bucks",
+      "market": "TOTAL",
+      "pick": "Under",
+      "line": 223.5,
+      "price": "-104",
+      "dollars": 2424,
+      "vsUsual": 0.8,
+      "vsUsualAll": 2.1
      },
      {
       "matchup": "Pacers at Bulls",
@@ -487,16 +487,6 @@
     "bettingBig": true,
     "tonight": [
      {
-      "matchup": "Lightning at Panthers",
-      "market": "ML",
-      "pick": "Lightning",
-      "line": null,
-      "price": "+104",
-      "dollars": 56022,
-      "vsUsual": 2.2,
-      "vsUsualAll": 1.7
-     },
-     {
       "matchup": "Predators at Red Wings",
       "market": "ML",
       "pick": "Red Wings",
@@ -588,16 +578,6 @@
     "last10": "2-8",
     "bettingBig": false,
     "tonight": [
-     {
-      "matchup": "Lightning at Panthers",
-      "market": "ML",
-      "pick": "Panthers",
-      "line": null,
-      "price": "+415",
-      "dollars": 764,
-      "vsUsual": 0,
-      "vsUsualAll": 0.2
-     },
      {
       "matchup": "Predators at Red Wings",
       "market": "SPREAD",
@@ -700,16 +680,6 @@
     "last10": "7-3",
     "bettingBig": false,
     "tonight": [
-     {
-      "matchup": "Lightning at Panthers",
-      "market": "ML",
-      "pick": "Panthers",
-      "line": null,
-      "price": "-108",
-      "dollars": 571,
-      "vsUsual": 1,
-      "vsUsualAll": 0.2
-     },
      {
       "matchup": "Jets at Devils",
       "market": "TOTAL",
@@ -828,19 +798,9 @@
      {
       "matchup": "Arizona State at Arizona",
       "market": "SPREAD",
-      "pick": "Arizona State +7.5",
+      "pick": "Arizona State",
       "line": 7.5,
       "price": "-100",
-      "dollars": 1000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.7
-     },
-     {
-      "matchup": "Arizona State at Arizona",
-      "market": "TOTAL",
-      "pick": "Over 55.5",
-      "line": 55.5,
-      "price": "+138",
       "dollars": 1000,
       "vsUsual": 1.1,
       "vsUsualAll": 1.7
@@ -888,6 +848,27 @@
     ]
    },
    {
+    "id": "eeabaf",
+    "gap": 7.7,
+    "overall": "597-627",
+    "sport": "65-50",
+    "returnPct": 5.3,
+    "last10": "3-7",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Arizona State at Arizona",
+      "market": "SPREAD",
+      "pick": "Arizona State",
+      "line": 9.5,
+      "price": "-100",
+      "dollars": 15000,
+      "vsUsual": 1,
+      "vsUsualAll": 0.5
+     }
+    ]
+   },
+   {
     "id": "bc44b0",
     "gap": 3.5,
     "overall": "300-248",
@@ -925,47 +906,6 @@
       "dollars": 1671,
       "vsUsual": 0.4,
       "vsUsualAll": 0.8
-     }
-    ]
-   },
-   {
-    "id": "cc63b8",
-    "gap": 1.4,
-    "overall": "189-157",
-    "sport": "56-44",
-    "returnPct": 7.5,
-    "last10": "5-5",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "San Diego State at Washington State",
-      "market": "SPREAD",
-      "pick": "Washington State",
-      "line": -2.5,
-      "price": "-133",
-      "dollars": 2850,
-      "vsUsual": 1.2,
-      "vsUsualAll": 2.2
-     },
-     {
-      "matchup": "Kansas at Oklahoma State",
-      "market": "ML",
-      "pick": "Kansas",
-      "line": null,
-      "price": "+203",
-      "dollars": 888,
-      "vsUsual": 0.4,
-      "vsUsualAll": 0.7
-     },
-     {
-      "matchup": "Kansas at Oklahoma State",
-      "market": "SPREAD",
-      "pick": "Kansas +6.5",
-      "line": 6.5,
-      "price": "-108",
-      "dollars": 2600,
-      "vsUsual": 1.1,
-      "vsUsualAll": 2
      }
     ]
    }
