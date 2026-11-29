@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-29T22:33:27.500Z",
+ "scannedAt": "2026-11-29T22:47:06.385Z",
  "sports": {
   "NFL": [
    {
@@ -116,16 +116,6 @@
     "bettingBig": true,
     "tonight": [
      {
-      "matchup": "Patriots at Chargers",
-      "market": "ML",
-      "pick": "Patriots",
-      "line": null,
-      "price": "-155",
-      "dollars": 15728,
-      "vsUsual": 2.4,
-      "vsUsualAll": 7.4
-     },
-     {
       "matchup": "Seahawks at 49ers",
       "market": "SPREAD",
       "pick": "Seahawks",
@@ -134,6 +124,16 @@
       "dollars": 1325,
       "vsUsual": 0.1,
       "vsUsualAll": 0.4
+     },
+     {
+      "matchup": "Patriots at Chargers",
+      "market": "ML",
+      "pick": "Patriots",
+      "line": null,
+      "price": "-155",
+      "dollars": 15728,
+      "vsUsual": 2.4,
+      "vsUsualAll": 7.4
      },
      {
       "matchup": "Raiders at Browns",
@@ -224,7 +224,7 @@
      {
       "matchup": "Magic at Pistons",
       "market": "SPREAD",
-      "pick": "Pistons -3.5",
+      "pick": "Pistons",
       "line": -3.5,
       "price": "+122",
       "dollars": 2701,
@@ -253,16 +253,6 @@
       "vsUsualAll": 0.5
      },
      {
-      "matchup": "Celtics at Spurs",
-      "market": "ML",
-      "pick": "Celtics",
-      "line": null,
-      "price": "+174",
-      "dollars": 708,
-      "vsUsual": 0.3,
-      "vsUsualAll": 0.6
-     },
-     {
       "matchup": "Lakers at Grizzlies",
       "market": "ML",
       "pick": "Grizzlies",
@@ -271,6 +261,16 @@
       "dollars": 720,
       "vsUsual": 0.3,
       "vsUsualAll": 0.7
+     },
+     {
+      "matchup": "Celtics at Spurs",
+      "market": "ML",
+      "pick": "Celtics",
+      "line": null,
+      "price": "+174",
+      "dollars": 708,
+      "vsUsual": 0.3,
+      "vsUsualAll": 0.6
      },
      {
       "matchup": "Suns at Jazz",
@@ -295,7 +295,7 @@
      {
       "matchup": "Pelicans at Trail Blazers",
       "market": "TOTAL",
-      "pick": "Over 230.5",
+      "pick": "Over",
       "line": null,
       "price": null,
       "dollars": 1010,
