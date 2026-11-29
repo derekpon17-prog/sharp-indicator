@@ -1,0 +1,99 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 9:22am CT",
+   "sections": [
+    {
+     "heading": "NFL - 12:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Ravens at Texans",
+       "time": "12:00pm CT",
+       "tag": {
+        "t": "LIGHT SIGNAL - TEXANS",
+        "icon": "👀"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Texans",
+       "price": null,
+       "for": {
+        "team": "TEXANS",
+        "rows": [
+         {
+          "team": "Texans",
+          "wallet": "royalestake #dfa240",
+          "wid": "dfa240",
+          "market": "ML -270",
+          "mk": "ML",
+          "record": "4-5",
+          "roi": 15.6,
+          "dollars": 2555,
+          "note": "0.9x usual, L10 7-3 · SAME WALLET as its SPREAD row",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NFL ML · all-time record"
+         },
+         {
+          "team": "Texans",
+          "wallet": "royalestake #dfa240",
+          "wid": "dfa240",
+          "market": "SPREAD -6.5 -100",
+          "mk": "SPREAD",
+          "record": "10-6",
+          "roi": 5.9,
+          "dollars": 2000,
+          "note": "0.7x usual, L10 7-3 · SAME WALLET as its ML row",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NFL SPREAD · all-time record"
+         },
+         {
+          "team": "Texans",
+          "wallet": "darkumbreon88 #5fcee5",
+          "wid": "5fcee5",
+          "market": "ML -270",
+          "mk": "ML",
+          "record": "36-12",
+          "roi": 6.5,
+          "dollars": 1768,
+          "note": "0.2x usual, L10 4-6",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NFL ML · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "TEXANS",
+         "dollars": 6323,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "NEW $2K on Texans -6.5 - kickoff in 2h 14m"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
