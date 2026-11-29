@@ -1,0 +1,208 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 2 new sharp-money sides",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 8:52am CT",
+   "sections": [
+    {
+     "heading": "NBA - 3:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Lakers at Grizzlies",
+       "time": "3:10pm CT",
+       "tag": {
+        "t": "EDGE - LAKERS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Lakers -3.5 -122",
+       "price": "-122",
+       "for": {
+        "team": "LAKERS",
+        "rows": [
+         {
+          "team": "Lakers",
+          "wallet": "suntori #a0cff6",
+          "wid": "a0cff6",
+          "market": "SPREAD -3.5 -122",
+          "mk": "SPREAD",
+          "record": "121-84",
+          "roi": 27.2,
+          "dollars": 1827,
+          "note": "2.4x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Lakers",
+          "wallet": "fvckjumpjanestreet #8fda40",
+          "wid": "8fda40",
+          "market": "ML -149",
+          "mk": "ML",
+          "record": "64-26",
+          "roi": 3.3,
+          "dollars": 1104,
+          "note": "0.7x usual, L10 8-2",
+          "status": {
+           "t": "HOT (last 10: 8-2)",
+           "c": "gold"
+          },
+          "recLabel": "NBA ML · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "GRIZZLIES",
+        "rows": [
+         {
+          "team": "Grizzlies",
+          "wallet": "E #40d814",
+          "wid": "40d814",
+          "market": "ML +170",
+          "mk": "ML",
+          "record": "40-31",
+          "roi": 14.6,
+          "dollars": 1970,
+          "note": "0.9x usual, L10 8-2",
+          "status": {
+           "t": "HOT (last 10: 8-2)",
+           "c": "gold"
+          },
+          "recLabel": "NBA ML · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "LAKERS",
+         "dollars": 2931,
+         "pct": 60,
+         "c": "green"
+        },
+        {
+         "team": "GRIZZLIES",
+         "dollars": 1970,
+         "pct": 40,
+         "c": "grey"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 121-84 (+27% ROI) on LAKERS - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "NEW $1.8K on Lakers -3.5 - kickoff in 6h 4m - SITE LOCK: Lakers ML 3u (wallet money AGAINST it)"
+      }
+     ]
+    },
+    {
+     "heading": "NBA - 5:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Nuggets at Raptors",
+       "time": "5:10pm CT",
+       "tag": {
+        "t": "SPLIT - BOTH SIDES",
+        "icon": "⚖️"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Nuggets vs Raptors",
+       "price": null,
+       "for": {
+        "team": "NUGGETS",
+        "rows": [
+         {
+          "team": "Nuggets",
+          "wallet": "CFOTL #d6ca9b",
+          "wid": "d6ca9b",
+          "market": "ML -153",
+          "mk": "ML",
+          "record": "14-9",
+          "roi": 58,
+          "dollars": 7151,
+          "note": "3.6x usual, L10 5-5",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Nuggets",
+          "wallet": "fvckjumpjanestreet #8fda40",
+          "wid": "8fda40",
+          "market": "ML -156",
+          "mk": "ML",
+          "record": "64-26",
+          "roi": 3.3,
+          "dollars": 915,
+          "note": "0.6x usual, L10 8-2",
+          "status": {
+           "t": "HOT (last 10: 8-2)",
+           "c": "gold"
+          },
+          "recLabel": "NBA ML · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "RAPTORS",
+        "rows": [
+         {
+          "team": "Raptors",
+          "wallet": "MAGATheeStallion #51176e",
+          "wid": "51176e",
+          "market": "SPREAD +3.5 -108",
+          "mk": "SPREAD",
+          "record": "25-16",
+          "roi": 19.3,
+          "dollars": 3000,
+          "note": "1.3x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "NUGGETS",
+         "dollars": 8066,
+         "pct": 73,
+         "c": "green"
+        },
+        {
+         "team": "RAPTORS",
+         "dollars": 3000,
+         "pct": 27,
+         "c": "grey"
+        }
+       ],
+       "confidence": 4,
+       "callout": {
+        "plain": "Quality wallets on both sides - ",
+        "highlight": "no clean lean here."
+       },
+       "footerLabel": "GREW $4K to $8.1K - kickoff in 8h 4m"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
