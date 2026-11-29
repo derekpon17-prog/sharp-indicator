@@ -1,6 +1,6 @@
 {
  "date": "2026-11-28",
- "scannedAt": "2026-11-29T02:51:57.368Z",
+ "scannedAt": "2026-11-29T03:03:16.808Z",
  "sides": [
   {
    "tail": false,
@@ -81,32 +81,6 @@
     "pooled": 4,
     "unopposed": 3,
     "contested": 0
-   }
-  },
-  {
-   "tail": false,
-   "sport": "NBA",
-   "matchup": "76ers at Rockets",
-   "market": "TOTAL",
-   "pick": "Under",
-   "kickoffEt": "Sat, Nov 28, 8:41 PM",
-   "dollars": 66793,
-   "oppDollars": 110835,
-   "wallets": 5,
-   "maxVsUsual": 1.8,
-   "size": "1.5x and up",
-   "mktRecord": "20-8",
-   "mktRoi": 45.4,
-   "l30Roi": 36,
-   "contested": true,
-   "sfPoints": 29,
-   "parts": {
-    "money": 20,
-    "sizing": 7,
-    "quality": 6,
-    "pooled": 4,
-    "unopposed": 0,
-    "contested": -8
    }
   },
   {
@@ -192,32 +166,6 @@
   },
   {
    "tail": false,
-   "sport": "NBA",
-   "matchup": "Thunder at Bucks",
-   "market": "SPREAD",
-   "pick": "Bucks +12.5",
-   "kickoffEt": "Sat, Nov 28, 8:11 PM",
-   "dollars": 8913,
-   "oppDollars": 10266,
-   "wallets": 2,
-   "maxVsUsual": 3.1,
-   "size": "1.5x and up",
-   "mktRecord": "5-3",
-   "mktRoi": 58.5,
-   "l30Roi": 49.5,
-   "contested": true,
-   "sfPoints": 24,
-   "parts": {
-    "money": 12,
-    "sizing": 12,
-    "quality": 4,
-    "pooled": 4,
-    "unopposed": 0,
-    "contested": -8
-   }
-  },
-  {
-   "tail": false,
    "sport": "CFB",
    "matchup": "Texas State at Utah State",
    "market": "SPREAD",
@@ -273,59 +221,6 @@
   {
    "tail": false,
    "sport": "NBA",
-   "matchup": "76ers at Rockets",
-   "market": "TOTAL",
-   "pick": "Over 221.5",
-   "kickoffEt": "Sat, Nov 28, 8:41 PM",
-   "dollars": 110835,
-   "oppDollars": 66793,
-   "wallets": 2,
-   "maxVsUsual": 0.8,
-   "size": "0.5x",
-   "mktRecord": "7-5",
-   "mktRoi": 43.6,
-   "l30Roi": 13.4,
-   "contested": true,
-   "sfPoints": 22,
-   "parts": {
-    "money": 20,
-    "sizing": 0,
-    "quality": 6,
-    "pooled": 4,
-    "unopposed": 0,
-    "contested": -8
-   }
-  },
-  {
-   "tail": false,
-   "sport": "CFB",
-   "matchup": "San Diego State at Washington State",
-   "market": "SPREAD",
-   "pick": "Washington State",
-   "kickoffEt": "Sat, Nov 28, 6:46 PM",
-   "dollars": 12650,
-   "oppDollars": 1211,
-   "wallets": 2,
-   "maxVsUsual": 1,
-   "price": "+104",
-   "size": "1x",
-   "mktRecord": "18-6",
-   "mktRoi": 52.9,
-   "l30Roi": 50.8,
-   "contested": false,
-   "sfPoints": 22,
-   "parts": {
-    "money": 12,
-    "sizing": 0,
-    "quality": 6,
-    "pooled": 4,
-    "unopposed": 0,
-    "contested": 0
-   }
-  },
-  {
-   "tail": false,
-   "sport": "NBA",
    "matchup": "Pacers at Bulls",
    "market": "ML",
    "pick": "Pacers",
@@ -348,6 +243,33 @@
     "pooled": 0,
     "unopposed": 0,
     "contested": -8
+   }
+  },
+  {
+   "tail": false,
+   "sport": "NBA",
+   "matchup": "76ers at Rockets",
+   "market": "TOTAL",
+   "pick": "Under 219.5",
+   "kickoffEt": "Sat, Nov 28, 8:41 PM",
+   "dollars": 9000,
+   "oppDollars": 0,
+   "wallets": 1,
+   "maxVsUsual": 0.8,
+   "price": "+122",
+   "size": "0.5x",
+   "mktRecord": "20-8",
+   "mktRoi": 45.4,
+   "l30Roi": 36,
+   "contested": false,
+   "sfPoints": 21,
+   "parts": {
+    "money": 12,
+    "sizing": 0,
+    "quality": 6,
+    "pooled": 0,
+    "unopposed": 3,
+    "contested": 0
    }
   },
   {
@@ -379,29 +301,28 @@
   },
   {
    "tail": false,
-   "sport": "CBB",
-   "matchup": "Stonehill Skyhawks at Notre Dame Fighting Irish",
-   "market": "TOTAL",
-   "pick": "Under 149.5",
-   "kickoffEt": "Sat, Nov 28, 8:01 PM",
-   "dollars": 2490,
-   "oppDollars": 2080,
-   "wallets": 1,
-   "maxVsUsual": 3.9,
-   "price": "+101",
-   "size": "1.5x and up",
-   "mktRecord": "20-12",
-   "mktRoi": 36,
-   "l30Roi": 38,
-   "contested": true,
-   "sfPoints": 18,
+   "sport": "NBA",
+   "matchup": "Thunder at Bucks",
+   "market": "SPREAD",
+   "pick": "Thunder -12.5",
+   "kickoffEt": "Sat, Nov 28, 8:11 PM",
+   "dollars": 10266,
+   "oppDollars": 2463,
+   "wallets": 2,
+   "maxVsUsual": 1.4,
+   "size": "1x",
+   "mktRecord": "15-8",
+   "mktRoi": 12.4,
+   "l30Roi": 2.9,
+   "contested": false,
+   "sfPoints": 20,
    "parts": {
-    "money": 8,
-    "sizing": 12,
-    "quality": 6,
-    "pooled": 0,
+    "money": 12,
+    "sizing": 4,
+    "quality": 0,
+    "pooled": 4,
     "unopposed": 0,
-    "contested": -8
+    "contested": 0
    }
   },
   {
@@ -540,32 +461,6 @@
   },
   {
    "tail": false,
-   "sport": "NBA",
-   "matchup": "Thunder at Bucks",
-   "market": "SPREAD",
-   "pick": "Thunder -12.5",
-   "kickoffEt": "Sat, Nov 28, 8:11 PM",
-   "dollars": 10266,
-   "oppDollars": 8913,
-   "wallets": 2,
-   "maxVsUsual": 1.4,
-   "size": "1x",
-   "mktRecord": "15-8",
-   "mktRoi": 12.4,
-   "l30Roi": 2.9,
-   "contested": true,
-   "sfPoints": 12,
-   "parts": {
-    "money": 12,
-    "sizing": 4,
-    "quality": 0,
-    "pooled": 4,
-    "unopposed": 0,
-    "contested": -8
-   }
-  },
-  {
-   "tail": false,
    "sport": "CFB",
    "matchup": "Auburn at Alabama",
    "market": "ML",
@@ -589,33 +484,6 @@
     "pooled": 0,
     "unopposed": 0,
     "contested": 0
-   }
-  },
-  {
-   "tail": false,
-   "sport": "CBB",
-   "matchup": "Stonehill Skyhawks at Notre Dame Fighting Irish",
-   "market": "TOTAL",
-   "pick": "Over 149.5",
-   "kickoffEt": "Sat, Nov 28, 8:01 PM",
-   "dollars": 2080,
-   "oppDollars": 2490,
-   "wallets": 1,
-   "maxVsUsual": 4.1,
-   "price": "+122",
-   "size": "1.5x and up",
-   "mktRecord": "17-19",
-   "mktRoi": 22.5,
-   "l30Roi": 13.7,
-   "contested": true,
-   "sfPoints": 12,
-   "parts": {
-    "money": 8,
-    "sizing": 12,
-    "quality": 0,
-    "pooled": 0,
-    "unopposed": 0,
-    "contested": -8
    }
   },
   {
@@ -666,33 +534,6 @@
    "parts": {
     "money": 8,
     "sizing": 0,
-    "quality": 0,
-    "pooled": 0,
-    "unopposed": 3,
-    "contested": 0
-   }
-  },
-  {
-   "tail": false,
-   "sport": "CBB",
-   "matchup": "California Golden Bears at Minnesota Golden Gophers",
-   "market": "TOTAL",
-   "pick": "Over 143.5",
-   "kickoffEt": "Sat, Nov 28, 8:12 PM",
-   "dollars": 1989,
-   "oppDollars": 0,
-   "wallets": 1,
-   "maxVsUsual": 1.1,
-   "price": "-104",
-   "size": "1x",
-   "mktRecord": "3-0",
-   "mktRoi": 92.4,
-   "l30Roi": 16.1,
-   "contested": false,
-   "sfPoints": 11,
-   "parts": {
-    "money": 4,
-    "sizing": 4,
     "quality": 0,
     "pooled": 0,
     "unopposed": 3,
@@ -760,7 +601,7 @@
    "market": "ML",
    "pick": "Sacramento State",
    "kickoffEt": "Sat, Nov 28, 11:00 PM",
-   "dollars": 1599,
+   "dollars": 1756,
    "oppDollars": 0,
    "wallets": 1,
    "maxVsUsual": 0.1,
@@ -998,6 +839,33 @@
   },
   {
    "tail": false,
+   "sport": "NBA",
+   "matchup": "Thunder at Bucks",
+   "market": "SPREAD",
+   "pick": "Bucks",
+   "kickoffEt": "Sat, Nov 28, 8:11 PM",
+   "dollars": 2463,
+   "oppDollars": 10266,
+   "wallets": 2,
+   "maxVsUsual": 0.8,
+   "price": "+122",
+   "size": "0.5x",
+   "mktRecord": "5-3",
+   "mktRoi": 58.5,
+   "l30Roi": 49.5,
+   "contested": true,
+   "sfPoints": 8,
+   "parts": {
+    "money": 8,
+    "sizing": 0,
+    "quality": 4,
+    "pooled": 4,
+    "unopposed": 0,
+    "contested": -8
+   }
+  },
+  {
+   "tail": false,
    "sport": "NFL",
    "matchup": "Ravens at Texans",
    "market": "ML",
@@ -1093,6 +961,33 @@
    "mktRecord": "3-7",
    "mktRoi": -69.2,
    "l30Roi": 19,
+   "contested": false,
+   "sfPoints": 7,
+   "parts": {
+    "money": 4,
+    "sizing": 0,
+    "quality": 0,
+    "pooled": 0,
+    "unopposed": 3,
+    "contested": 0
+   }
+  },
+  {
+   "tail": false,
+   "sport": "CFB",
+   "matchup": "San Diego State at Washington State",
+   "market": "SPREAD",
+   "pick": "San Diego State +2.5",
+   "kickoffEt": "Sat, Nov 28, 6:46 PM",
+   "dollars": 1211,
+   "oppDollars": 0,
+   "wallets": 1,
+   "maxVsUsual": 0.3,
+   "price": "+133",
+   "size": "under 0.5x",
+   "mktRecord": "24-18",
+   "mktRoi": 0.7,
+   "l30Roi": 19.5,
    "contested": false,
    "sfPoints": 7,
    "parts": {
@@ -1242,33 +1137,6 @@
   {
    "tail": false,
    "sport": "CFB",
-   "matchup": "San Diego State at Washington State",
-   "market": "SPREAD",
-   "pick": "San Diego State +2.5",
-   "kickoffEt": "Sat, Nov 28, 6:46 PM",
-   "dollars": 1211,
-   "oppDollars": 12650,
-   "wallets": 1,
-   "maxVsUsual": 0.3,
-   "price": "+133",
-   "size": "under 0.5x",
-   "mktRecord": "24-18",
-   "mktRoi": 0.7,
-   "l30Roi": 19.5,
-   "contested": true,
-   "sfPoints": 0,
-   "parts": {
-    "money": 4,
-    "sizing": 0,
-    "quality": 0,
-    "pooled": 0,
-    "unopposed": 0,
-    "contested": -8
-   }
-  },
-  {
-   "tail": false,
-   "sport": "CFB",
    "matchup": "Auburn at Alabama",
    "market": "ML",
    "pick": "Auburn",
@@ -1377,22 +1245,6 @@
  ],
  "flags": [
   {
-   "matchup": "76ers at Rockets",
-   "market": "TOTAL",
-   "pick": "Under",
-   "kickoffEt": "Sat, Nov 28, 8:41 PM",
-   "sport": "NBA",
-   "type": "STRONG_VS_STRONG",
-   "strongDollars": 49046,
-   "oppDollars": 110835,
-   "oppWeakDollars": 0,
-   "fp": [
-    "31-17|196718|20-8",
-    "7-3|30867|2-1"
-   ],
-   "maxVsUsual": 1.8
-  },
-  {
    "matchup": "Ducks at Kings",
    "market": "ML",
    "pick": "Ducks",
@@ -1409,35 +1261,20 @@
    "maxVsUsual": 1.2
   },
   {
-   "matchup": "San Diego State at Washington State",
-   "market": "SPREAD",
-   "pick": "Washington State",
-   "kickoffEt": "Sat, Nov 28, 6:46 PM",
-   "sport": "CFB",
-   "type": "STRONG_VS_OTHER",
-   "strongDollars": 9800,
-   "oppDollars": 1211,
+   "matchup": "76ers at Rockets",
+   "market": "TOTAL",
+   "pick": "Under 219.5",
+   "kickoffEt": "Sat, Nov 28, 8:41 PM",
+   "sport": "NBA",
+   "type": "STRONG_UNOPPOSED",
+   "strongDollars": 9000,
+   "oppDollars": 0,
    "oppWeakDollars": 0,
    "fp": [
-    "24-12|176477|18-6"
+    "31-17|196718|20-8"
    ],
-   "bestPrice": "+104",
-   "maxVsUsual": 1.2
-  },
-  {
-   "matchup": "Thunder at Bucks",
-   "market": "SPREAD",
-   "pick": "Bucks +12.5",
-   "kickoffEt": "Sat, Nov 28, 8:11 PM",
-   "sport": "NBA",
-   "type": "STRONG_VS_WEAK",
-   "strongDollars": 8143,
-   "oppDollars": 10266,
-   "oppWeakDollars": 9766,
-   "fp": [
-    "7-5|12411|5-3"
-   ],
-   "maxVsUsual": 3.1
+   "bestPrice": "+122",
+   "maxVsUsual": 0.8
   },
   {
    "matchup": "Pacers at Bulls",
@@ -1472,29 +1309,13 @@
    "maxVsUsual": 1.5
   },
   {
-   "matchup": "Stonehill Skyhawks at Notre Dame Fighting Irish",
-   "market": "TOTAL",
-   "pick": "Under 149.5",
-   "kickoffEt": "Sat, Nov 28, 8:01 PM",
-   "sport": "CBB",
-   "type": "STRONG_VS_OTHER",
-   "strongDollars": 2490,
-   "oppDollars": 2080,
-   "oppWeakDollars": 0,
-   "fp": [
-    "22-13|8488|20-12"
-   ],
-   "bestPrice": "+101",
-   "maxVsUsual": 3.9
-  },
-  {
    "matchup": "Sacramento State at Hawai'i",
    "market": "ML",
    "pick": "Sacramento State",
    "kickoffEt": "Sat, Nov 28, 11:00 PM",
    "sport": "CFB",
    "type": "STRONG_UNOPPOSED",
-   "strongDollars": 1599,
+   "strongDollars": 1756,
    "oppDollars": 0,
    "oppWeakDollars": 0,
    "fp": [
@@ -1504,19 +1325,19 @@
    "maxVsUsual": 0.1
   },
   {
-   "matchup": "76ers at Rockets",
-   "market": "TOTAL",
-   "pick": "Over 221.5",
-   "kickoffEt": "Sat, Nov 28, 8:41 PM",
+   "matchup": "Thunder at Bucks",
+   "market": "SPREAD",
+   "pick": "Bucks",
+   "kickoffEt": "Sat, Nov 28, 8:11 PM",
    "sport": "NBA",
-   "type": "STRONG_VS_STRONG",
-   "strongDollars": 1177,
-   "oppDollars": 66793,
-   "oppWeakDollars": 7367,
+   "type": "STRONG_VS_WEAK",
+   "strongDollars": 1693,
+   "oppDollars": 10266,
+   "oppWeakDollars": 9766,
    "fp": [
-    "14-10|25435|"
+    "7-5|12411|5-3"
    ],
-   "bestPrice": "+104",
+   "bestPrice": "+122",
    "maxVsUsual": 0.8
   },
   {
@@ -1553,40 +1374,6 @@
    "mktRoi": -5.2,
    "opposed": "unopposed",
    "fp": "39-30|4848|16-8"
-  },
-  {
-   "matchup": "Stonehill Skyhawks at Notre Dame Fighting Irish",
-   "market": "TOTAL",
-   "pick": "Over 149.5",
-   "kickoffEt": "Sat, Nov 28, 8:01 PM",
-   "sport": "CBB",
-   "dollars": 2080,
-   "price": "+122",
-   "vsUsual": 4.1,
-   "size": "1.5x and up",
-   "form": "L10 5-5",
-   "l30Roi": 13.7,
-   "mktRecord": "17-19",
-   "mktRoi": 22.5,
-   "opposed": "contested",
-   "fp": "39-30|4848|17-19"
-  },
-  {
-   "matchup": "Stonehill Skyhawks at Notre Dame Fighting Irish",
-   "market": "TOTAL",
-   "pick": "Under 149.5",
-   "kickoffEt": "Sat, Nov 28, 8:01 PM",
-   "sport": "CBB",
-   "dollars": 2490,
-   "price": "+101",
-   "vsUsual": 3.9,
-   "size": "1.5x and up",
-   "form": "L10 6-4",
-   "l30Roi": 38,
-   "mktRecord": "20-12",
-   "mktRoi": 36,
-   "opposed": "contested",
-   "fp": "22-13|8488|20-12"
   },
   {
    "matchup": "Pacers at Bulls",
@@ -1640,22 +1427,6 @@
    "fp": "316-228|20684|190-149"
   },
   {
-   "matchup": "Thunder at Bucks",
-   "market": "SPREAD",
-   "pick": "Bucks +12.5",
-   "kickoffEt": "Sat, Nov 28, 8:11 PM",
-   "sport": "NBA",
-   "dollars": 8143,
-   "vsUsual": 3.1,
-   "size": "1.5x and up",
-   "form": "L10 5-5",
-   "l30Roi": 49.5,
-   "mktRecord": "5-3",
-   "mktRoi": 58.5,
-   "opposed": "contested",
-   "fp": "7-5|12411|5-3"
-  },
-  {
    "matchup": "Patriots at Chargers",
    "market": "ML",
    "pick": "Patriots",
@@ -1671,39 +1442,6 @@
    "mktRoi": -5.5,
    "opposed": "unopposed",
    "fp": "13-10|11410|4-5"
-  },
-  {
-   "matchup": "76ers at Rockets",
-   "market": "TOTAL",
-   "pick": "Under",
-   "kickoffEt": "Sat, Nov 28, 8:41 PM",
-   "sport": "NBA",
-   "dollars": 38400,
-   "vsUsual": 1.8,
-   "size": "1.5x and up",
-   "form": "L10 7-3",
-   "l30Roi": 36,
-   "mktRecord": "20-8",
-   "mktRoi": 45.4,
-   "opposed": "contested",
-   "fp": "31-17|196718|20-8"
-  },
-  {
-   "matchup": "76ers at Rockets",
-   "market": "TOTAL",
-   "pick": "Under",
-   "kickoffEt": "Sat, Nov 28, 8:41 PM",
-   "sport": "NBA",
-   "dollars": 10646,
-   "price": "+106",
-   "vsUsual": 1.7,
-   "size": "1.5x and up",
-   "form": "L10 7-3",
-   "l30Roi": 49.3,
-   "mktRecord": "2-1",
-   "mktRoi": 36.3,
-   "opposed": "contested",
-   "fp": "7-3|30867|2-1"
   },
   {
    "matchup": "76ers at Rockets",
@@ -1771,23 +1509,6 @@
    "mktRoi": 12.4,
    "opposed": "contested",
    "fp": "29-20|7852|15-8"
-  },
-  {
-   "matchup": "76ers at Rockets",
-   "market": "TOTAL",
-   "pick": "Under",
-   "kickoffEt": "Sat, Nov 28, 8:41 PM",
-   "sport": "NBA",
-   "dollars": 7367,
-   "price": "-122",
-   "vsUsual": 1.4,
-   "size": "1x",
-   "form": "L10 6-4",
-   "l30Roi": 2.9,
-   "mktRecord": "14-11",
-   "mktRoi": -4.3,
-   "opposed": "contested",
-   "fp": "29-20|7852|14-11"
   },
   {
    "matchup": "Utah at Stars",
@@ -1858,23 +1579,6 @@
    "fp": "6-2|128187|6-2"
   },
   {
-   "matchup": "San Diego State at Washington State",
-   "market": "SPREAD",
-   "pick": "Washington State",
-   "kickoffEt": "Sat, Nov 28, 6:46 PM",
-   "sport": "CFB",
-   "dollars": 2850,
-   "price": "-133",
-   "vsUsual": 1.2,
-   "size": "1x",
-   "form": "L10 5-5",
-   "l30Roi": 24.6,
-   "mktRecord": "30-26",
-   "mktRoi": 14,
-   "opposed": "contested",
-   "fp": "19-13|19455|30-26"
-  },
-  {
    "matchup": "Kansas at Oklahoma State",
    "market": "SPREAD",
    "pick": "Kansas +6.5",
@@ -1892,23 +1596,6 @@
    "fp": "19-13|19455|30-26"
   },
   {
-   "matchup": "California Golden Bears at Minnesota Golden Gophers",
-   "market": "TOTAL",
-   "pick": "Over 143.5",
-   "kickoffEt": "Sat, Nov 28, 8:12 PM",
-   "sport": "CBB",
-   "dollars": 1989,
-   "price": "-104",
-   "vsUsual": 1.1,
-   "size": "1x",
-   "form": "L10 5-2",
-   "l30Roi": 16.1,
-   "mktRecord": "3-0",
-   "mktRoi": 92.4,
-   "opposed": "unopposed",
-   "fp": "5-2|1949|3-0"
-  },
-  {
    "matchup": "Oral Roberts Golden Eagles at Creighton Bluejays",
    "market": "ML",
    "pick": "Creighton Bluejays",
@@ -1924,23 +1611,6 @@
    "mktRoi": 9.3,
    "opposed": "unopposed",
    "fp": "16-2|1616|16-2"
-  },
-  {
-   "matchup": "Washington at Oregon",
-   "market": "ML",
-   "pick": "Oregon",
-   "kickoffEt": "Sat, Nov 28, 7:47 PM",
-   "sport": "CFB",
-   "dollars": 1000,
-   "price": "-488",
-   "vsUsual": 1.1,
-   "size": "1x",
-   "form": "L10 6-4",
-   "l30Roi": 12.2,
-   "mktRecord": "2-3",
-   "mktRoi": -30.5,
-   "opposed": "unopposed",
-   "fp": "23-16|4525|2-3"
   },
   {
    "matchup": "Auburn at Alabama",
@@ -1977,6 +1647,23 @@
    "fp": "23-16|4525|12-8"
   },
   {
+   "matchup": "Washington at Oregon",
+   "market": "ML",
+   "pick": "Oregon",
+   "kickoffEt": "Sat, Nov 28, 7:47 PM",
+   "sport": "CFB",
+   "dollars": 1000,
+   "price": "-488",
+   "vsUsual": 1.1,
+   "size": "1x",
+   "form": "L10 6-4",
+   "l30Roi": 12.2,
+   "mktRecord": "2-3",
+   "mktRoi": -30.5,
+   "opposed": "unopposed",
+   "fp": "23-16|4525|2-3"
+  },
+  {
    "matchup": "Nevada at UNLV",
    "market": "SPREAD",
    "pick": "UNLV -3.5",
@@ -1991,6 +1678,23 @@
    "mktRecord": "9-5",
    "mktRoi": 29,
    "opposed": "contested",
+   "fp": "23-16|4525|9-5"
+  },
+  {
+   "matchup": "Texas State at Utah State",
+   "market": "SPREAD",
+   "pick": "Utah State",
+   "kickoffEt": "Sat, Nov 28, 9:38 PM",
+   "sport": "CFB",
+   "dollars": 1000,
+   "price": "+113",
+   "vsUsual": 1.1,
+   "size": "1x",
+   "form": "L10 6-4",
+   "l30Roi": 12.2,
+   "mktRecord": "9-5",
+   "mktRoi": 29,
+   "opposed": "unopposed",
    "fp": "23-16|4525|9-5"
   },
   {
@@ -2032,23 +1736,6 @@
    "market": "SPREAD",
    "pick": "Houston -3.5",
    "kickoffEt": "Sat, Nov 28, 9:35 PM",
-   "sport": "CFB",
-   "dollars": 1000,
-   "price": "+113",
-   "vsUsual": 1.1,
-   "size": "1x",
-   "form": "L10 6-4",
-   "l30Roi": 12.2,
-   "mktRecord": "9-5",
-   "mktRoi": 29,
-   "opposed": "unopposed",
-   "fp": "23-16|4525|9-5"
-  },
-  {
-   "matchup": "Texas State at Utah State",
-   "market": "SPREAD",
-   "pick": "Utah State",
-   "kickoffEt": "Sat, Nov 28, 9:38 PM",
    "sport": "CFB",
    "dollars": 1000,
    "price": "+113",
