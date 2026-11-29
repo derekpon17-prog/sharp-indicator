@@ -1,0 +1,112 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 8:51pm CT",
+   "sections": [
+    {
+     "heading": "CFB - 10:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Sacramento State at Hawai'i",
+       "time": "10:00pm CT",
+       "tag": {
+        "t": "EDGE - HAWAI'I",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Hawai'i -13.5 -100",
+       "price": "-100",
+       "for": {
+        "team": "HAWAI'I",
+        "rows": [
+         {
+          "team": "Hawai'i",
+          "wallet": "pm13333 #d3948b",
+          "wid": "d3948b",
+          "market": "SPREAD -13.5 -100",
+          "mk": "SPREAD",
+          "record": "9-5",
+          "roi": 29,
+          "dollars": 1000,
+          "note": "1.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "SACRAMENTO STATE",
+        "rows": [
+         {
+          "team": "Sacramento State",
+          "wallet": "Mikal25 #905ee3",
+          "wid": "905ee3",
+          "market": "ML +456",
+          "mk": "ML",
+          "record": "2-0",
+          "roi": 73.2,
+          "dollars": 1599,
+          "note": "0.1x usual, only 2 bets here · SAME WALLET as its SPREAD row",
+          "status": {
+           "t": "THIN - 2 bets here",
+           "c": "grey"
+          },
+          "recLabel": "CFB ML · all-time record"
+         },
+         {
+          "team": "Sacramento State",
+          "wallet": "Mikal25 #905ee3",
+          "wid": "905ee3",
+          "market": "SPREAD +14.5 -127",
+          "mk": "SPREAD",
+          "record": "2-3",
+          "roi": -23.4,
+          "dollars": 960,
+          "note": "0.1x usual, L10 4-3 · SAME WALLET as its ML row",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "SACRAMENTO STATE",
+         "dollars": 2559,
+         "pct": 72,
+         "c": "red"
+        },
+        {
+         "team": "HAWAI'I",
+         "dollars": 1000,
+         "pct": 28,
+         "c": "green"
+        }
+       ],
+       "confidence": 6,
+       "callout": {
+        "plain": "Quality wallet 9-5 (+29% ROI) on HAWAI'I vs a cold wallet on SACRAMENTO STATE - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "NEW $1.6K on Sacramento State - kickoff in 54 min"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
