@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-29T18:58:03.461Z",
+ "scannedAt": "2026-11-29T19:10:49.606Z",
  "sports": {
   "NFL": [
    {
@@ -100,10 +100,10 @@
       "market": "ML",
       "pick": "Ravens",
       "line": null,
-      "price": "+210",
-      "dollars": 46567,
-      "vsUsual": 1.9,
-      "vsUsualAll": 13.8
+      "price": "+178",
+      "dollars": 61311,
+      "vsUsual": 2.5,
+      "vsUsualAll": 18.2
      },
      {
       "matchup": "Ravens at Texans",
@@ -112,6 +112,16 @@
       "line": null,
       "price": null,
       "dollars": 8633,
+      "vsUsual": 0.2,
+      "vsUsualAll": 1.6
+     },
+     {
+      "matchup": "Falcons at Vikings",
+      "market": "SPREAD",
+      "pick": "Falcons",
+      "line": 6.5,
+      "price": "+129",
+      "dollars": 5313,
       "vsUsual": 0.2,
       "vsUsualAll": 1.6
      },
@@ -134,16 +144,6 @@
       "dollars": 10647,
       "vsUsual": 0.4,
       "vsUsualAll": 3.2
-     },
-     {
-      "matchup": "Falcons at Vikings",
-      "market": "SPREAD",
-      "pick": "Falcons",
-      "line": 6.5,
-      "price": "-100",
-      "dollars": 2247,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.7
      },
      {
       "matchup": "Jets at Dolphins",
@@ -392,7 +392,7 @@
       "pick": "Bruins",
       "line": null,
       "price": "-270",
-      "dollars": 2125,
+      "dollars": 2238,
       "vsUsual": 0.8,
       "vsUsualAll": 0.2
      },
@@ -412,7 +412,7 @@
       "pick": "Hurricanes",
       "line": null,
       "price": "-199",
-      "dollars": 519,
+      "dollars": 524,
       "vsUsual": 0.2,
       "vsUsualAll": 0.1
      }
@@ -456,6 +456,16 @@
       "price": "-270",
       "dollars": 1235,
       "vsUsual": 0.2,
+      "vsUsualAll": 0.5
+     },
+     {
+      "matchup": "Wild at Blackhawks",
+      "market": "ML",
+      "pick": "Blackhawks",
+      "line": null,
+      "price": "+213",
+      "dollars": 1129,
+      "vsUsual": 0.1,
       "vsUsualAll": 0.5
      },
      {
