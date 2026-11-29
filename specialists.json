@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-29T15:22:17.841Z",
+ "scannedAt": "2026-11-29T15:37:00.117Z",
  "sports": {
   "NFL": [
    {
@@ -255,10 +255,10 @@
       "market": "ML",
       "pick": "Suns",
       "line": null,
-      "price": "-187",
-      "dollars": 1172,
-      "vsUsual": 0.7,
-      "vsUsualAll": 7.9
+      "price": "-186",
+      "dollars": 1312,
+      "vsUsual": 0.8,
+      "vsUsualAll": 8.9
      },
      {
       "matchup": "Magic at Pistons",
@@ -269,6 +269,16 @@
       "dollars": 1045,
       "vsUsual": 0.6,
       "vsUsualAll": 7.1
+     },
+     {
+      "matchup": "Hawks at Knicks",
+      "market": "ML",
+      "pick": "Knicks",
+      "line": null,
+      "price": "-234",
+      "dollars": 1324,
+      "vsUsual": 0.8,
+      "vsUsualAll": 8.9
      },
      {
       "matchup": "Clippers at Warriors",
@@ -311,16 +321,6 @@
       "vsUsualAll": 6.2
      },
      {
-      "matchup": "Hawks at Knicks",
-      "market": "ML",
-      "pick": "Knicks",
-      "line": null,
-      "price": "-234",
-      "dollars": 1324,
-      "vsUsual": 0.8,
-      "vsUsualAll": 8.9
-     },
-     {
       "matchup": "Heat at Cavaliers",
       "market": "ML",
       "pick": "Cavaliers",
@@ -350,6 +350,16 @@
       "dollars": 1580,
       "vsUsual": 0.5,
       "vsUsualAll": 1.4
+     },
+     {
+      "matchup": "Pelicans at Trail Blazers",
+      "market": "TOTAL",
+      "pick": "Over",
+      "line": 229.5,
+      "price": "-100",
+      "dollars": 500,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.4
      },
      {
       "matchup": "Timberwolves at Kings",
@@ -395,7 +405,7 @@
      {
       "matchup": "Pelicans at Trail Blazers",
       "market": "TOTAL",
-      "pick": "Over 230.5",
+      "pick": "Over",
       "line": 230.5,
       "price": "+104",
       "dollars": 829,
@@ -432,50 +442,6 @@
       "dollars": 1924,
       "vsUsual": 0.4,
       "vsUsualAll": 0.2
-     }
-    ]
-   }
-  ],
-  "CBB": [
-   {
-    "id": "9bc9a1",
-    "gap": 31.7,
-    "overall": "28-21",
-    "sport": "16-2",
-    "returnPct": 9.3,
-    "last10": "9-1",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Oral Roberts Golden Eagles at Creighton Bluejays",
-      "market": "ML",
-      "pick": "Creighton Bluejays",
-      "line": null,
-      "price": "-1199",
-      "dollars": 1039,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1
-     }
-    ]
-   },
-   {
-    "id": "aaedcd",
-    "gap": 0.7,
-    "overall": "192-152",
-    "sport": "39-30",
-    "returnPct": 13.7,
-    "last10": "5-5",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Norfolk State Spartans at Washington Huskies",
-      "market": "ML",
-      "pick": "Washington Huskies",
-      "line": null,
-      "price": "-3348",
-      "dollars": 2143,
-      "vsUsual": 4.2,
-      "vsUsualAll": 4.6
      }
     ]
    }
@@ -522,6 +488,50 @@
       "dollars": 1879,
       "vsUsual": 0.4,
       "vsUsualAll": 0.6
+     }
+    ]
+   }
+  ],
+  "CBB": [
+   {
+    "id": "9bc9a1",
+    "gap": 31.7,
+    "overall": "28-21",
+    "sport": "16-2",
+    "returnPct": 9.3,
+    "last10": "9-1",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Oral Roberts Golden Eagles at Creighton Bluejays",
+      "market": "ML",
+      "pick": "Creighton Bluejays",
+      "line": null,
+      "price": "-1199",
+      "dollars": 1039,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1
+     }
+    ]
+   },
+   {
+    "id": "aaedcd",
+    "gap": 0.7,
+    "overall": "192-152",
+    "sport": "39-30",
+    "returnPct": 13.7,
+    "last10": "5-5",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Norfolk State Spartans at Washington Huskies",
+      "market": "ML",
+      "pick": "Washington Huskies",
+      "line": null,
+      "price": "-3348",
+      "dollars": 2143,
+      "vsUsual": 4.2,
+      "vsUsualAll": 4.6
      }
     ]
    }
