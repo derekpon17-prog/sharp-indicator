@@ -1,0 +1,70 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 1:10pm CT",
+   "sections": [
+    {
+     "heading": "NBA - 7:40PM CT",
+     "picks": [
+      {
+       "eyebrow": "Clippers at Warriors",
+       "time": "7:40pm CT",
+       "tag": {
+        "t": "EDGE - CLIPPERS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Clippers ML +138",
+       "price": "+138",
+       "for": {
+        "team": "CLIPPERS",
+        "rows": [
+         {
+          "team": "Clippers",
+          "wallet": "CFOTL #d6ca9b",
+          "wid": "d6ca9b",
+          "market": "ML +138",
+          "mk": "ML",
+          "record": "17-12",
+          "roi": 34.1,
+          "dollars": 500,
+          "note": "0.2x usual, L10 5-5",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA ML · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "CLIPPERS",
+         "dollars": 500,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 8,
+       "callout": {
+        "plain": "Quality wallet 17-12 (+34% ROI) on CLIPPERS - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "NEW $500 on Clippers - kickoff in 6h 6m - SITE LOCK: Warriors ML 3u (wallet money AGAINST it)"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
