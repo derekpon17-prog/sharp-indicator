@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-29T18:32:30.828Z",
+ "scannedAt": "2026-11-29T18:58:03.461Z",
  "sports": {
   "NFL": [
    {
@@ -65,16 +65,6 @@
       "vsUsualAll": 0.4
      },
      {
-      "matchup": "Titans at Jaguars",
-      "market": "TOTAL",
-      "pick": "Under",
-      "line": null,
-      "price": null,
-      "dollars": 8975,
-      "vsUsual": 0,
-      "vsUsualAll": 0.1
-     },
-     {
       "matchup": "Jets at Dolphins",
       "market": "TOTAL",
       "pick": "Under 38.5",
@@ -83,6 +73,16 @@
       "dollars": 22017,
       "vsUsual": 0.1,
       "vsUsualAll": 0.3
+     },
+     {
+      "matchup": "Titans at Jaguars",
+      "market": "TOTAL",
+      "pick": "Under",
+      "line": null,
+      "price": null,
+      "dollars": 8975,
+      "vsUsual": 0,
+      "vsUsualAll": 0.1
      }
     ]
    },
@@ -96,14 +96,34 @@
     "bettingBig": true,
     "tonight": [
      {
+      "matchup": "Ravens at Texans",
+      "market": "ML",
+      "pick": "Ravens",
+      "line": null,
+      "price": "+210",
+      "dollars": 46567,
+      "vsUsual": 1.9,
+      "vsUsualAll": 13.8
+     },
+     {
+      "matchup": "Ravens at Texans",
+      "market": "TOTAL",
+      "pick": "Under 48.5",
+      "line": null,
+      "price": null,
+      "dollars": 8633,
+      "vsUsual": 0.2,
+      "vsUsualAll": 1.6
+     },
+     {
       "matchup": "Giants at Colts",
       "market": "ML",
       "pick": "Giants",
       "line": null,
-      "price": "-116",
-      "dollars": 19489,
-      "vsUsual": 0.8,
-      "vsUsualAll": 5.8
+      "price": "-151",
+      "dollars": 45113,
+      "vsUsual": 1.9,
+      "vsUsualAll": 13.4
      },
      {
       "matchup": "Giants at Colts",
@@ -114,36 +134,6 @@
       "dollars": 10647,
       "vsUsual": 0.4,
       "vsUsualAll": 3.2
-     },
-     {
-      "matchup": "Titans at Jaguars",
-      "market": "ML",
-      "pick": "Jaguars",
-      "line": null,
-      "price": "-669",
-      "dollars": 50103,
-      "vsUsual": 2.1,
-      "vsUsualAll": 14.9
-     },
-     {
-      "matchup": "Ravens at Texans",
-      "market": "ML",
-      "pick": "Ravens",
-      "line": null,
-      "price": "+270",
-      "dollars": 27328,
-      "vsUsual": 1.1,
-      "vsUsualAll": 8.1
-     },
-     {
-      "matchup": "Ravens at Texans",
-      "market": "TOTAL",
-      "pick": "Under 48.5",
-      "line": null,
-      "price": null,
-      "dollars": 8393,
-      "vsUsual": 0.2,
-      "vsUsualAll": 1.5
      },
      {
       "matchup": "Falcons at Vikings",
@@ -164,6 +154,16 @@
       "dollars": 57485,
       "vsUsual": 2.4,
       "vsUsualAll": 17.1
+     },
+     {
+      "matchup": "Titans at Jaguars",
+      "market": "ML",
+      "pick": "Jaguars",
+      "line": null,
+      "price": "-669",
+      "dollars": 50103,
+      "vsUsual": 2.1,
+      "vsUsualAll": 14.9
      },
      {
       "matchup": "Saints at Bengals",
@@ -294,7 +294,7 @@
      {
       "matchup": "Pelicans at Trail Blazers",
       "market": "TOTAL",
-      "pick": "Over 230.5",
+      "pick": "Over",
       "line": null,
       "price": null,
       "dollars": 1010,
@@ -364,16 +364,6 @@
       "vsUsualAll": 0.5
      },
      {
-      "matchup": "Pelicans at Trail Blazers",
-      "market": "TOTAL",
-      "pick": "Over 230.5",
-      "line": 230.5,
-      "price": "+104",
-      "dollars": 829,
-      "vsUsual": 1.1,
-      "vsUsualAll": 0.2
-     },
-     {
       "matchup": "Heat at Cavaliers",
       "market": "TOTAL",
       "pick": "Under 239.5",
@@ -397,6 +387,16 @@
     "bettingBig": true,
     "tonight": [
      {
+      "matchup": "Canucks at Bruins",
+      "market": "ML",
+      "pick": "Bruins",
+      "line": null,
+      "price": "-270",
+      "dollars": 2125,
+      "vsUsual": 0.8,
+      "vsUsualAll": 0.2
+     },
+     {
       "matchup": "Wild at Blackhawks",
       "market": "TOTAL",
       "pick": "Under 6.5",
@@ -412,7 +412,7 @@
       "pick": "Hurricanes",
       "line": null,
       "price": "-199",
-      "dollars": 501,
+      "dollars": 519,
       "vsUsual": 0.2,
       "vsUsualAll": 0.1
      }
@@ -460,13 +460,23 @@
      },
      {
       "matchup": "Wild at Blackhawks",
+      "market": "SPREAD",
+      "pick": "Blackhawks +1.5",
+      "line": 1.5,
+      "price": "-117",
+      "dollars": 556,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.2
+     },
+     {
+      "matchup": "Wild at Blackhawks",
       "market": "TOTAL",
       "pick": "Under 6.5",
-      "line": 6.5,
-      "price": "-133",
-      "dollars": 1624,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.7
+      "line": null,
+      "price": null,
+      "dollars": 5270,
+      "vsUsual": 0.5,
+      "vsUsualAll": 1.5
      }
     ]
    }
