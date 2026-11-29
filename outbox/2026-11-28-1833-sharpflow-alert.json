@@ -1,0 +1,198 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 2 new sharp-money sides",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 6:11pm CT",
+   "sections": [
+    {
+     "heading": "CFB - 8:30PM CT",
+     "picks": [
+      {
+       "eyebrow": "Texas State at Utah State",
+       "time": "8:30pm CT",
+       "tag": {
+        "t": "EDGE - UTAH STATE",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Utah State +7.5 -121",
+       "price": "-121",
+       "for": {
+        "team": "UTAH STATE",
+        "rows": [
+         {
+          "team": "Utah State",
+          "wallet": "F #858392",
+          "wid": "858392",
+          "market": "SPREAD +7.5 -121",
+          "mk": "SPREAD",
+          "record": "34-18",
+          "roi": 15.9,
+          "dollars": 6131,
+          "note": "1.3x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "UTAH STATE",
+         "dollars": 6131,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "Quality wallet 34-18 (+16% ROI) on UTAH STATE - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "NEW $6.1K on Utah State +7.5 - kickoff in 1h 57m - SITE LOCK: Utah State +7.5 1u (wallet money behind it)"
+      }
+     ]
+    },
+    {
+     "heading": "NBA - 7:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Thunder at Bucks",
+       "time": "7:10pm CT",
+       "tag": {
+        "t": "SPLIT - BOTH SIDES",
+        "icon": "⚖️"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Bucks vs Thunder",
+       "price": null,
+       "for": {
+        "team": "BUCKS",
+        "rows": [
+         {
+          "team": "Bucks",
+          "wallet": "purplegatto #2f2a9e",
+          "wid": "2f2a9e",
+          "market": "ML +456",
+          "mk": "ML",
+          "record": "72-59",
+          "roi": 22.9,
+          "dollars": 1043,
+          "note": "0.2x usual, L10 5-5",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Bucks",
+          "wallet": "M #ee60d6",
+          "wid": "ee60d6",
+          "market": "SPREAD +12.5 -100",
+          "mk": "SPREAD",
+          "record": "5-3",
+          "roi": 35.2,
+          "dollars": 770,
+          "note": "0.4x usual, L10 5-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Bucks",
+          "wallet": "G #c10f2b",
+          "wid": "c10f2b",
+          "market": "SPREAD +12.5 +108",
+          "mk": "SPREAD",
+          "record": "5-3",
+          "roi": 58.5,
+          "dollars": 571,
+          "note": "0.3x usual, L10 5-5",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "THUNDER",
+        "rows": [
+         {
+          "team": "Thunder",
+          "wallet": "fvckjumpjanestreet #8fda40",
+          "wid": "8fda40",
+          "market": "ML -488",
+          "mk": "ML",
+          "record": "64-26",
+          "roi": 3.3,
+          "dollars": 830,
+          "note": "0.5x usual, L10 8-2",
+          "status": {
+           "t": "HOT (last 10: 8-2)",
+           "c": "gold"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Thunder",
+          "wallet": "hi774c #bc35e3",
+          "wid": "bc35e3",
+          "market": "SPREAD -12.5 -100",
+          "mk": "SPREAD",
+          "record": "33-26",
+          "roi": 20.7,
+          "dollars": 500,
+          "note": "0.2x usual, L10 7-3",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "BUCKS",
+         "dollars": 2384,
+         "pct": 64,
+         "c": "green"
+        },
+        {
+         "team": "THUNDER",
+         "dollars": 1330,
+         "pct": 36,
+         "c": "grey"
+        }
+       ],
+       "confidence": 4,
+       "callout": {
+        "plain": "Quality wallets on both sides - ",
+        "highlight": "no clean lean here."
+       },
+       "footerLabel": "GREW $770 to $1.3K - kickoff in 37 min"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
