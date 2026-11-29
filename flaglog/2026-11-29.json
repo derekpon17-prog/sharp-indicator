@@ -33,7 +33,7 @@
    "maxVsUsual": 3.6,
    "maxDollars": 7151,
    "opposedSeen": false,
-   "snapshots": 18
+   "snapshots": 20
   },
   "Heat at Cavaliers|ML|Heat": {
    "sport": "NBA",
@@ -52,7 +52,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 5341,
    "opposedSeen": true,
-   "snapshots": 20
+   "snapshots": 23
   },
   "Raiders at Browns|SPREAD|Browns -3.5": {
    "sport": "NFL",
@@ -69,7 +69,7 @@
    "maxVsUsual": 0.5,
    "maxDollars": 1060,
    "opposedSeen": true,
-   "snapshots": 9
+   "snapshots": 10
   },
   "Pelicans at Trail Blazers|ML|Trail Blazers": {
    "sport": "NBA",
@@ -102,7 +102,7 @@
    "maxVsUsual": 4.3,
    "maxDollars": 2143,
    "opposedSeen": false,
-   "snapshots": 9
+   "snapshots": 10
   },
   "Celtics at Spurs|ML|Spurs": {
    "sport": "NBA",
@@ -135,7 +135,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 15728,
    "opposedSeen": false,
-   "snapshots": 9
+   "snapshots": 10
   },
   "Falcons at Vikings|SPREAD|Vikings -4.5": {
    "sport": "NFL",
@@ -167,7 +167,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 1039,
    "opposedSeen": false,
-   "snapshots": 9
+   "snapshots": 10
   },
   "Heat at Cavaliers|TOTAL|Under 239.5": {
    "sport": "NBA",
@@ -183,7 +183,7 @@
    "maxVsUsual": 2.8,
    "maxDollars": 2075,
    "opposedSeen": false,
-   "snapshots": 8
+   "snapshots": 9
   },
   "Lakers at Grizzlies|SPREAD|Lakers -3.5": {
    "sport": "NBA",
@@ -199,7 +199,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 1827,
    "opposedSeen": false,
-   "snapshots": 8
+   "snapshots": 9
   },
   "Nuggets at Raptors|SPREAD|Raptors +3.5": {
    "sport": "NBA",
@@ -215,7 +215,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 3000,
    "opposedSeen": false,
-   "snapshots": 8
+   "snapshots": 9
   },
   "Toledo at Buffalo|SPREAD|Buffalo +7.5": {
    "sport": "CFB",
@@ -231,7 +231,7 @@
    "maxVsUsual": 0.4,
    "maxDollars": 1887,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Canucks at Bruins|ML|Bruins": {
    "sport": "NHL",
@@ -247,7 +247,7 @@
    "maxVsUsual": 0.5,
    "maxDollars": 1235,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Seahawks at 49ers|ML|Seahawks": {
    "sport": "NFL",
@@ -261,10 +261,10 @@
     "SIZED_2X",
     "STRONG_VS_WEAK"
    ],
-   "maxVsUsual": 2.7,
-   "maxDollars": 15945,
+   "maxVsUsual": 2.8,
+   "maxDollars": 16817,
    "opposedSeen": true,
-   "snapshots": 5
+   "snapshots": 7
   },
   "Falcons at Vikings|TOTAL|Under 40.5": {
    "sport": "NFL",
@@ -296,7 +296,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 1560,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Falcons at Vikings|TOTAL|Under": {
    "sport": "NFL",
@@ -312,7 +312,7 @@
    "maxVsUsual": 3.3,
    "maxDollars": 63349,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Titans at Jaguars|ML|Jaguars": {
    "sport": "NFL",
@@ -323,12 +323,78 @@
    "firstSeenAt": "2026-11-29T18:05:35.852Z",
    "firstPrice": "-669",
    "tags": [
+    "SIZED_UP",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.1,
+   "maxDollars": 50059,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Saints at Bengals|TOTAL|Over 48.5": {
+   "sport": "NFL",
+   "matchup": "Saints at Bengals",
+   "market": "TOTAL",
+   "pick": "Over 48.5",
+   "kickoffEt": "Sun, Nov 29, 1:05 PM",
+   "firstSeenAt": "2026-11-29T18:31:31.474Z",
+   "firstPrice": null,
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.7,
+   "maxDollars": 3570,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Wild at Blackhawks|TOTAL|Under 6.5": {
+   "sport": "NHL",
+   "matchup": "Wild at Blackhawks",
+   "market": "TOTAL",
+   "pick": "Under 6.5",
+   "kickoffEt": "Sun, Nov 29, 2:10 PM",
+   "firstSeenAt": "2026-11-29T18:31:31.474Z",
+   "firstPrice": "-133",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.2,
+   "maxDollars": 6195,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Ravens at Texans|TOTAL|Under 48.5": {
+   "sport": "NFL",
+   "matchup": "Ravens at Texans",
+   "market": "TOTAL",
+   "pick": "Under 48.5",
+   "kickoffEt": "Sun, Nov 29, 1:00 PM",
+   "firstSeenAt": "2026-11-29T18:31:31.474Z",
+   "firstPrice": "-111",
+   "tags": [
     "SIZED_UP"
    ],
    "maxVsUsual": 1.4,
-   "maxDollars": 34571,
+   "maxDollars": 7429,
    "opposedSeen": false,
    "snapshots": 1
+  },
+  "Falcons at Vikings|SPREAD|Vikings": {
+   "sport": "NFL",
+   "matchup": "Falcons at Vikings",
+   "market": "SPREAD",
+   "pick": "Vikings",
+   "kickoffEt": "Sun, Nov 29, 1:05 PM",
+   "firstSeenAt": "2026-11-29T18:31:31.474Z",
+   "firstPrice": "-144",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 1020,
+   "opposedSeen": true,
+   "snapshots": 2
   }
  }
 }
