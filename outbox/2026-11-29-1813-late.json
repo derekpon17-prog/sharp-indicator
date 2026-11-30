@@ -1,0 +1,100 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Signals · LATE UPDATE · Sun Nov 29** · new best play: Browns ML (7:20pm CT) · FADED, now PASS: Norfolk State +22.5 (6:30pm CT), Incarnate Word +30.5 (7:00pm CT)",
+ "slate": {
+  "title": "LATE UPDATE",
+  "stamp": "SUN NOV 29 - 6:13PM",
+  "sources": "Pinnacle ~6:12pm CT - Vegas ~6:13pm CT (NFL, NBA, CBB) - SharpFlow 6:05pm CT (scan 5:47pm) - Poly not current - Novig not read",
+  "sf_current": true,
+  "footer": "FADED, NOW PASS (posted 3:51pm CT): Norfolk State +22.5 at Washington 6:30pm CT, Strong to Lean. Incarnate Word +30.5 at Grand Canyon 7:00pm CT, Strong to Slight. Browns ML is the one new play: Vegas only 52 (80% of bets, 24% of money), steep price, and sharp wallets have $4.6K on Raiders spreads (+6.5 and +14.5). That wallet money keeps the new Pinnacle Strong on Browns -6 off the card. Still Pinnacle Strong: Under 38 (now 37) Raiders/Browns, Under 152.5 Incarnate Word/Grand Canyon, Timberwolves -9.5. Poly not current. Star is a rule-based screen, not a prediction.",
+  "rows": [
+   {
+    "date": "2026-11-29",
+    "sport": "NFL",
+    "game": "LV@CLE",
+    "market": "ML",
+    "side": "CLE",
+    "line": null,
+    "price": -263,
+    "bet": "Browns ML",
+    "matchup": "NFL - Raiders @ Browns - 7:20pm CT",
+    "start_ct": "19:20",
+    "first_seen": "15:51",
+    "pin_strong_seen": "18:12",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 52,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "LATE_FLIP",
+     "VEGAS_ALL",
+     "ALIGNED"
+    ],
+    "pin_open_now": "-230>-272",
+    "pin_ev_books": 2,
+    "vegas_type": "Pressure Move",
+    "bets_pct": 80,
+    "money_pct": 24,
+    "vegas_pin_col": "Strong",
+    "price_first": -254,
+    "site_lock": "Browns ML 2u - wallet money behind it",
+    "note": "Late update ~6:12pm CT: Pinnacle now Strong stable and tagged Confirmed (-230 to -272); its ML lean had dropped about 2:08pm. Vegas Pressure Move 52 (80% bets, 24% money), was 42. Only ML wallet ticket is $680 (cold, under the floor). $2,600 Raiders +6.5 and $2,000 Raiders +14.5 wallet money is in the spread market, under the $5K mixed bar."
+   },
+   {
+    "date": "2026-11-29",
+    "sport": "NCAAB",
+    "game": "NORF@WASH",
+    "market": "SPREAD",
+    "side": "NORF",
+    "line": 22.5,
+    "price": -113,
+    "bet": "Norfolk State +22.5",
+    "matchup": "NCAAB - Norfolk State @ Washington - 6:30pm CT",
+    "start_ct": "18:30",
+    "first_seen": "15:51",
+    "pin_tier": null,
+    "pin_status": null,
+    "vegas_strength": null,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "PIN_FADED"
+    ],
+    "pin_open_now": "+22.5>+22",
+    "late_pin": "Lean stable at ~6:12pm CT (was Strong; now shown at +21.5, Pinnacle +22.5>+22)",
+    "tier_override": "PASS",
+    "reason": "Posted 3:51pm CT as Pinnacle Strong; now only Lean. Pass.",
+    "posted_tier": "PLAY",
+    "note": "Pinnacle Strong at 3:51pm; Lean at ~6:12pm CT."
+   },
+   {
+    "date": "2026-11-29",
+    "sport": "NCAAB",
+    "game": "UIW@GCU",
+    "market": "SPREAD",
+    "side": "UIW",
+    "line": 30.5,
+    "price": -110,
+    "bet": "Incarnate Word +30.5",
+    "matchup": "NCAAB - Incarnate Word @ Grand Canyon - 7:00pm CT",
+    "start_ct": "19:00",
+    "first_seen": "15:51",
+    "pin_tier": null,
+    "pin_status": null,
+    "vegas_strength": null,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "PIN_FADED"
+    ],
+    "pin_open_now": "+32.5>+30.5",
+    "late_pin": "Slight stable at ~6:12pm CT (was Strong; Pinnacle +32.5>+30.5)",
+    "tier_override": "PASS",
+    "reason": "Posted 3:51pm CT as Pinnacle Strong; now only Slight. Pass.",
+    "posted_tier": "PLAY",
+    "note": "Pinnacle Strong at 3:51pm; Slight at ~6:12pm CT."
+   }
+  ]
+ }
+}
