@@ -56,6 +56,19 @@ function isOpposed(pickA, mkA, pickB, mkB) {
 const mkName = m => m === 'ML' ? 'ML' : m === 'SPREAD' ? 'spread' : 'total';
 const kk = n => n >= 1000 ? '$' + (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace(/\.0$/, '') + 'K' : '$' + Math.round(n);
 const recTxt = t => (t.mktRecord || 'no record') + (t.mktRoi != null ? ' (' + (t.mktRoi >= 0 ? '+' : '') + Math.round(t.mktRoi) + '%)' : '');
+/* Counted opposing money (Derek, Nov 30): every counted (not cold) wallet dollar on the other team, ML and spread together
+   (totals: the other total side). One number for the banner, the verdict, the star and the ledger. The lean is clear only when
+   that total is under 25% of the counted money on the lean side. */
+const OPP_MAX = 0.25;
+function countedVs(tix, pick, market) {
+  const grp = tix.filter(t => (t.market === 'TOTAL') === (market === 'TOTAL') && !cold(t));
+  const against = grp.filter(t => isOpposed(pick, market, t.pick, t.market));
+  const leanD = sumD(grp.filter(t => !against.includes(t))), oppD = sumD(against);
+  const wallets = new Set(against.map(t => t.wid || t.wallet)).size;
+  return { leanD, oppD, wallets, clear: oppD < OPP_MAX * leanD };
+}
+const NUM_WORDS = ['zero', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight', 'nine'];
+const kk1 = n => n >= 1000 ? '$' + (n / 1000).toFixed(1).replace(/\.0$/, '') + 'K' : '$' + Math.round(n);
 function againstChips(opp) {
   const good = opp.filter(t => !cold(t)).sort((a, b) => b.dollars - a.dollars), bad = opp.filter(cold).sort((a, b) => b.dollars - a.dollars);
   const chips = [];
@@ -91,7 +104,7 @@ const recPlay = t => {
    ROI size and sample size, and whether the signal is one-sided or contradicted. Not a win probability, just how clean the
    read is. EDGE starts at 6 (one side has a real quality wallet, nothing of substance against it) and climbs with a bigger
    ROI edge (+1 at 30%+, +1 more at 50%+) and a deeper sample (+1 at 15+ bets here), capped at 9 - no play is a lock.
-   SPLIT (quality wallets disagree) sits at 4, CLEAN-but-thin (nothing against, but no real quality wallet either) at 3,
+   SPLIT (quality wallets disagree, or counted money against is 25%+ of the lean side) sits at 4, CLEAN-but-thin (nothing against, but no real quality wallet either) at 3,
    NO READ (nothing to lean on, or the same wallet on both sides) at 2. */
 const confFor = q => Math.min(9, 6 + (q.mktRoi >= 30 ? 1 : 0) + (q.mktRoi >= 50 ? 1 : 0) + (betsOf(q.mktRecord) >= 15 ? 1 : 0));
 const CONF_LEGEND = 'Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.';
@@ -133,7 +146,7 @@ function matchupRow(sp, tix, grp) {
   const nm = x => grp === 'total' ? x.name : x.name.toUpperCase();
   // Default headline is just the matchup (or the total); only an EDGE verdict earns a specific recommended play up top.
   let bet = grp === 'total' ? 'Total ' + (((A.top || A.bad[0] || {}).line) ?? '') : sides.map(x => x.name).join(' vs ');
-  let verdict, confidence, rec = null, forSide = A, againstSide = B || null;
+  let verdict, confidence, rec = null, forSide = A, againstSide = B || null, vs = null;
   if (!B) {
     verdict = { t: 'CLEAN: nothing against', c: 'blue' };
     if (A.q[0]) { confidence = confFor(A.q[0]); rec = recPlay(A.q[0]); bet = rec; } else confidence = 3;
@@ -146,10 +159,16 @@ function matchupRow(sp, tix, grp) {
       confidence = same ? 2 : 4;
     } else if (qa || qb) {
       const w = qa ? A : B, l = qa ? B : A;
-      verdict = { t: 'EDGE ' + nm(w) + ': quality wallets vs ' + why(l) + ' on ' + nm(l), c: 'gold' };
-      confidence = confFor(w.q[0]);
-      rec = recPlay(w.q[0]); bet = rec;
+      vs = countedVs(tix, w.q[0].pick, w.q[0].market);
       forSide = w; againstSide = l;
+      if (vs.clear) {
+        verdict = { t: 'EDGE ' + nm(w) + ': quality wallets vs ' + why(l) + ' on ' + nm(l), c: 'gold' };
+        confidence = confFor(w.q[0]);
+        rec = recPlay(w.q[0]); bet = rec;
+      } else {
+        verdict = { t: 'SPLIT: ' + kk1(vs.oppD) + ' counted against ' + nm(w), c: 'orange' };
+        confidence = 4;
+      }
     } else { verdict = { t: 'NO READ: no quality wallet on either side', c: 'grey' }; confidence = 2; }
   }
   const chips = [verdict];
@@ -173,14 +192,21 @@ function matchupRow(sp, tix, grp) {
     c: x === forSide ? (hotWins((x.top || {}).form) >= 8 ? 'gold' : 'green') : (x.badD > 0 ? 'red' : 'grey') }));
   const rq = rec ? (forSide.q[0] || forSide.top) : null;
   const price = rq && rq.price != null && !isNaN(+rq.price) ? (+rq.price > 0 ? '+' : '') + (+rq.price) : null;
+  // Banner (Nov 30): "nothing against" only when counted opposing money is $0, otherwise the dollars and wallet count.
+  const bq = rec || vs ? forSide.q[0] : null;
   let callout = null;
-  if (rec) {
-    const base = 'Quality wallet ' + rq.mktRecord + ' (' + (rq.mktRoi >= 0 ? '+' : '') + Math.round(rq.mktRoi) + '% ROI) on ' + nm(forSide);
-    callout = (againstSide && againstSide.bad.length) ? { plain: base + ' vs a cold wallet on ' + nm(againstSide) + ' - ', highlight: 'nothing quality against it.' }
-      : { plain: base + ' - ', highlight: 'nothing quality against it.' };
+  if (bq) {
+    const v = vs || countedVs(tix, bq.pick, bq.market);
+    const plain = bq.mktRecord + ' (' + (bq.mktRoi >= 0 ? '+' : '') + Math.round(bq.mktRoi) + '%) wallet on ' + forSide.name + '. ';
+    const coldAgainst = againstSide && againstSide.bad.length;
+    callout = { plain, highlight: v.oppD > 0
+      ? kk1(v.oppD) + ' from ' + (NUM_WORDS[v.wallets] || v.wallets) + ' profitable wallet' + (v.wallets === 1 ? '' : 's') + ' against.'
+      : coldAgainst ? 'Nothing counted against it (cold money on ' + againstSide.name + ').' : 'Nothing against it.' };
   } else if (verdict.t.startsWith('SPLIT')) callout = { plain: 'Quality wallets on both sides - ', highlight: 'no clean lean here.' };
+  // Team (or total side) the headline backs. Only this side can carry the star; SPLIT and NO READ have none.
+  const lean = verdict.t.startsWith('SPLIT') || verdict.t.startsWith('NO READ') ? null : forSide.name;
 
-  return { bet, rec, confidence, chips, goodD: A.goodD, sides, tag, for: forView, against: againstView, moneyBar, price, callout };
+  return { bet, rec, confidence, chips, goodD: A.goodD, sides, tag, for: forView, against: againstView, moneyBar, price, callout, lean };
 }
 /* Site lock text (Derek, Nov 21: council COUNCIL_2026-11-21_site-locks). Display-only, never changes a tier.
    grp: 'total' or 'team' (same split the cards use). Returns '' when the Sharp Flow site has no staked lock on that game and market group. */
@@ -253,4 +279,4 @@ function postedNote(posted, sport, matchup, pick, market) {
   return null;
 }
 
-module.exports = { tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };
+module.exports = { countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };

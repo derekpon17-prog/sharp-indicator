@@ -7,6 +7,7 @@
    inside this file - pure transform, so it's identical to what the old logger always did. */
 const fs = require('fs');
 const path = require('path');
+const R = require('./sf_rules.js');
 
 function transform(payload, OUT, specialistsBySport) {
   fs.mkdirSync(path.join(OUT, 'data'), { recursive: true });
@@ -104,8 +105,12 @@ function transform(payload, OUT, specialistsBySport) {
     const top = ts.slice().sort((a, b) => b.dollars - a.dollars)[0];
     const am = parseInt(String(top.price || '').replace('+', ''), 10);
     const priceOk = !isNaN(am) && am >= -190 && am <= 300;
-    const tail = pts >= 26 && total >= 5000 && opp < total * 0.25 && (maxVs >= 1.5 || bestQ >= 4) && priceOk;
+    // Star and ledger opposing money (Derek, Nov 30): counted wallets only, ML and spread together (see sf_rules.js countedVs).
+    // oppDollars above stays same-market, all wallets - it only feeds contested and sfPoints.
+    const cv = R.countedVs(tickets.filter(y => y.sport === top.sport && y.matchup === top.matchup), top.pick, top.market);
+    const tail = pts >= 26 && total >= 5000 && cv.clear && (maxVs >= 1.5 || bestQ >= 4) && priceOk;
     sides.push({ tail, sport: top.sport, matchup: top.matchup, market: top.market, pick: top.pick, kickoffEt: top.kickoffEt, dollars: total, oppDollars: opp, wallets, maxVsUsual: maxVs,
+      leanCounted: cv.leanD, oppCounted: cv.oppD, oppCountedWallets: cv.wallets,
       price: top.price, size: top.size, mktRecord: top.mktRecord, mktRoi: top.mktRoi, l30Roi: top.l30Roi, contested, sfPoints: pts, parts: { money, sizing, quality: bestQ, pooled: wallets >= 2 ? 4 : 0, unopposed: opp === 0 ? 3 : 0, contested: contested ? -8 : 0 } });
   }
   sides.sort((a, b) => b.sfPoints - a.sfPoints || b.dollars - a.dollars);

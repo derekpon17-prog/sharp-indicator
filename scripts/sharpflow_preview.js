@@ -170,7 +170,9 @@ function buildCards(sp, latest, flags, before) { // before: optional Date - only
     const gk = s.matchup + '|' + grpOf(s.market); if (gseen[gk]) continue; gseen[gk] = 1;
     const tix = tickets.filter(t => t.matchup === s.matchup && grpOf(t.market) === grpOf(s.market));
     const r = R.matchupRow(sp, tix, grpOf(s.market)); if (!r) continue;
-    const star = sides.some(x => x.matchup === s.matchup && grpOf(x.market) === grpOf(s.market) && x.tail);
+    // Nov 30: only the side the headline backs can be starred (never a SPLIT, never the other team's tail).
+    const onLean = x => grpOf(s.market) === 'total' ? x.pick.split(' ')[0] === r.lean : R.teamOf(x.pick) === r.lean;
+    const star = !!r.lean && sides.some(x => x.matchup === s.matchup && grpOf(x.market) === grpOf(s.market) && x.tail && onLean(x));
     // Record label (Derek, Nov 20 2026): the number on the right of each row is that wallet's record in THIS sport and
     // bet type - all-time for SharpFlow rows (mktRecord), last 45 days for Poly rows. Say so under the number.
     const lab = v => v && v.rows ? { ...v, rows: R.tagWallets(v.rows).map(x => ({ ...x, recLabel: x.recLabel || `${sp} ${x.mk || x.market} · all-time record` })) } : v;
