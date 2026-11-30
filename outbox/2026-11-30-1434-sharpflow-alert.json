@@ -1,0 +1,183 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 2 new sharp-money sides",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 2:15pm CT",
+   "sections": [
+    {
+     "heading": "NBA - 7:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Spurs at Bucks",
+       "time": "7:10pm CT",
+       "tag": {
+        "t": "EDGE - SPURS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Spurs SPREAD",
+       "price": null,
+       "for": {
+        "team": "SPURS",
+        "rows": [
+         {
+          "team": "Spurs",
+          "wallet": "E #c10f2b",
+          "wid": "c10f2b",
+          "market": "SPREAD",
+          "mk": "SPREAD",
+          "record": "8-4",
+          "roi": 59.7,
+          "dollars": 2403,
+          "note": "0.9x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Spurs",
+          "wallet": "hi774c #bc35e3",
+          "wid": "bc35e3",
+          "market": "SPREAD",
+          "mk": "SPREAD",
+          "record": "43-35",
+          "roi": 25.5,
+          "dollars": 1910,
+          "note": "0.4x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Spurs",
+          "wallet": "H #40d814",
+          "wid": "40d814",
+          "market": "ML -355",
+          "mk": "ML",
+          "record": "42-34",
+          "roi": 10.9,
+          "dollars": 1210,
+          "note": "0.6x usual, L10 7-3",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "NBA ML · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "SPURS",
+         "dollars": 5523,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 8,
+       "callout": {
+        "plain": "8-4 (+60%) wallet on Spurs. ",
+        "highlight": "Nothing against it."
+       },
+       "footerLabel": "GREW $1.9K to $4.3K - kickoff in 4h 36m - SITE LOCK: Spurs -9 4u (wallet money behind it)"
+      },
+      {
+       "eyebrow": "Celtics at Mavericks",
+       "time": "7:10pm CT",
+       "tag": {
+        "t": "EDGE - CELTICS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Celtics ML -127",
+       "price": "-127",
+       "for": {
+        "team": "CELTICS",
+        "rows": [
+         {
+          "team": "Celtics",
+          "wallet": "CFOTL #d6ca9b",
+          "wid": "d6ca9b",
+          "market": "ML -127",
+          "mk": "ML",
+          "record": "20-14",
+          "roi": 26.6,
+          "dollars": 5612,
+          "note": "2.1x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Celtics",
+          "wallet": "MAGATheeStallion #51176e",
+          "wid": "51176e",
+          "market": "SPREAD -1.5 -113",
+          "mk": "SPREAD",
+          "record": "26-16",
+          "roi": 21.5,
+          "dollars": 3000,
+          "note": "1.3x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Celtics",
+          "wallet": "I #955c26",
+          "wid": "955c26",
+          "market": "SPREAD -2.5 +105",
+          "mk": "SPREAD",
+          "record": "48-40",
+          "roi": 2.2,
+          "dollars": 1449,
+          "note": "0.6x usual, L10 3-7",
+          "status": {
+           "t": "COLD",
+           "c": "red"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "CELTICS",
+         "dollars": 10061,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "20-14 (+27%) wallet on Celtics. ",
+        "highlight": "Nothing against it."
+       },
+       "footerLabel": "NEW $4.4K on Celtics - kickoff in 4h 36m"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
