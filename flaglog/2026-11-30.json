@@ -34,7 +34,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 6332,
    "opposedSeen": true,
-   "snapshots": 10
+   "snapshots": 12
   },
   "Wizards at Hornets|ML|Wizards": {
    "sport": "NBA",
@@ -52,7 +52,7 @@
    "maxVsUsual": 1.4,
    "maxDollars": 3785,
    "opposedSeen": true,
-   "snapshots": 10
+   "snapshots": 12
   },
   "Lakers at Rockets|ML|Lakers": {
    "sport": "NBA",
@@ -64,12 +64,13 @@
    "firstPrice": "+223",
    "tags": [
     "STRONG_UNOPPOSED",
-    "SIZED_UP"
+    "SIZED_UP",
+    "STRONG_VS_OTHER"
    ],
    "maxVsUsual": 1.3,
    "maxDollars": 3579,
-   "opposedSeen": false,
-   "snapshots": 8
+   "opposedSeen": true,
+   "snapshots": 10
   },
   "Mercyhurst Lakers at West Virginia Mountaineers|ML|West Virginia Mountaineers": {
    "sport": "CBB",
@@ -86,7 +87,7 @@
    "maxVsUsual": 17.3,
    "maxDollars": 8953,
    "opposedSeen": false,
-   "snapshots": 10
+   "snapshots": 12
   },
   "Northern Iowa Panthers at Kansas Jayhawks|ML|Kansas Jayhawks": {
    "sport": "CBB",
@@ -102,7 +103,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 1855,
    "opposedSeen": false,
-   "snapshots": 5
+   "snapshots": 6
   },
   "Mississippi Valley State Delta Devils at Michigan Wolverines|ML|Michigan Wolverines": {
    "sport": "CBB",
@@ -134,7 +135,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 2500,
    "opposedSeen": false,
-   "snapshots": 5
+   "snapshots": 6
   },
   "Oral Roberts Golden Eagles at Creighton Bluejays|ML|Creighton Bluejays": {
    "sport": "CBB",
@@ -150,7 +151,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 1039,
    "opposedSeen": false,
-   "snapshots": 5
+   "snapshots": 6
   },
   "Senators at Predators|TOTAL|Under": {
    "sport": "NHL",
@@ -186,7 +187,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 1366,
    "opposedSeen": false,
-   "snapshots": 8
+   "snapshots": 10
   },
   "Senators at Predators|ML|Predators": {
    "sport": "NHL",
@@ -218,7 +219,7 @@
    "maxVsUsual": 2.2,
    "maxDollars": 6270,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Celtics at Mavericks|TOTAL|Over 217.5": {
    "sport": "NBA",
@@ -234,7 +235,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 2999,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Celtics at Mavericks|ML|Celtics": {
    "sport": "NBA",
@@ -251,7 +252,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 5612,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Senators at Predators|TOTAL|Over 5.5": {
    "sport": "NHL",
@@ -278,12 +279,13 @@
    "firstSeenAt": "2026-11-30T20:33:35.096Z",
    "firstPrice": null,
    "tags": [
-    "STRONG_UNOPPOSED"
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
    ],
-   "maxVsUsual": 0.9,
-   "maxDollars": 2403,
+   "maxVsUsual": 1.3,
+   "maxDollars": 3019,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 3
   },
   "Spurs at Bucks|TOTAL|Under": {
    "sport": "NBA",
@@ -299,7 +301,7 @@
    "maxVsUsual": 2.5,
    "maxDollars": 1543,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Celtics at Mavericks|SPREAD|Celtics": {
    "sport": "NBA",
@@ -315,6 +317,55 @@
    "maxVsUsual": 1.3,
    "maxDollars": 3000,
    "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Blue Jackets at Penguins|ML|Penguins": {
+   "sport": "NHL",
+   "matchup": "Blue Jackets at Penguins",
+   "market": "ML",
+   "pick": "Penguins",
+   "kickoffEt": "Mon, Nov 30, 7:10 PM",
+   "firstSeenAt": "2026-11-30T21:32:05.620Z",
+   "firstPrice": "-108",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.4,
+   "maxDollars": 2875,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Panthers at Buccaneers|SPREAD|Panthers +5.5": {
+   "sport": "NFL",
+   "matchup": "Panthers at Buccaneers",
+   "market": "SPREAD",
+   "pick": "Panthers +5.5",
+   "kickoffEt": "Mon, Nov 30, 8:15 PM",
+   "firstSeenAt": "2026-11-30T21:32:05.620Z",
+   "firstPrice": "-138",
+   "tags": [
+    "STRONG_VS_WEAK",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.6,
+   "maxDollars": 1327,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Wizards at Hornets|ML|Hornets": {
+   "sport": "NBA",
+   "matchup": "Wizards at Hornets",
+   "market": "ML",
+   "pick": "Hornets",
+   "kickoffEt": "Mon, Nov 30, 7:10 PM",
+   "firstSeenAt": "2026-11-30T21:32:05.620Z",
+   "firstPrice": "-144",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.4,
+   "maxDollars": 15348,
+   "opposedSeen": true,
    "snapshots": 1
   }
  }
