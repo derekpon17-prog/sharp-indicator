@@ -1,0 +1,112 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 7:20pm CT",
+   "sections": [
+    {
+     "heading": "NBA - 7:40PM CT",
+     "picks": [
+      {
+       "eyebrow": "Clippers at Warriors",
+       "time": "7:40pm CT",
+       "tag": {
+        "t": "EDGE - CLIPPERS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Clippers ML +138",
+       "price": "+138",
+       "for": {
+        "team": "CLIPPERS",
+        "rows": [
+         {
+          "team": "Clippers",
+          "wallet": "CFOTL #d6ca9b",
+          "wid": "d6ca9b",
+          "market": "ML +138",
+          "mk": "ML",
+          "record": "18-12",
+          "roi": 36.5,
+          "dollars": 3862,
+          "note": "1.5x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA ML · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "WARRIORS",
+        "rows": [
+         {
+          "team": "Warriors",
+          "wallet": "G #955c26",
+          "wid": "955c26",
+          "market": "SPREAD -2.5 -108",
+          "mk": "SPREAD",
+          "record": "48-38",
+          "roi": 6.6,
+          "dollars": 3142,
+          "note": "1.3x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Warriors",
+          "wallet": "K #fe6a11",
+          "wid": "fe6a11",
+          "market": "SPREAD -2.5 -108",
+          "mk": "SPREAD",
+          "record": "3-5",
+          "roi": -32,
+          "dollars": 1468,
+          "note": "0.8x usual, L10 6-4",
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "CLIPPERS",
+         "dollars": 3862,
+         "pct": 46,
+         "c": "green"
+        },
+        {
+         "team": "WARRIORS",
+         "dollars": 4610,
+         "pct": 54,
+         "c": "red"
+        }
+       ],
+       "confidence": 8,
+       "callout": {
+        "plain": "Quality wallet 18-12 (+37% ROI) on CLIPPERS vs a cold wallet on WARRIORS - ",
+        "highlight": "nothing quality against it."
+       },
+       "footerLabel": "NEW $3.1K on Warriors -2.5 - LATE: kickoff in 5 min - SITE LOCK: Warriors ML 3u (wallet money AGAINST it)"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
