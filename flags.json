@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-30T00:06:32.485Z",
+ "scannedAt": "2026-11-30T00:34:34.189Z",
  "sides": [
   {
    "tail": true,
@@ -9,7 +9,7 @@
    "market": "ML",
    "pick": "Nuggets",
    "kickoffEt": "Sun, Nov 29, 6:13 PM",
-   "dollars": 8646,
+   "dollars": 8742,
    "oppDollars": 0,
    "wallets": 2,
    "maxVsUsual": 2.8,
@@ -37,7 +37,7 @@
    "pick": "Seahawks",
    "kickoffEt": "Sun, Nov 29, 4:25 PM",
    "dollars": 41826,
-   "oppDollars": 33212,
+   "oppDollars": 33209,
    "wallets": 2,
    "maxVsUsual": 6.5,
    "price": "-113",
@@ -54,33 +54,6 @@
     "pooled": 4,
     "unopposed": 0,
     "contested": -8
-   }
-  },
-  {
-   "tail": true,
-   "sport": "NBA",
-   "matchup": "Suns at Jazz",
-   "market": "SPREAD",
-   "pick": "Suns",
-   "kickoffEt": "Sun, Nov 29, 5:11 PM",
-   "dollars": 6761,
-   "oppDollars": 0,
-   "wallets": 2,
-   "maxVsUsual": 6.3,
-   "price": "-127",
-   "size": "1.5x and up",
-   "mktRecord": "129-90",
-   "mktRoi": 26.3,
-   "l30Roi": 6,
-   "contested": false,
-   "sfPoints": 31,
-   "parts": {
-    "money": 12,
-    "sizing": 12,
-    "quality": 0,
-    "pooled": 4,
-    "unopposed": 3,
-    "contested": 0
    }
   },
   {
@@ -105,33 +78,6 @@
     "money": 8,
     "sizing": 12,
     "quality": 6,
-    "pooled": 0,
-    "unopposed": 3,
-    "contested": 0
-   }
-  },
-  {
-   "tail": false,
-   "sport": "NFL",
-   "matchup": "Patriots at Chargers",
-   "market": "SPREAD",
-   "pick": "Patriots -20.5",
-   "kickoffEt": "Sun, Nov 29, 4:05 PM",
-   "dollars": 12184,
-   "oppDollars": 0,
-   "wallets": 1,
-   "maxVsUsual": 2.2,
-   "price": "-121",
-   "size": "1.5x and up",
-   "mktRecord": "9-4",
-   "mktRoi": 2.7,
-   "l30Roi": 2.9,
-   "contested": false,
-   "sfPoints": 25,
-   "parts": {
-    "money": 12,
-    "sizing": 10,
-    "quality": 0,
     "pooled": 0,
     "unopposed": 3,
     "contested": 0
@@ -225,7 +171,7 @@
    "market": "ML",
    "pick": "49ers",
    "kickoffEt": "Sun, Nov 29, 4:25 PM",
-   "dollars": 33212,
+   "dollars": 33209,
    "oppDollars": 41826,
    "wallets": 6,
    "maxVsUsual": 0.1,
@@ -414,7 +360,7 @@
    "pick": "Magic",
    "kickoffEt": "Sun, Nov 29, 6:11 PM",
    "dollars": 2024,
-   "oppDollars": 579,
+   "oppDollars": 675,
    "wallets": 1,
    "maxVsUsual": 0.8,
    "price": "+161",
@@ -430,6 +376,60 @@
     "quality": 6,
     "pooled": 0,
     "unopposed": 0,
+    "contested": 0
+   }
+  },
+  {
+   "tail": false,
+   "sport": "NFL",
+   "matchup": "Raiders at Browns",
+   "market": "SPREAD",
+   "pick": "Raiders",
+   "kickoffEt": "Sun, Nov 29, 8:20 PM",
+   "dollars": 5787,
+   "oppDollars": 4564,
+   "wallets": 3,
+   "maxVsUsual": 1.4,
+   "price": "-108",
+   "size": "0.5x",
+   "mktRecord": "10-6",
+   "mktRoi": 5.9,
+   "l30Roi": 66.7,
+   "contested": true,
+   "sfPoints": 12,
+   "parts": {
+    "money": 12,
+    "sizing": 4,
+    "quality": 0,
+    "pooled": 4,
+    "unopposed": 0,
+    "contested": -8
+   }
+  },
+  {
+   "tail": false,
+   "sport": "NBA",
+   "matchup": "Clippers at Warriors",
+   "market": "TOTAL",
+   "pick": "Under 213.5",
+   "kickoffEt": "Sun, Nov 29, 8:40 PM",
+   "dollars": 4427,
+   "oppDollars": 0,
+   "wallets": 1,
+   "maxVsUsual": 0.1,
+   "price": "+127",
+   "size": "under 0.5x",
+   "mktRecord": "11-11",
+   "mktRoi": 22.3,
+   "l30Roi": 16.2,
+   "contested": false,
+   "sfPoints": 11,
+   "parts": {
+    "money": 8,
+    "sizing": 0,
+    "quality": 0,
+    "pooled": 0,
+    "unopposed": 3,
     "contested": 0
    }
   },
@@ -522,7 +522,7 @@
    "pick": "Browns -3.5",
    "kickoffEt": "Sun, Nov 29, 8:20 PM",
    "dollars": 4564,
-   "oppDollars": 4600,
+   "oppDollars": 5787,
    "wallets": 2,
    "maxVsUsual": 0.5,
    "price": "-113",
@@ -564,33 +564,6 @@
     "sizing": 10,
     "quality": 4,
     "pooled": 0,
-    "unopposed": 0,
-    "contested": -8
-   }
-  },
-  {
-   "tail": false,
-   "sport": "NFL",
-   "matchup": "Raiders at Browns",
-   "market": "SPREAD",
-   "pick": "Raiders",
-   "kickoffEt": "Sun, Nov 29, 8:20 PM",
-   "dollars": 4600,
-   "oppDollars": 4564,
-   "wallets": 2,
-   "maxVsUsual": 1.4,
-   "price": "-108",
-   "size": "0.5x",
-   "mktRecord": "10-6",
-   "mktRoi": 5.9,
-   "l30Roi": 66.7,
-   "contested": true,
-   "sfPoints": 8,
-   "parts": {
-    "money": 8,
-    "sizing": 4,
-    "quality": 0,
-    "pooled": 4,
     "unopposed": 0,
     "contested": -8
    }
@@ -712,8 +685,8 @@
    "sport": "NFL",
    "type": "STRONG_VS_WEAK",
    "strongDollars": 38966,
-   "oppDollars": 33212,
-   "oppWeakDollars": 29757,
+   "oppDollars": 33209,
+   "oppWeakDollars": 29754,
    "fp": [
     "2-1|6992|2-1"
    ],
@@ -824,7 +797,7 @@
    "sport": "NBA",
    "type": "STRONG_VS_OTHER",
    "strongDollars": 2024,
-   "oppDollars": 579,
+   "oppDollars": 675,
    "oppWeakDollars": 0,
    "fp": [
     "18-13|25953|17-12"
@@ -872,7 +845,7 @@
    "sport": "NFL",
    "type": "STRONG_VS_OTHER",
    "strongDollars": 1060,
-   "oppDollars": 4600,
+   "oppDollars": 5787,
    "oppWeakDollars": 0,
    "fp": [
     "1-0|405|10-4"
@@ -898,23 +871,6 @@
    "mktRoi": 103.2,
    "opposed": "contested",
    "fp": "2-1|6992|2-1"
-  },
-  {
-   "matchup": "Suns at Jazz",
-   "market": "SPREAD",
-   "pick": "Suns",
-   "kickoffEt": "Sun, Nov 29, 5:11 PM",
-   "sport": "NBA",
-   "dollars": 4761,
-   "price": "-127",
-   "vsUsual": 6.3,
-   "size": "1.5x and up",
-   "form": "L10 6-4",
-   "l30Roi": 6,
-   "mktRecord": "129-90",
-   "mktRoi": 26.3,
-   "opposed": "unopposed",
-   "fp": "325-234|27271|129-90"
   },
   {
    "matchup": "Norfolk State Spartans at Washington Huskies",
@@ -985,31 +941,14 @@
    "fp": "12-7|4961|4-1"
   },
   {
-   "matchup": "Patriots at Chargers",
-   "market": "SPREAD",
-   "pick": "Patriots -20.5",
-   "kickoffEt": "Sun, Nov 29, 4:05 PM",
-   "sport": "NFL",
-   "dollars": 12184,
-   "price": "-121",
-   "vsUsual": 2.2,
-   "size": "1.5x and up",
-   "form": "L10 6-4",
-   "l30Roi": 2.9,
-   "mktRecord": "9-4",
-   "mktRoi": 2.7,
-   "opposed": "unopposed",
-   "fp": "11-5|2569|9-4"
-  },
-  {
    "matchup": "Nuggets at Raptors",
    "market": "ML",
    "pick": "Nuggets",
    "kickoffEt": "Sun, Nov 29, 6:13 PM",
    "sport": "NBA",
-   "dollars": 1495,
-   "price": "-104",
-   "vsUsual": 2,
+   "dollars": 1591,
+   "price": "-106",
+   "vsUsual": 2.1,
    "size": "1.5x and up",
    "form": "L10 6-4",
    "l30Roi": 6,
@@ -1017,6 +956,23 @@
    "mktRoi": 8.1,
    "opposed": "unopposed",
    "fp": "325-234|27271|197-154"
+  },
+  {
+   "matchup": "Raiders at Browns",
+   "market": "SPREAD",
+   "pick": "Raiders",
+   "kickoffEt": "Sun, Nov 29, 8:20 PM",
+   "sport": "NFL",
+   "dollars": 1187,
+   "price": "-138",
+   "vsUsual": 1.6,
+   "size": "1.5x and up",
+   "form": "L10 4-2",
+   "l30Roi": 45.1,
+   "mktRecord": "1-1",
+   "mktRoi": 3.4,
+   "opposed": "contested",
+   "fp": "2-1|1639|1-1"
   },
   {
    "matchup": "Clippers at Warriors",
@@ -1068,23 +1024,6 @@
    "mktRoi": 19.3,
    "opposed": "unopposed",
    "fp": "35-21|37940|25-16"
-  },
-  {
-   "matchup": "Suns at Jazz",
-   "market": "SPREAD",
-   "pick": "Suns",
-   "kickoffEt": "Sun, Nov 29, 5:11 PM",
-   "sport": "NBA",
-   "dollars": 2000,
-   "price": "-100",
-   "vsUsual": 1.2,
-   "size": "1x",
-   "form": "L10 5-5",
-   "l30Roi": 10.5,
-   "mktRecord": "22-16",
-   "mktRoi": 12.5,
-   "opposed": "unopposed",
-   "fp": "44-35|13208|22-16"
   },
   {
    "matchup": "Seahawks at 49ers",
