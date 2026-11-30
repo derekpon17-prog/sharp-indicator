@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-30T01:48:05.274Z",
+ "scannedAt": "2026-11-30T02:11:33.419Z",
  "sports": {
   "NFL": [
    {
@@ -93,6 +93,16 @@
       "dollars": 860,
       "vsUsual": 0.3,
       "vsUsualAll": 1.1
+     },
+     {
+      "matchup": "Panthers at Buccaneers",
+      "market": "SPREAD",
+      "pick": "Buccaneers -2.5",
+      "line": -2.5,
+      "price": "-138",
+      "dollars": 580,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.8
      }
     ]
    },
@@ -150,16 +160,6 @@
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Pelicans at Trail Blazers",
-      "market": "ML",
-      "pick": "Trail Blazers",
-      "line": null,
-      "price": "-376",
-      "dollars": 1580,
-      "vsUsual": 0.6,
-      "vsUsualAll": 1.4
-     },
-     {
       "matchup": "Timberwolves at Kings",
       "market": "ML",
       "pick": "Timberwolves",
@@ -172,33 +172,44 @@
     ]
    },
    {
+    "id": "3da1a1",
+    "gap": 4.3,
+    "overall": "33-32",
+    "sport": "27-22",
+    "returnPct": 11.6,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Timberwolves at Kings",
+      "market": "SPREAD",
+      "pick": "Timberwolves -9.5",
+      "line": -9.5,
+      "price": "-100",
+      "dollars": 1040,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.1
+     }
+    ]
+   },
+   {
     "id": "a0cff6",
     "gap": 3.7,
     "overall": "986-882",
     "sport": "467-360",
     "returnPct": 7.1,
     "last10": "6-4",
-    "bettingBig": true,
+    "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Pelicans at Trail Blazers",
-      "market": "ML",
-      "pick": "Trail Blazers",
-      "line": null,
-      "price": "-225",
-      "dollars": 1409,
-      "vsUsual": 1.9,
-      "vsUsualAll": 0.4
-     },
-     {
-      "matchup": "Pelicans at Trail Blazers",
-      "market": "SPREAD",
-      "pick": "Trail Blazers -4.5",
-      "line": -4.5,
-      "price": "-108",
-      "dollars": 3666,
-      "vsUsual": 4.9,
-      "vsUsualAll": 1
+      "matchup": "Clippers at Warriors",
+      "market": "TOTAL",
+      "pick": "Under 216.5",
+      "line": 216.5,
+      "price": "+110",
+      "dollars": 543,
+      "vsUsual": 0.7,
+      "vsUsualAll": 0.2
      },
      {
       "matchup": "Timberwolves at Kings",
@@ -213,44 +224,23 @@
     ]
    },
    {
-    "id": "378b15",
-    "gap": 2.6,
-    "overall": "25-14",
-    "sport": "14-7",
-    "returnPct": 5.5,
+    "id": "fe6a11",
+    "gap": 0,
+    "overall": "12-9",
+    "sport": "12-9",
+    "returnPct": 29.2,
     "last10": "6-4",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Pelicans at Trail Blazers",
-      "market": "ML",
-      "pick": "Trail Blazers",
-      "line": null,
-      "price": "-376",
-      "dollars": 2500,
-      "vsUsual": 1.1,
-      "vsUsualAll": 0.8
-     }
-    ]
-   },
-   {
-    "id": "d6ca9b",
-    "gap": 0,
-    "overall": "19-13",
-    "sport": "19-13",
-    "returnPct": 35.4,
-    "last10": "6-4",
-    "bettingBig": true,
-    "tonight": [
-     {
       "matchup": "Clippers at Warriors",
-      "market": "ML",
-      "pick": "Clippers",
-      "line": null,
-      "price": "+138",
-      "dollars": 3862,
-      "vsUsual": 1.5,
-      "vsUsualAll": 2.7
+      "market": "SPREAD",
+      "pick": "Warriors -2.5",
+      "line": -2.5,
+      "price": "-108",
+      "dollars": 1468,
+      "vsUsual": 0.8,
+      "vsUsualAll": 1.2
      }
     ]
    }
@@ -294,7 +284,7 @@
       "pick": "Wake Forest",
       "line": null,
       "price": "+144",
-      "dollars": 1394,
+      "dollars": 1401,
       "vsUsual": 0.3,
       "vsUsualAll": 0.4
      },
@@ -352,16 +342,6 @@
     "last10": "8-2",
     "bettingBig": true,
     "tonight": [
-     {
-      "matchup": "Norfolk State Spartans at Washington Huskies",
-      "market": "ML",
-      "pick": "Washington Huskies",
-      "line": null,
-      "price": "-3348",
-      "dollars": 2190,
-      "vsUsual": 4.4,
-      "vsUsualAll": 4.8
-     },
      {
       "matchup": "Montana Grizzlies at Arizona State Sun Devils",
       "market": "TOTAL",
