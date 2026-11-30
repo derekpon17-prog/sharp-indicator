@@ -1,0 +1,96 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 6:06pm CT",
+   "sections": [
+    {
+     "heading": "NBA - 8:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Timberwolves at Kings",
+       "time": "8:10pm CT",
+       "tag": {
+        "t": "SPLIT - BOTH SIDES",
+        "icon": "⚖️"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Kings vs Timberwolves",
+       "price": null,
+       "for": {
+        "team": "KINGS",
+        "rows": [
+         {
+          "team": "Kings",
+          "wallet": "suntori #a0cff6",
+          "wid": "a0cff6",
+          "market": "SPREAD +9.5 -100",
+          "mk": "SPREAD",
+          "record": "129-90",
+          "roi": 26.3,
+          "dollars": 940,
+          "note": "1.3x usual, L10 6-4",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "TIMBERWOLVES",
+        "rows": [
+         {
+          "team": "Timberwolves",
+          "wallet": "hi774c #bc35e3",
+          "wid": "bc35e3",
+          "market": "ML -335",
+          "mk": "ML",
+          "record": "52-40",
+          "roi": 16.3,
+          "dollars": 770,
+          "note": "0.3x usual, L10 4-6",
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "recLabel": "NBA ML · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "KINGS",
+         "dollars": 940,
+         "pct": 55,
+         "c": "green"
+        },
+        {
+         "team": "TIMBERWOLVES",
+         "dollars": 770,
+         "pct": 45,
+         "c": "grey"
+        }
+       ],
+       "confidence": 4,
+       "callout": {
+        "plain": "Quality wallets on both sides - ",
+        "highlight": "no clean lean here."
+       },
+       "footerLabel": "AGAINST OUR POSTED PLAY: Timberwolves -9.5 (3:51pm slate) - NEW $940 on Kings +9.5 - kickoff in 1h 37m - SITE LOCK: Timberwolves ML 2u (wallet money behind it)"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
