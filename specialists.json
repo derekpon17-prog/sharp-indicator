@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-30T02:11:33.419Z",
+ "scannedAt": "2026-11-30T02:37:50.146Z",
  "sports": {
   "NFL": [
    {
@@ -80,19 +80,9 @@
       "pick": "Browns -3.5",
       "line": -3.5,
       "price": "-113",
-      "dollars": 1060,
+      "dollars": 1061,
       "vsUsual": 0.4,
       "vsUsualAll": 1.4
-     },
-     {
-      "matchup": "Raiders at Browns",
-      "market": "TOTAL",
-      "pick": "Under 36.5",
-      "line": 36.5,
-      "price": "+133",
-      "dollars": 860,
-      "vsUsual": 0.3,
-      "vsUsualAll": 1.1
      },
      {
       "matchup": "Panthers at Buccaneers",
@@ -193,54 +183,44 @@
     ]
    },
    {
-    "id": "a0cff6",
-    "gap": 3.7,
-    "overall": "986-882",
-    "sport": "467-360",
-    "returnPct": 7.1,
+    "id": "d6ca9b",
+    "gap": 0,
+    "overall": "19-13",
+    "sport": "19-13",
+    "returnPct": 35.4,
     "last10": "6-4",
-    "bettingBig": false,
+    "bettingBig": true,
     "tonight": [
      {
       "matchup": "Clippers at Warriors",
-      "market": "TOTAL",
-      "pick": "Under 216.5",
-      "line": 216.5,
-      "price": "+110",
-      "dollars": 543,
-      "vsUsual": 0.7,
-      "vsUsualAll": 0.2
-     },
-     {
-      "matchup": "Timberwolves at Kings",
-      "market": "SPREAD",
-      "pick": "Kings +9.5",
-      "line": 9.5,
-      "price": "-100",
-      "dollars": 940,
-      "vsUsual": 1.3,
-      "vsUsualAll": 0.3
+      "market": "ML",
+      "pick": "Clippers",
+      "line": null,
+      "price": "+138",
+      "dollars": 3862,
+      "vsUsual": 1.5,
+      "vsUsualAll": 2.7
      }
     ]
    },
    {
-    "id": "fe6a11",
+    "id": "2d86c2",
     "gap": 0,
-    "overall": "12-9",
-    "sport": "12-9",
-    "returnPct": 29.2,
-    "last10": "6-4",
+    "overall": "5-4",
+    "sport": "5-4",
+    "returnPct": 5.2,
+    "last10": "5-4",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Clippers at Warriors",
+      "matchup": "Timberwolves at Kings",
       "market": "SPREAD",
-      "pick": "Warriors -2.5",
-      "line": -2.5,
-      "price": "-108",
-      "dollars": 1468,
-      "vsUsual": 0.8,
-      "vsUsualAll": 1.2
+      "pick": "Timberwolves -9.5",
+      "line": -9.5,
+      "price": "-100",
+      "dollars": 7225,
+      "vsUsual": 1.1,
+      "vsUsualAll": 0.8
      }
     ]
    }

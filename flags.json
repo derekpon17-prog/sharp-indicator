@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-30T02:11:33.419Z",
+ "scannedAt": "2026-11-30T02:37:50.146Z",
  "sides": [
   {
    "tail": true,
@@ -9,7 +9,7 @@
    "market": "SPREAD",
    "pick": "Browns -3.5",
    "kickoffEt": "Sun, Nov 29, 8:23 PM",
-   "dollars": 27329,
+   "dollars": 27330,
    "oppDollars": 2000,
    "wallets": 3,
    "maxVsUsual": 4.2,
@@ -62,9 +62,9 @@
    "matchup": "Timberwolves at Kings",
    "market": "SPREAD",
    "pick": "Timberwolves -9.5",
-   "kickoffEt": "Sun, Nov 29, 9:10 PM",
+   "kickoffEt": "Sun, Nov 29, 9:11 PM",
    "dollars": 8265,
-   "oppDollars": 940,
+   "oppDollars": 0,
    "wallets": 2,
    "maxVsUsual": 1.1,
    "price": "-100",
@@ -73,13 +73,13 @@
    "mktRoi": 23.6,
    "l30Roi": 5.2,
    "contested": false,
-   "sfPoints": 26,
+   "sfPoints": 29,
    "parts": {
     "money": 12,
     "sizing": 4,
     "quality": 6,
     "pooled": 4,
-    "unopposed": 0,
+    "unopposed": 3,
     "contested": 0
    }
   },
@@ -116,7 +116,7 @@
    "matchup": "Timberwolves at Kings",
    "market": "TOTAL",
    "pick": "Over",
-   "kickoffEt": "Sun, Nov 29, 9:10 PM",
+   "kickoffEt": "Sun, Nov 29, 9:11 PM",
    "dollars": 14797,
    "oppDollars": 0,
    "wallets": 1,
@@ -279,7 +279,7 @@
    "pick": "Raiders +14.5",
    "kickoffEt": "Sun, Nov 29, 8:23 PM",
    "dollars": 2000,
-   "oppDollars": 27329,
+   "oppDollars": 27330,
    "wallets": 1,
    "maxVsUsual": 1.4,
    "price": "-355",
@@ -340,7 +340,7 @@
    "kickoffEt": "Sun, Nov 29, 8:23 PM",
    "sport": "NFL",
    "type": "STRONG_VS_OTHER",
-   "strongDollars": 1060,
+   "strongDollars": 1061,
    "oppDollars": 2000,
    "oppWeakDollars": 0,
    "fp": [
@@ -423,7 +423,7 @@
    "matchup": "Timberwolves at Kings",
    "market": "SPREAD",
    "pick": "Timberwolves -9.5",
-   "kickoffEt": "Sun, Nov 29, 9:10 PM",
+   "kickoffEt": "Sun, Nov 29, 9:11 PM",
    "sport": "NBA",
    "dollars": 7225,
    "price": "-100",
@@ -433,7 +433,7 @@
    "l30Roi": 5.2,
    "mktRecord": "1-1",
    "mktRoi": 23.6,
-   "opposed": "contested",
+   "opposed": "unopposed",
    "fp": "5-4|3077|1-1"
   },
   {
