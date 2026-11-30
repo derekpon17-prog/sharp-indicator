@@ -315,7 +315,7 @@ def sharpflow_html(c):
       "for":{"team","rows":[{"wallet","market","record","roi","dollars","note","status":{"t","c"}}]},
       "against":{"team","rows":[...]} (same row shape; every row always shows team/record/roi/dollars/status - never implied),
       "moneyBar":[{"team","pct","dollars","c":"grey"|"red"|"green"|...}],
-      "confidence": 0-10 (optional gauge), "callout":{"plain","highlight"} (optional dark footer line),
+      "confidence": 0-9 (optional gauge), "callout":{"plain","highlight"} (optional dark footer line),
       "footerLabel" (optional small centered caption)
     ]}]}],"legend","footer"}. Falls back to board_html for any pick with no "for" key, so older cards still render."""
     VCOL = {"gold": "#D9770A", "orange": "#D9770A", "blue": "#3B6FD9", "grey": "#8A8F9E", "green": "#1E8E5A", "red": "#D23C3C"}
@@ -401,11 +401,11 @@ def sharpflow_html(c):
             conf = p.get("confidence")
             confrow = ""
             if conf is not None:
-                pct = max(0, min(10, float(conf))) * 10
+                pct = max(0, min(9, float(conf))) / 9 * 100
                 confrow = (
                     '<div class="confrow"><div class="confl">CONFIDENCE</div>'
                     '<div class="conftrack"><div class="conffill" style="width:' + f'{pct:.0f}' + '%"></div></div>'
-                    '<div class="confn">' + f'{conf:g}' + '/10</div></div>'
+                    '<div class="confn">' + f'{conf:g}' + '/9</div></div>'
                 )
             callout = p.get("callout")
             calloutrow = (

@@ -61,10 +61,20 @@ def sf_in(r):
 def vegas_ok(r):
     return (r.get("vegas_strength") or 0) >= 70
 
+def sf_base(r):
+    """Nov 30: lean-side money = counted ML + spread on this team (sf_team, from flags.json leanCounted); the row's own dollars if not set."""
+    return float(r.get("sf_team") or sf_in(r))
+
+def team_opp(r, recs):
+    """Nov 30: counted wallet money against this row: its sf_opp, or the counted rows on the other team (ML and spread) / other total side."""
+    total = r.get("market") == "TOTAL"
+    other = sum(sf_in(x) for x in recs if x.get("game") == r.get("game") and (x.get("market") == "TOTAL") == total and x.get("side") != r.get("side"))
+    return max(float(r.get("sf_opp") or 0), other)
+
 def sf_agrees(r):
     d, o = sf_in(r), float(r.get("sf_opp") or 0)
     floor = 1000 * (2.5 if r.get("sport") == "NHL" else 1) * (1.5 if r.get("market") == "SPREAD" else 1)  # Nov 17 segment floors
-    return d >= floor and o < 0.5 * d
+    return d >= floor and o < 0.5 * sf_base(r)
 
 def conflict_row(r, recs):
     """The SharpFlow-side record that opposes this Pinnacle record, if any."""
@@ -89,7 +99,7 @@ def chips(r):
         out.append((f"COLD WALLET {why}, not counted".replace("  ", " "), "r"))
     if d >= 1000:
         o = float(r.get("sf_opp") or 0)
-        out.append((f"WALLETS {money(d)} vs {money(o)}", "a" if o >= 0.5 * d else "g" if has_pin(r) else "b"))
+        out.append((f"WALLETS {money(d)} vs {money(o)}", "a" if o >= 0.5 * sf_base(r) else "g" if has_pin(r) else "b"))
         vs = float(r.get("sf_max_vs_usual") or 0)
         if vs > 1:
             out.append((f"{vs:.1f}x their usual" + (" - size-up is not extra strength" if vs >= 1.5 else ""), "a" if vs >= 1.5 else "n"))
@@ -154,7 +164,7 @@ def classify(rows, sf_current=True):
     recs = merge(rows)
     if not sf_current:
         for r in recs:
-            for f in ("sf_dollars", "sf_opp", "sf_max_vs_usual", "sf_wallets"):
+            for f in ("sf_dollars", "sf_team", "sf_opp", "sf_max_vs_usual", "sf_wallets"):
                 r.pop(f, None)
             r["buckets"] = [b for b in r.get("buckets", []) if not b.startswith("SF_")]
     plays, passes, leans = [], [], []
@@ -192,7 +202,10 @@ def classify(rows, sf_current=True):
         bits = [f"Pinnacle {r['pin_tier']}" + (" and steady" if r.get("pin_status") == "Stable" else ", moved since open")]
         if vegas_ok(r): bits.append(f"Vegas {int(r['vegas_strength'])} agrees")
         if sf_agrees(r): bits.append(f"sharp wallets {money(sf_in(r))} agree")
-        r["why"] = ", ".join(bits) + (". " + r["vb_note"] + "." if r.get("vb_note") else ". Nothing against it.")
+        against = team_opp(r, recs)
+        tail_txt = (r["vb_note"] if r.get("vb_note") else "Wallet money not current" if not sf_current
+                    else f"Sharp wallets have {money(against)} against" if against > 0 else "Nothing against it")
+        r["why"] = ", ".join(bits) + ". " + tail_txt + "."
         if r.get("vb"): r["star"] = True
         if r.get("vb"): r["why"] = "Pinnacle and Vegas 80+ agree. " + r["why"]
         r["chips"] = chips(r)
@@ -224,7 +237,7 @@ def classify(rows, sf_current=True):
             continue
         d, o, vs = sf_in(r), float(r.get("sf_opp") or 0), float(r.get("sf_max_vs_usual") or 0)
         p = r.get("sf_first_price", r.get("price"))
-        if d >= 5000 and o < 0.25 * d and proven(r) and p is not None and -190 <= p <= 300:
+        if d >= 5000 and o < 0.25 * sf_base(r) and proven(r) and p is not None and -190 <= p <= 300:
             if r["game"] not in tails or d > sf_in(tails[r["game"]]):
                 tails[r["game"]] = r
     leans = sorted(tails.values(), key=sf_in, reverse=True)[:LEAN_CAP]
