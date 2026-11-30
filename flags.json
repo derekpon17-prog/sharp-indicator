@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-30T03:28:52.440Z",
+ "scannedAt": "2026-11-30T03:51:34.578Z",
  "sides": [
   {
    "tail": true,
@@ -10,7 +10,7 @@
    "pick": "Browns -3.5",
    "kickoffEt": "Sun, Nov 29, 8:23 PM",
    "dollars": 27330,
-   "oppDollars": 2000,
+   "oppDollars": 0,
    "wallets": 3,
    "maxVsUsual": 4.2,
    "price": "-150",
@@ -19,37 +19,10 @@
    "mktRoi": 5.7,
    "l30Roi": 3.6,
    "contested": false,
-   "sfPoints": 38,
+   "sfPoints": 41,
    "parts": {
     "money": 16,
     "sizing": 12,
-    "quality": 6,
-    "pooled": 4,
-    "unopposed": 0,
-    "contested": 0
-   }
-  },
-  {
-   "tail": true,
-   "sport": "NBA",
-   "matchup": "Clippers at Warriors",
-   "market": "ML",
-   "pick": "Clippers",
-   "kickoffEt": "Sun, Nov 29, 8:41 PM",
-   "dollars": 5134,
-   "oppDollars": 0,
-   "wallets": 2,
-   "maxVsUsual": 1.5,
-   "price": "+138",
-   "size": "1.5x and up",
-   "mktRecord": "18-12",
-   "mktRoi": 36.5,
-   "l30Roi": 35.4,
-   "contested": false,
-   "sfPoints": 32,
-   "parts": {
-    "money": 12,
-    "sizing": 7,
     "quality": 6,
     "pooled": 4,
     "unopposed": 3,
@@ -219,33 +192,6 @@
   },
   {
    "tail": false,
-   "sport": "NBA",
-   "matchup": "Clippers at Warriors",
-   "market": "SPREAD",
-   "pick": "Warriors -2.5",
-   "kickoffEt": "Sun, Nov 29, 8:41 PM",
-   "dollars": 1468,
-   "oppDollars": 0,
-   "wallets": 1,
-   "maxVsUsual": 0.8,
-   "price": "-108",
-   "size": "0.5x",
-   "mktRecord": "3-5",
-   "mktRoi": -32,
-   "l30Roi": 29.2,
-   "contested": false,
-   "sfPoints": 7,
-   "parts": {
-    "money": 4,
-    "sizing": 0,
-    "quality": 0,
-    "pooled": 0,
-    "unopposed": 3,
-    "contested": 0
-   }
-  },
-  {
-   "tail": false,
    "sport": "CFB",
    "matchup": "Wake Forest at Miami (FL)",
    "market": "ML",
@@ -270,53 +216,9 @@
     "unopposed": 3,
     "contested": 0
    }
-  },
-  {
-   "tail": false,
-   "sport": "NFL",
-   "matchup": "Raiders at Browns",
-   "market": "SPREAD",
-   "pick": "Raiders +14.5",
-   "kickoffEt": "Sun, Nov 29, 8:23 PM",
-   "dollars": 2000,
-   "oppDollars": 27330,
-   "wallets": 1,
-   "maxVsUsual": 1.4,
-   "price": "-355",
-   "size": "1x",
-   "mktRecord": "22-4",
-   "mktRoi": 6.4,
-   "l30Roi": 12.4,
-   "contested": true,
-   "sfPoints": 4,
-   "parts": {
-    "money": 8,
-    "sizing": 4,
-    "quality": 0,
-    "pooled": 0,
-    "unopposed": 0,
-    "contested": -8
-   }
   }
  ],
  "flags": [
-  {
-   "matchup": "Clippers at Warriors",
-   "market": "ML",
-   "pick": "Clippers",
-   "kickoffEt": "Sun, Nov 29, 8:41 PM",
-   "sport": "NBA",
-   "type": "STRONG_UNOPPOSED",
-   "strongDollars": 5134,
-   "oppDollars": 0,
-   "oppWeakDollars": 0,
-   "fp": [
-    "19-13|28794|18-12",
-    "14-10|6726|5-2"
-   ],
-   "bestPrice": "+138",
-   "maxVsUsual": 2.3
-  },
   {
    "matchup": "Toledo at Buffalo",
    "market": "SPREAD",
@@ -339,9 +241,9 @@
    "pick": "Browns -3.5",
    "kickoffEt": "Sun, Nov 29, 8:23 PM",
    "sport": "NFL",
-   "type": "STRONG_VS_OTHER",
+   "type": "STRONG_UNOPPOSED",
    "strongDollars": 1061,
-   "oppDollars": 2000,
+   "oppDollars": 0,
    "oppWeakDollars": 0,
    "fp": [
     "2-1|961|10-4"
@@ -365,59 +267,8 @@
    "l30Roi": 3.6,
    "mktRecord": "10-4",
    "mktRoi": 5.7,
-   "opposed": "contested",
+   "opposed": "unopposed",
    "fp": "12-6|3410|10-4"
-  },
-  {
-   "matchup": "Clippers at Warriors",
-   "market": "ML",
-   "pick": "Clippers",
-   "kickoffEt": "Sun, Nov 29, 8:41 PM",
-   "sport": "NBA",
-   "dollars": 1272,
-   "price": "+138",
-   "vsUsual": 2.3,
-   "size": "1.5x and up",
-   "form": "L10 5-5",
-   "l30Roi": 50.6,
-   "mktRecord": "5-2",
-   "mktRoi": 55.6,
-   "opposed": "unopposed",
-   "fp": "14-10|6726|5-2"
-  },
-  {
-   "matchup": "Clippers at Warriors",
-   "market": "ML",
-   "pick": "Clippers",
-   "kickoffEt": "Sun, Nov 29, 8:41 PM",
-   "sport": "NBA",
-   "dollars": 3862,
-   "price": "+138",
-   "vsUsual": 1.5,
-   "size": "1.5x and up",
-   "form": "L10 6-4",
-   "l30Roi": 35.4,
-   "mktRecord": "18-12",
-   "mktRoi": 36.5,
-   "opposed": "unopposed",
-   "fp": "19-13|28794|18-12"
-  },
-  {
-   "matchup": "Raiders at Browns",
-   "market": "SPREAD",
-   "pick": "Raiders +14.5",
-   "kickoffEt": "Sun, Nov 29, 8:23 PM",
-   "sport": "NFL",
-   "dollars": 2000,
-   "price": "-355",
-   "vsUsual": 1.4,
-   "size": "1x",
-   "form": "L10 10-0",
-   "l30Roi": 12.4,
-   "mktRecord": "22-4",
-   "mktRoi": 6.4,
-   "opposed": "contested",
-   "fp": "22-3|4665|22-4"
   },
   {
    "matchup": "Timberwolves at Kings",
