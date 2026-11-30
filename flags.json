@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-30T03:06:23.551Z",
+ "scannedAt": "2026-11-30T03:28:52.440Z",
  "sides": [
   {
    "tail": true,
@@ -85,6 +85,32 @@
   },
   {
    "tail": false,
+   "sport": "NBA",
+   "matchup": "Timberwolves at Kings",
+   "market": "TOTAL",
+   "pick": "Over",
+   "kickoffEt": "Sun, Nov 29, 9:11 PM",
+   "dollars": 19297,
+   "oppDollars": 0,
+   "wallets": 1,
+   "maxVsUsual": 0.1,
+   "size": "under 0.5x",
+   "mktRecord": "12-13",
+   "mktRoi": 19.4,
+   "l30Roi": 16.3,
+   "contested": false,
+   "sfPoints": 19,
+   "parts": {
+    "money": 16,
+    "sizing": 0,
+    "quality": 0,
+    "pooled": 0,
+    "unopposed": 3,
+    "contested": 0
+   }
+  },
+  {
+   "tail": false,
    "sport": "NFL",
    "matchup": "Panthers at Buccaneers",
    "market": "SPREAD",
@@ -106,32 +132,6 @@
     "sizing": 0,
     "quality": 6,
     "pooled": 4,
-    "unopposed": 3,
-    "contested": 0
-   }
-  },
-  {
-   "tail": false,
-   "sport": "NBA",
-   "matchup": "Timberwolves at Kings",
-   "market": "TOTAL",
-   "pick": "Over",
-   "kickoffEt": "Sun, Nov 29, 9:11 PM",
-   "dollars": 14797,
-   "oppDollars": 0,
-   "wallets": 1,
-   "maxVsUsual": 0.1,
-   "size": "under 0.5x",
-   "mktRecord": "12-13",
-   "mktRoi": 19.4,
-   "l30Roi": 16.3,
-   "contested": false,
-   "sfPoints": 15,
-   "parts": {
-    "money": 12,
-    "sizing": 0,
-    "quality": 0,
-    "pooled": 0,
     "unopposed": 3,
     "contested": 0
    }
