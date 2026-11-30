@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-30T01:20:55.894Z",
+ "scannedAt": "2026-11-30T01:32:51.432Z",
  "sports": {
   "NFL": [
    {
@@ -37,9 +37,9 @@
       "matchup": "Raiders at Browns",
       "market": "SPREAD",
       "pick": "Browns -3.5",
-      "line": -3.5,
-      "price": "-113",
-      "dollars": 3504,
+      "line": null,
+      "price": null,
+      "dollars": 4840,
       "vsUsual": 0.5,
       "vsUsualAll": 1.7
      },
@@ -120,44 +120,23 @@
   ],
   "NBA": [
    {
-    "id": "6a3364",
-    "gap": 11.7,
-    "overall": "11-9",
-    "sport": "6-3",
-    "returnPct": 7,
-    "last10": "6-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Magic at Pistons",
-      "market": "ML",
-      "pick": "Pistons",
-      "line": null,
-      "price": "-125",
-      "dollars": 2000,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1
-     }
-    ]
-   },
-   {
-    "id": "360851",
-    "gap": 11.1,
-    "overall": "35-28",
-    "sport": "14-7",
-    "returnPct": 96.9,
-    "last10": "6-4",
+    "id": "eaaba7",
+    "gap": 12.7,
+    "overall": "21-25",
+    "sport": "14-10",
+    "returnPct": 50.6,
+    "last10": "5-5",
     "bettingBig": true,
     "tonight": [
      {
-      "matchup": "Magic at Pistons",
-      "market": "SPREAD",
-      "pick": "Pistons -3.5",
-      "line": -3.5,
-      "price": "+122",
-      "dollars": 2701,
-      "vsUsual": 3.2,
-      "vsUsualAll": 4.8
+      "matchup": "Clippers at Warriors",
+      "market": "ML",
+      "pick": "Clippers",
+      "line": null,
+      "price": "+138",
+      "dollars": 1272,
+      "vsUsual": 2.3,
+      "vsUsualAll": 11.6
      }
     ]
    },
@@ -202,23 +181,13 @@
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Magic at Pistons",
-      "market": "ML",
-      "pick": "Pistons",
-      "line": null,
-      "price": "+144",
-      "dollars": 1691,
-      "vsUsual": 0.4,
-      "vsUsualAll": 0.2
-     },
-     {
       "matchup": "Pelicans at Trail Blazers",
       "market": "ML",
       "pick": "Trail Blazers",
       "line": null,
-      "price": "-122",
-      "dollars": 620,
-      "vsUsual": 0.1,
+      "price": "+142",
+      "dollars": 785,
+      "vsUsual": 0.2,
       "vsUsualAll": 0.1
      }
     ]
@@ -233,22 +202,12 @@
     "bettingBig": true,
     "tonight": [
      {
-      "matchup": "Nuggets at Raptors",
-      "market": "ML",
-      "pick": "Nuggets",
-      "line": null,
-      "price": "-149",
-      "dollars": 2401,
-      "vsUsual": 3.2,
-      "vsUsualAll": 0.7
-     },
-     {
       "matchup": "Pelicans at Trail Blazers",
       "market": "ML",
       "pick": "Trail Blazers",
       "line": null,
       "price": "-216",
-      "dollars": 10863,
+      "dollars": 10835,
       "vsUsual": 14.5,
       "vsUsualAll": 3.1
      },
@@ -271,6 +230,27 @@
       "dollars": 940,
       "vsUsual": 1.3,
       "vsUsualAll": 0.3
+     }
+    ]
+   },
+   {
+    "id": "378b15",
+    "gap": 2.6,
+    "overall": "25-14",
+    "sport": "14-7",
+    "returnPct": 5.5,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Pelicans at Trail Blazers",
+      "market": "ML",
+      "pick": "Trail Blazers",
+      "line": null,
+      "price": "-376",
+      "dollars": 2500,
+      "vsUsual": 1.1,
+      "vsUsualAll": 0.8
      }
     ]
    }
