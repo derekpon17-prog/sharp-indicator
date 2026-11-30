@@ -299,9 +299,10 @@ function buildPolyCard(sp, latest, before, firstStart, outlier) {
   }
   /* WATCHDOG (council Nov 20 - replaces the Claude "Sharp Flow dispatcher + watchdog" task's checks, no Claude usage):
      remembers each sport's first start of the CT day (sf_branch/first_starts.json). A sport whose first game has
-     started without its Sharp Flow card is a GitHub warning (it can be legit: no sides over the threshold). A
-     SharpFlow snapshot older than 3 hours between 9am and 10pm CT FAILS the run, because it means the puller is down
-     and every card and alert is running blind - GitHub emails Derek on a failed scheduled run. */
+     started without its Sharp Flow card is a GitHub warning (it can be legit: no sides over the threshold). Nov 30 2026
+     (Derek): one pull a day inside the daily summary task, so snapshot age is normal. The run FAILS only when no
+     snapshot dated today has landed by 5pm CT Mon-Fri, 11am Sat or noon Sun (checked until 10pm) - GitHub emails
+     Derek on a failed scheduled run. */
   if (MODE === 'watch') {
     let fsj = {}; try { fsj = JSON.parse(fs.readFileSync(OUT + '/first_starts.json', 'utf8')); } catch {}
     const day = (fsj[today] ||= {});
@@ -314,7 +315,10 @@ function buildPolyCard(sp, latest, before, firstStart, outlier) {
     const ageMin = latest ? Math.round((now - new Date(latest.scannedAt)) / 60000) : null;
     const polyAge = POLYMETA.at ? Math.round((now - new Date(POLYMETA.at)) / 60000) : null;
     console.log(`watchdog: SharpFlow snapshot ${ageMin ?? 'missing'} min old, Poly matches ${polyAge ?? 'missing'} min old, missed: ${missed.join(',') || 'none'}`);
-    if (hr >= 9 && hr < 22 && (ageMin == null || ageMin > 180)) { console.log(`::error::SharpFlow snapshot is ${ageMin ?? 'missing'} min old - the SharpFlow MCP puller scheduled task is not landing data`); process.exitCode = 1; }
+    const weekday = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', weekday: 'short' }).format(now);
+    const dueHr = weekday === 'Sat' ? 11 : weekday === 'Sun' ? 12 : 17;
+    const pulledToday = !!(latest && latest.scannedAt) && ctDay(new Date(latest.scannedAt)) === today;
+    if (hr >= dueHr && hr < 22 && !pulledToday) { console.log(`::error::No SharpFlow snapshot dated today (${ageMin ?? 'missing'} min old) - the daily summary task has not landed its pull`); process.exitCode = 1; }
     return;
   }
   const dueIn = (process.env.DUE || '').split(',').filter(Boolean);
