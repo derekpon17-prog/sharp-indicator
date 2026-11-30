@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "scannedAt": "2026-11-30T16:20:07.258Z",
+ "scannedAt": "2026-11-30T17:56:33.700Z",
  "sports": {
   "NFL": [
    {
@@ -69,6 +69,27 @@
     ]
    },
    {
+    "id": "f2f960",
+    "gap": 6.3,
+    "overall": "172-170",
+    "sport": "77-59",
+    "returnPct": 12.2,
+    "last10": "3-7",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Spurs at Bucks",
+      "market": "TOTAL",
+      "pick": "Under 229.5",
+      "line": 229.5,
+      "price": "-104",
+      "dollars": 674,
+      "vsUsual": 2,
+      "vsUsualAll": 1.5
+     }
+    ]
+   },
+   {
     "id": "bc35e3",
     "gap": 6.1,
     "overall": "554-560",
@@ -86,6 +107,16 @@
       "dollars": 1405,
       "vsUsual": 0.5,
       "vsUsualAll": 1.3
+     },
+     {
+      "matchup": "Pelicans at Kings",
+      "market": "SPREAD",
+      "pick": "Pelicans -2.5",
+      "line": -2.5,
+      "price": "-100",
+      "dollars": 500,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.5
      }
     ]
    },
@@ -130,27 +161,6 @@
       "vsUsualAll": 0.8
      }
     ]
-   },
-   {
-    "id": "51176e",
-    "gap": 1.9,
-    "overall": "270-226",
-    "sport": "67-52",
-    "returnPct": 13.4,
-    "last10": "6-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Celtics at Mavericks",
-      "market": "TOTAL",
-      "pick": "Over 217.5",
-      "line": 217.5,
-      "price": "-115",
-      "dollars": 2999,
-      "vsUsual": 1.3,
-      "vsUsualAll": 2.5
-     }
-    ]
    }
   ],
   "NHL": [
@@ -161,17 +171,27 @@
     "sport": "33-22",
     "returnPct": 21.9,
     "last10": "6-4",
-    "bettingBig": false,
+    "bettingBig": true,
     "tonight": [
+     {
+      "matchup": "Senators at Predators",
+      "market": "SPREAD",
+      "pick": "Senators -1.5",
+      "line": -1.5,
+      "price": "+184",
+      "dollars": 2316,
+      "vsUsual": 0.8,
+      "vsUsualAll": 0.2
+     },
      {
       "matchup": "Senators at Predators",
       "market": "TOTAL",
       "pick": "Under",
       "line": null,
       "price": null,
-      "dollars": 2777,
-      "vsUsual": 0.5,
-      "vsUsualAll": 0.2
+      "dollars": 7598,
+      "vsUsual": 1.8,
+      "vsUsualAll": 0.5
      },
      {
       "matchup": "Hurricanes at Rangers",
@@ -182,6 +202,16 @@
       "dollars": 632,
       "vsUsual": 0.2,
       "vsUsualAll": 0.1
+     },
+     {
+      "matchup": "Blackhawks at Jets",
+      "market": "ML",
+      "pick": "Jets",
+      "line": null,
+      "price": "-245",
+      "dollars": 6270,
+      "vsUsual": 2.2,
+      "vsUsualAll": 0.6
      }
     ]
    },
@@ -234,6 +264,16 @@
       "dollars": 14573,
       "vsUsual": 0.9,
       "vsUsualAll": 4.8
+     },
+     {
+      "matchup": "Senators at Predators",
+      "market": "TOTAL",
+      "pick": "Under",
+      "line": 5.5,
+      "price": "+113",
+      "dollars": 10858,
+      "vsUsual": 0.7,
+      "vsUsualAll": 3.6
      },
      {
       "matchup": "Canadiens at Utah",
@@ -454,6 +494,16 @@
       "dollars": 8953,
       "vsUsual": 17.3,
       "vsUsualAll": 19.7
+     },
+     {
+      "matchup": "Hofstra Pride at Saint Mary's Gaels",
+      "market": "ML",
+      "pick": "Saint Mary's Gaels",
+      "line": null,
+      "price": "-1861",
+      "dollars": 585,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.3
      },
      {
       "matchup": "Stonehill Skyhawks at Providence Friars",
