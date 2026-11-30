@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-30T01:32:51.432Z",
+ "scannedAt": "2026-11-30T01:48:05.274Z",
  "sports": {
   "NFL": [
    {
@@ -172,27 +172,6 @@
     ]
    },
    {
-    "id": "c911a4",
-    "gap": 4.4,
-    "overall": "359-287",
-    "sport": "93-62",
-    "returnPct": 35,
-    "last10": "9-1",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Pelicans at Trail Blazers",
-      "market": "ML",
-      "pick": "Trail Blazers",
-      "line": null,
-      "price": "+142",
-      "dollars": 785,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.1
-     }
-    ]
-   },
-   {
     "id": "a0cff6",
     "gap": 3.7,
     "overall": "986-882",
@@ -206,10 +185,10 @@
       "market": "ML",
       "pick": "Trail Blazers",
       "line": null,
-      "price": "-216",
-      "dollars": 10835,
-      "vsUsual": 14.5,
-      "vsUsualAll": 3.1
+      "price": "-225",
+      "dollars": 1409,
+      "vsUsual": 1.9,
+      "vsUsualAll": 0.4
      },
      {
       "matchup": "Pelicans at Trail Blazers",
@@ -251,6 +230,27 @@
       "dollars": 2500,
       "vsUsual": 1.1,
       "vsUsualAll": 0.8
+     }
+    ]
+   },
+   {
+    "id": "d6ca9b",
+    "gap": 0,
+    "overall": "19-13",
+    "sport": "19-13",
+    "returnPct": 35.4,
+    "last10": "6-4",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Clippers at Warriors",
+      "market": "ML",
+      "pick": "Clippers",
+      "line": null,
+      "price": "+138",
+      "dollars": 3862,
+      "vsUsual": 1.5,
+      "vsUsualAll": 2.7
      }
     ]
    }
@@ -361,6 +361,16 @@
       "dollars": 2190,
       "vsUsual": 4.4,
       "vsUsualAll": 4.8
+     },
+     {
+      "matchup": "Montana Grizzlies at Arizona State Sun Devils",
+      "market": "TOTAL",
+      "pick": "Under 141.5",
+      "line": 141.5,
+      "price": "+108",
+      "dollars": 813,
+      "vsUsual": 1.6,
+      "vsUsualAll": 1.8
      }
     ]
    }
