@@ -1,6 +1,6 @@
 {
  "date": "2026-11-30",
- "scannedAt": "2026-11-30T17:56:33.700Z",
+ "scannedAt": "2026-11-30T19:27:00.608Z",
  "sports": {
   "NFL": [
    {
@@ -62,9 +62,19 @@
       "pick": "Pistons",
       "line": null,
       "price": "-113",
-      "dollars": 2195,
+      "dollars": 2199,
       "vsUsual": 1,
       "vsUsualAll": 1
+     },
+     {
+      "matchup": "Spurs at Bucks",
+      "market": "ML",
+      "pick": "Spurs",
+      "line": null,
+      "price": "-355",
+      "dollars": 1210,
+      "vsUsual": 0.6,
+      "vsUsualAll": 0.6
      }
     ]
    },
@@ -78,14 +88,14 @@
     "bettingBig": true,
     "tonight": [
      {
-      "matchup": "Spurs at Bucks",
-      "market": "TOTAL",
-      "pick": "Under 229.5",
-      "line": 229.5,
-      "price": "-104",
-      "dollars": 674,
-      "vsUsual": 2,
-      "vsUsualAll": 1.5
+      "matchup": "Nuggets at Pistons",
+      "market": "SPREAD",
+      "pick": "Nuggets",
+      "line": 3.5,
+      "price": "-117",
+      "dollars": 720,
+      "vsUsual": 2.1,
+      "vsUsualAll": 1.6
      }
     ]
    },
@@ -103,10 +113,50 @@
       "market": "ML",
       "pick": "Nuggets",
       "line": null,
-      "price": "+114",
-      "dollars": 1405,
-      "vsUsual": 0.5,
-      "vsUsualAll": 1.3
+      "price": "+116",
+      "dollars": 1855,
+      "vsUsual": 0.7,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "Nuggets at Pistons",
+      "market": "SPREAD",
+      "pick": "Nuggets",
+      "line": 2.5,
+      "price": "-100",
+      "dollars": 500,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.5
+     },
+     {
+      "matchup": "Nuggets at Pistons",
+      "market": "TOTAL",
+      "pick": "Over 219.5",
+      "line": 219.5,
+      "price": "-100",
+      "dollars": 500,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.5
+     },
+     {
+      "matchup": "Spurs at Bucks",
+      "market": "SPREAD",
+      "pick": "Spurs",
+      "line": null,
+      "price": null,
+      "dollars": 1910,
+      "vsUsual": 0.4,
+      "vsUsualAll": 0.9
+     },
+     {
+      "matchup": "Lakers at Rockets",
+      "market": "TOTAL",
+      "pick": "Over 221.5",
+      "line": 221.5,
+      "price": "-104",
+      "dollars": 510,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.5
      },
      {
       "matchup": "Pelicans at Kings",
@@ -130,14 +180,34 @@
     "bettingBig": false,
     "tonight": [
      {
+      "matchup": "Spurs at Bucks",
+      "market": "TOTAL",
+      "pick": "Under 224.5",
+      "line": 224.5,
+      "price": "+104",
+      "dollars": 952,
+      "vsUsual": 1.3,
+      "vsUsualAll": 0.3
+     },
+     {
       "matchup": "Thunder at Nets",
       "market": "TOTAL",
       "pick": "Under 227.5",
       "line": 227.5,
       "price": "-127",
-      "dollars": 952,
+      "dollars": 955,
       "vsUsual": 1.3,
       "vsUsualAll": 0.3
+     },
+     {
+      "matchup": "Wizards at Hornets",
+      "market": "ML",
+      "pick": "Hornets",
+      "line": null,
+      "price": "-150",
+      "dollars": 687,
+      "vsUsual": 0.9,
+      "vsUsualAll": 0.2
      }
     ]
    },
@@ -189,7 +259,7 @@
       "pick": "Under",
       "line": null,
       "price": null,
-      "dollars": 7598,
+      "dollars": 6389,
       "vsUsual": 1.8,
       "vsUsualAll": 0.5
      },
@@ -246,6 +316,26 @@
     "bettingBig": false,
     "tonight": [
      {
+      "matchup": "Senators at Predators",
+      "market": "SPREAD",
+      "pick": "Predators",
+      "line": null,
+      "price": null,
+      "dollars": 25487,
+      "vsUsual": 0.9,
+      "vsUsualAll": 4.8
+     },
+     {
+      "matchup": "Senators at Predators",
+      "market": "TOTAL",
+      "pick": "Under",
+      "line": null,
+      "price": null,
+      "dollars": 12510,
+      "vsUsual": 0.7,
+      "vsUsualAll": 3.6
+     },
+     {
       "matchup": "Blue Jackets at Penguins",
       "market": "ML",
       "pick": "Penguins",
@@ -254,26 +344,6 @@
       "dollars": 3227,
       "vsUsual": 0.2,
       "vsUsualAll": 1.1
-     },
-     {
-      "matchup": "Senators at Predators",
-      "market": "SPREAD",
-      "pick": "Predators +1.5",
-      "line": 1.5,
-      "price": "-186",
-      "dollars": 14573,
-      "vsUsual": 0.9,
-      "vsUsualAll": 4.8
-     },
-     {
-      "matchup": "Senators at Predators",
-      "market": "TOTAL",
-      "pick": "Under",
-      "line": 5.5,
-      "price": "+113",
-      "dollars": 10858,
-      "vsUsual": 0.7,
-      "vsUsualAll": 3.6
      },
      {
       "matchup": "Canadiens at Utah",
