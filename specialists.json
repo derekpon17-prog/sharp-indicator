@@ -1,6 +1,6 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-30T04:20:47.094Z",
+ "scannedAt": "2026-11-30T04:32:18.325Z",
  "sports": {
   "NFL": [
    {
@@ -12,16 +12,6 @@
     "last10": "7-3",
     "bettingBig": false,
     "tonight": [
-     {
-      "matchup": "Raiders at Browns",
-      "market": "SPREAD",
-      "pick": "Browns -3.5",
-      "line": null,
-      "price": null,
-      "dollars": 4840,
-      "vsUsual": 0.5,
-      "vsUsualAll": 1.7
-     },
      {
       "matchup": "Panthers at Buccaneers",
       "market": "SPREAD",
@@ -44,26 +34,6 @@
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Raiders at Browns",
-      "market": "ML",
-      "pick": "Browns",
-      "line": null,
-      "price": "-207",
-      "dollars": 685,
-      "vsUsual": 0.3,
-      "vsUsualAll": 0.9
-     },
-     {
-      "matchup": "Raiders at Browns",
-      "market": "SPREAD",
-      "pick": "Browns -3.5",
-      "line": -3.5,
-      "price": "-113",
-      "dollars": 1061,
-      "vsUsual": 0.4,
-      "vsUsualAll": 1.4
-     },
-     {
       "matchup": "Panthers at Buccaneers",
       "market": "SPREAD",
       "pick": "Buccaneers -2.5",
@@ -74,69 +44,27 @@
       "vsUsualAll": 0.8
      }
     ]
-   },
-   {
-    "id": "858392",
-    "gap": 4.2,
-    "overall": "87-49",
-    "sport": "15-7",
-    "returnPct": 14.8,
-    "last10": "6-4",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Raiders at Browns",
-      "market": "SPREAD",
-      "pick": "Browns -3.5",
-      "line": -3.5,
-      "price": "-150",
-      "dollars": 15000,
-      "vsUsual": 2.9,
-      "vsUsualAll": 4.8
-     }
-    ]
    }
   ],
   "NBA": [
    {
-    "id": "3da1a1",
-    "gap": 4.3,
-    "overall": "33-32",
-    "sport": "27-22",
-    "returnPct": 11.6,
-    "last10": "6-4",
+    "id": "bc35e3",
+    "gap": 6.2,
+    "overall": "548-556",
+    "sport": "139-110",
+    "returnPct": 18.3,
+    "last10": "5-5",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Timberwolves at Kings",
-      "market": "SPREAD",
-      "pick": "Timberwolves -9.5",
-      "line": -9.5,
-      "price": "-100",
-      "dollars": 1040,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.1
-     }
-    ]
-   },
-   {
-    "id": "2d86c2",
-    "gap": 0,
-    "overall": "5-4",
-    "sport": "5-4",
-    "returnPct": 5.2,
-    "last10": "5-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Timberwolves at Kings",
-      "market": "SPREAD",
-      "pick": "Timberwolves -9.5",
-      "line": -9.5,
-      "price": "-100",
-      "dollars": 7225,
-      "vsUsual": 1.1,
-      "vsUsualAll": 0.8
+      "matchup": "Nuggets at Pistons",
+      "market": "ML",
+      "pick": "Nuggets",
+      "line": null,
+      "price": "+108",
+      "dollars": 1095,
+      "vsUsual": 0.4,
+      "vsUsualAll": 1
      }
     ]
    }

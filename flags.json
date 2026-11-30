@@ -1,61 +1,7 @@
 {
  "date": "2026-11-29",
- "scannedAt": "2026-11-30T04:20:47.094Z",
+ "scannedAt": "2026-11-30T04:32:18.325Z",
  "sides": [
-  {
-   "tail": true,
-   "sport": "NFL",
-   "matchup": "Raiders at Browns",
-   "market": "SPREAD",
-   "pick": "Browns -3.5",
-   "kickoffEt": "Sun, Nov 29, 8:23 PM",
-   "dollars": 20901,
-   "oppDollars": 0,
-   "wallets": 3,
-   "maxVsUsual": 2.9,
-   "price": "-150",
-   "size": "1.5x and up",
-   "mktRecord": "10-4",
-   "mktRoi": 5.7,
-   "l30Roi": 3.6,
-   "contested": false,
-   "sfPoints": 41,
-   "parts": {
-    "money": 16,
-    "sizing": 12,
-    "quality": 6,
-    "pooled": 4,
-    "unopposed": 3,
-    "contested": 0
-   }
-  },
-  {
-   "tail": true,
-   "sport": "NBA",
-   "matchup": "Timberwolves at Kings",
-   "market": "SPREAD",
-   "pick": "Timberwolves -9.5",
-   "kickoffEt": "Sun, Nov 29, 9:11 PM",
-   "dollars": 8265,
-   "oppDollars": 0,
-   "wallets": 2,
-   "maxVsUsual": 1.1,
-   "price": "-100",
-   "size": "1x",
-   "mktRecord": "1-1",
-   "mktRoi": 23.6,
-   "l30Roi": 5.2,
-   "contested": false,
-   "sfPoints": 29,
-   "parts": {
-    "money": 12,
-    "sizing": 4,
-    "quality": 6,
-    "pooled": 4,
-    "unopposed": 3,
-    "contested": 0
-   }
-  },
   {
    "tail": false,
    "sport": "NFL",
@@ -190,6 +136,33 @@
     "unopposed": 3,
     "contested": 0
    }
+  },
+  {
+   "tail": false,
+   "sport": "NBA",
+   "matchup": "Nuggets at Pistons",
+   "market": "ML",
+   "pick": "Nuggets",
+   "kickoffEt": "Mon, Nov 30, 7:10 PM",
+   "dollars": 1095,
+   "oppDollars": 0,
+   "wallets": 1,
+   "maxVsUsual": 0.4,
+   "price": "+108",
+   "size": "under 0.5x",
+   "mktRecord": "53-42",
+   "mktRoi": 16,
+   "l30Roi": 21.8,
+   "contested": false,
+   "sfPoints": 7,
+   "parts": {
+    "money": 4,
+    "sizing": 0,
+    "quality": 0,
+    "pooled": 0,
+    "unopposed": 3,
+    "contested": 0
+   }
   }
  ],
  "flags": [
@@ -208,59 +181,9 @@
    ],
    "bestPrice": "-110",
    "maxVsUsual": 0.4
-  },
-  {
-   "matchup": "Raiders at Browns",
-   "market": "SPREAD",
-   "pick": "Browns -3.5",
-   "kickoffEt": "Sun, Nov 29, 8:23 PM",
-   "sport": "NFL",
-   "type": "STRONG_UNOPPOSED",
-   "strongDollars": 1061,
-   "oppDollars": 0,
-   "oppWeakDollars": 0,
-   "fp": [
-    "2-1|961|10-4"
-   ],
-   "bestPrice": "-113",
-   "maxVsUsual": 2.9
   }
  ],
  "sizedUp": [
-  {
-   "matchup": "Raiders at Browns",
-   "market": "SPREAD",
-   "pick": "Browns -3.5",
-   "kickoffEt": "Sun, Nov 29, 8:23 PM",
-   "sport": "NFL",
-   "dollars": 15000,
-   "price": "-150",
-   "vsUsual": 2.9,
-   "size": "1.5x and up",
-   "form": "L10 6-4",
-   "l30Roi": 3.6,
-   "mktRecord": "10-4",
-   "mktRoi": 5.7,
-   "opposed": "unopposed",
-   "fp": "12-6|3410|10-4"
-  },
-  {
-   "matchup": "Timberwolves at Kings",
-   "market": "SPREAD",
-   "pick": "Timberwolves -9.5",
-   "kickoffEt": "Sun, Nov 29, 9:11 PM",
-   "sport": "NBA",
-   "dollars": 7225,
-   "price": "-100",
-   "vsUsual": 1.1,
-   "size": "1x",
-   "form": "L10 5-4",
-   "l30Roi": 5.2,
-   "mktRecord": "1-1",
-   "mktRoi": 23.6,
-   "opposed": "unopposed",
-   "fp": "5-4|3077|1-1"
-  },
   {
    "matchup": "Oral Roberts Golden Eagles at Creighton Bluejays",
    "market": "ML",
