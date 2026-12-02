@@ -122,10 +122,12 @@ module.exports = { transform };
 
 // CLI: node sharpflow_transform.js <raw-payload.json> <OUT_DIR> [specialists.json]
 if (require.main === module) {
-  const [, , payloadFile, outDir, specFile] = process.argv;
-  if (!payloadFile || !outDir) { console.error('usage: sharpflow_transform.js <payload.json> <OUT_DIR> [specialists.json]'); process.exit(1); }
+  const [, , payloadFile, outDir, specFile, sizesFile] = process.argv;
+  if (!payloadFile || !outDir) { console.error('usage: sharpflow_transform.js <payload.json> <OUT_DIR> [specialists.json] [wallet_sizes.json]'); process.exit(1); }
   const payload = JSON.parse(fs.readFileSync(payloadFile, 'utf8'));
   const specialistsBySport = specFile ? JSON.parse(fs.readFileSync(specFile, 'utf8')) : null;
   const r = transform(payload, outDir, specialistsBySport);
+  // Optional wallet size splits ({wid: {SPORT: {press: {record, n}, ...}}}) saved by the daily pull; cards read it as wallet_sizes.json.
+  if (sizesFile) { fs.writeFileSync(path.join(outDir, 'wallet_sizes.json'), JSON.stringify(JSON.parse(fs.readFileSync(sizesFile, 'utf8')))); }
   console.log('transformed', JSON.stringify(r));
 }

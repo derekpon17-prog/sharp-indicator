@@ -110,11 +110,23 @@ const confFor = q => Math.min(9, 6 + (q.mktRoi >= 30 ? 1 : 0) + (q.mktRoi >= 50 
 const CONF_LEGEND = 'Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.';
 // One row for the image card (Nov 18 design): team/wallet/market/record always shown, ROI% + status on their own line, dollars
 // and context (x usual, sample size, form) as a note. Never implies a number - Derek's rule after the Hornets/Lakers mix-up.
+// Press record (Derek, Dec 2 2026): the wallet's all-time record in this sport when it bets 1.5x or more of its usual bet there,
+// from the wallet_profile size splits the daily pull saves in wallet_sizes.json ({wid: {SPORT: {press: {record, n}}}}).
+// Display only - never changes a tier or star. Under 10 bets is thin. No data for the wallet = nothing shown.
+let SIZES = {};
+const setWalletSizes = o => { SIZES = o && typeof o === 'object' ? o : {}; };
+const pressText = t => {
+  const e = SIZES[t.wid] && SIZES[t.wid][String(t.sport || '').toUpperCase()];
+  if (!e || !e.press) return null;
+  const n = +e.press.n || 0;
+  return n ? 'press 1.5x+ ' + String(t.sport).toUpperCase() + ' ' + e.press.record + (n < 10 ? ' (' + n + ' bet' + (n === 1 ? '' : 's') + ', thin)' : ' (' + n + ' bets)') : 'press 1.5x+: no bets yet';
+};
 const noteOf = t => {
   const parts = [(+t.vsUsual || 0).toFixed(1) + 'x usual'];
   const nb = betsOf(t.mktRecord);
   if (nb < 5) parts.push('only ' + nb + ' bet' + (nb === 1 ? '' : 's') + ' here');
   else if (t.form) parts.push(t.form);
+  const pr = pressText(t); if (pr) parts.push(pr);
   return parts.join(', ');
 };
 const rowOf = t => {
@@ -279,4 +291,4 @@ function postedNote(posted, sport, matchup, pick, market) {
   return null;
 }
 
-module.exports = { countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };
+module.exports = { setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };

@@ -109,6 +109,7 @@ const num = s => parseFloat(String(s).replace('+', ''));
 const bets = rec => { const m = String(rec || '').match(/^(\d+)-(\d+)/); return m ? +m[1] + +m[2] : 0; };
 
 const R = require('./sf_rules.js');
+try { R.setWalletSizes(JSON.parse(fs.readFileSync(OUT + '/wallet_sizes.json', 'utf8'))); } catch {}
 const cold = R.cold; // Nov 16 ROI rule plus Nov 17 form gate (see sf_rules.js)
 
 /* Polymarket wallet rows (Derek, Nov 20 2026). poly_matches.json is written by scripts/poly_match.js earlier in the same
