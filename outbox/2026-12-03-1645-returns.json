@@ -1,0 +1,817 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Signals - RETURNS - Mon Nov 30** - All graded 21-18 (-1.26u) - NHL 5-4 (-1.05u) - NBA 14-12 (+0.69u) - NFL 1-2 (-1.9u) - NCAAB 1-0 (+1.0u) - 3 NCAAB games (Binghamton at Fairleigh Dickinson, Washington State at Murray State, Montana State at South Dakota) had no confirmable final via search, not graded - 1 SA at MIL cold-wallet total side carried no market price, not graded",
+ "returns": {
+  "date_label": "MON NOV 30",
+  "day_label": "Monday",
+  "rows": [
+   {
+    "sport": "NHL",
+    "game": "OTT@NSH",
+    "final": "OTT 3 - NSH 2",
+    "side": "OTT",
+    "result": "W",
+    "first_seen": "10:52",
+    "buckets": [
+     "VEGAS_ALL",
+     "SF_SIDE",
+     "SF_STRONGWEAK",
+     "SF_SIZEDUP",
+     "SF_TAIL"
+    ],
+    "bet": "Senators ML",
+    "market": "ML",
+    "matchup": "NHL - Senators @ Predators - 12:00pm CT",
+    "price": -140,
+    "u": 1.0,
+    "line": null,
+    "vegas_strength": 16
+   },
+   {
+    "sport": "NHL",
+    "game": "OTT@NSH",
+    "final": "OTT 3 - NSH 2",
+    "side": "Under",
+    "result": "W",
+    "first_seen": "10:52",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED",
+     "VEGAS_ALL",
+     "SF_SIDE",
+     "SF_PIN",
+     "SF_LOCK",
+     "SF_STRONG_UNOPP"
+    ],
+    "bet": "Under 5.5",
+    "market": "TOTAL",
+    "matchup": "NHL - Senators @ Predators - 12:00pm CT",
+    "price": 106,
+    "u": 1.06,
+    "line": 5.5,
+    "pin_tier": "Strong",
+    "pin_status": "Flipped",
+    "vegas_strength": 36
+   },
+   {
+    "sport": "NHL",
+    "game": "OTT@NSH",
+    "final": "OTT 3 - NSH 2",
+    "side": "NSH",
+    "result": "W",
+    "first_seen": "10:52",
+    "buckets": [
+     "SF_SIDE"
+    ],
+    "bet": "Predators +1.5",
+    "market": "SPREAD",
+    "matchup": "NHL - Senators @ Predators - 12:00pm CT",
+    "price": -222,
+    "u": 1.0,
+    "line": 1.5
+   },
+   {
+    "sport": "NHL",
+    "game": "OTT@NSH",
+    "final": "OTT 3 - NSH 2",
+    "side": "NSH",
+    "result": "L",
+    "first_seen": "10:52",
+    "buckets": [
+     "SF_SIZEDUP"
+    ],
+    "bet": "Predators ML",
+    "market": "ML",
+    "matchup": "NHL - Senators @ Predators - 12:00pm CT",
+    "price": 118,
+    "u": -1.0,
+    "line": null
+   },
+   {
+    "sport": "NHL",
+    "game": "CBJ@PIT",
+    "final": "CBJ 5 - PIT 3",
+    "side": "Under",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "PIN_MAX",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "bet": "Under 6.5",
+    "market": "TOTAL",
+    "matchup": "NHL - Blue Jackets @ Penguins - 6:00pm CT",
+    "price": -124,
+    "u": -1.24,
+    "line": 6.5,
+    "pin_tier": "Max",
+    "pin_status": "Stable",
+    "vegas_strength": 43
+   },
+   {
+    "sport": "NBA",
+    "game": "WSH@CHA",
+    "final": "WSH 103 - CHA 115",
+    "side": "Under",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70",
+     "ALIGNED"
+    ],
+    "bet": "Under 213.5",
+    "market": "TOTAL",
+    "matchup": "NBA - Wizards @ Hornets - 6:00pm CT",
+    "price": -112,
+    "u": -1.12,
+    "line": 213.5,
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 75
+   },
+   {
+    "sport": "NBA",
+    "game": "WSH@CHA",
+    "final": "WSH 103 - CHA 115",
+    "side": "CHA",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "bet": "Hornets -3.5",
+    "market": "SPREAD",
+    "matchup": "NBA - Wizards @ Hornets - 6:00pm CT",
+    "price": -112,
+    "u": 1.0,
+    "line": -3.5,
+    "pin_tier": "Lean",
+    "pin_status": "Stable",
+    "vegas_strength": 52
+   },
+   {
+    "sport": "NBA",
+    "game": "DEN@DET",
+    "final": "DEN 99 - DET 112",
+    "side": "Over",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "bet": "Over 219.5",
+    "market": "TOTAL",
+    "matchup": "NBA - Nuggets @ Pistons - 6:00pm CT",
+    "price": -108,
+    "u": -1.08,
+    "line": 219.5,
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "sport": "NBA",
+    "game": "DEN@DET",
+    "final": "DEN 99 - DET 112",
+    "side": "DET",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "bet": "Pistons -2",
+    "market": "SPREAD",
+    "matchup": "NBA - Nuggets @ Pistons - 6:00pm CT",
+    "price": -110,
+    "u": 1.0,
+    "line": -2.0,
+    "vegas_strength": 30
+   },
+   {
+    "sport": "NBA",
+    "game": "DEN@DET",
+    "final": "DEN 99 - DET 112",
+    "side": "DET",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "VEGAS_ALL",
+     "SF_COLD_SKIPPED"
+    ],
+    "bet": "Pistons ML",
+    "market": "ML",
+    "matchup": "NBA - Nuggets @ Pistons - 6:00pm CT",
+    "price": -129,
+    "u": 1.0,
+    "line": null,
+    "vegas_strength": 16
+   },
+   {
+    "sport": "NCAAB",
+    "game": "FAMU@KENN",
+    "final": "FAMU 54 - KENN 70",
+    "side": "FAMU",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "bet": "Florida A&M +24.5",
+    "market": "SPREAD",
+    "matchup": "NCAAB - Florida A&M @ Kennesaw State - 6:00pm CT",
+    "price": -112,
+    "u": 1.0,
+    "line": 24.5,
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "sport": "NBA",
+    "game": "LAL@HOU",
+    "final": "LAL 105 - HOU 110",
+    "side": "Under",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "bet": "Under 221.5",
+    "market": "TOTAL",
+    "matchup": "NBA - Lakers @ Rockets - 6:30pm CT",
+    "price": -111,
+    "u": 1.0,
+    "line": 221.5,
+    "pin_tier": "Lean",
+    "pin_status": "Flipped",
+    "vegas_strength": 84
+   },
+   {
+    "sport": "NBA",
+    "game": "LAL@HOU",
+    "final": "LAL 105 - HOU 110",
+    "side": "LAL",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "VEGAS_ALL",
+     "SF_SIDE",
+     "SF_SIZEDUP"
+    ],
+    "bet": "Lakers ML",
+    "market": "ML",
+    "matchup": "NBA - Lakers @ Rockets - 6:30pm CT",
+    "price": 179,
+    "u": -1.0,
+    "line": null,
+    "pin_tier": "Lean",
+    "pin_status": "Stable",
+    "vegas_strength": 54
+   },
+   {
+    "sport": "NBA",
+    "game": "OKC@BKN",
+    "final": "OKC 109 - BKN 101",
+    "side": "OKC",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "bet": "Thunder -9.5",
+    "market": "SPREAD",
+    "matchup": "NBA - Thunder @ Nets - 6:30pm CT",
+    "price": -106,
+    "u": -1.06,
+    "line": -9.5,
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "sport": "NBA",
+    "game": "OKC@BKN",
+    "final": "OKC 109 - BKN 101",
+    "side": "OKC",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "VEGAS_ALL",
+     "SF_SIDE",
+     "SF_SIZEDUP",
+     "SF_LOCK"
+    ],
+    "bet": "Thunder ML",
+    "market": "ML",
+    "matchup": "NBA - Thunder @ Nets - 6:30pm CT",
+    "price": -349,
+    "u": 1.0,
+    "line": null,
+    "vegas_strength": 55
+   },
+   {
+    "sport": "NHL",
+    "game": "CHI@WPG",
+    "final": "CHI 3 - WPG 2",
+    "side": "Under",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "bet": "Under 6.5",
+    "market": "TOTAL",
+    "matchup": "NHL - Blackhawks @ Jets - 6:30pm CT",
+    "price": -134,
+    "u": 1.0,
+    "line": 6.5,
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 66
+   },
+   {
+    "sport": "NHL",
+    "game": "CHI@WPG",
+    "final": "CHI 3 - WPG 2",
+    "side": "WPG",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "VEGAS_ALL",
+     "SF_SIDE",
+     "SF_SIZEDUP",
+     "SF_SIZED_15",
+     "SF_SIZED_2"
+    ],
+    "bet": "Jets ML",
+    "market": "ML",
+    "matchup": "NHL - Blackhawks @ Jets - 6:30pm CT",
+    "price": -279,
+    "u": -2.79,
+    "line": null,
+    "pin_tier": "Slight",
+    "pin_status": "Stable",
+    "vegas_strength": 30
+   },
+   {
+    "sport": "NHL",
+    "game": "PHI@TOR",
+    "final": "PHI 2 - TOR 3",
+    "side": "Under",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "bet": "Under 6",
+    "market": "TOTAL",
+    "matchup": "NHL - Flyers @ Maple Leafs - 6:30pm CT",
+    "price": -105,
+    "u": 1.0,
+    "line": 6.0,
+    "pin_tier": "Lean",
+    "pin_status": "Stable",
+    "vegas_strength": 66
+   },
+   {
+    "sport": "NBA",
+    "game": "SA@MIL",
+    "final": "SA 125 - MIL 132",
+    "side": "MIL",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70",
+     "ALIGNED",
+     "SF_VS_PIN",
+     "SF_VS_VEGAS"
+    ],
+    "bet": "Bucks +8.5",
+    "market": "SPREAD",
+    "matchup": "NBA - Spurs @ Bucks - 7:00pm CT",
+    "price": -109,
+    "u": 1.0,
+    "line": 8.5,
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 70
+   },
+   {
+    "sport": "NBA",
+    "game": "SA@MIL",
+    "final": "SA 125 - MIL 132",
+    "side": "Over",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED"
+    ],
+    "bet": "Over 227.5",
+    "market": "TOTAL",
+    "matchup": "NBA - Spurs @ Bucks - 7:00pm CT",
+    "price": -112,
+    "u": 1.0,
+    "line": 227.5,
+    "pin_tier": "Strong",
+    "pin_status": "Flipped"
+   },
+   {
+    "sport": "NBA",
+    "game": "SA@MIL",
+    "final": "SA 125 - MIL 132",
+    "side": "MIL",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70",
+     "ALIGNED",
+     "VEGAS80_STABLE"
+    ],
+    "bet": "Bucks ML",
+    "market": "ML",
+    "matchup": "NBA - Spurs @ Bucks - 7:00pm CT",
+    "price": 286,
+    "u": 2.86,
+    "line": null,
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 100
+   },
+   {
+    "sport": "NBA",
+    "game": "BOS@DAL",
+    "final": "BOS 125 - DAL 101",
+    "side": "Over",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "SF_SIDE",
+     "SF_PIN",
+     "SF_SIZEDUP"
+    ],
+    "bet": "Over 218.5",
+    "market": "TOTAL",
+    "matchup": "NBA - Celtics @ Mavericks - 7:00pm CT",
+    "price": -111,
+    "u": 1.0,
+    "line": 218.5,
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "sport": "NBA",
+    "game": "BOS@DAL",
+    "final": "BOS 125 - DAL 101",
+    "side": "DAL",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "bet": "Mavericks ML",
+    "market": "ML",
+    "matchup": "NBA - Celtics @ Mavericks - 7:00pm CT",
+    "price": 115,
+    "u": -1.0,
+    "line": null,
+    "pin_tier": "Lean",
+    "pin_status": "Stable",
+    "vegas_strength": 61
+   },
+   {
+    "sport": "NBA",
+    "game": "BOS@DAL",
+    "final": "BOS 125 - DAL 101",
+    "side": "DAL",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "bet": "Mavericks +2.5",
+    "market": "SPREAD",
+    "matchup": "NBA - Celtics @ Mavericks - 7:00pm CT",
+    "price": -112,
+    "u": -1.12,
+    "line": 2.5,
+    "pin_tier": "Slight",
+    "pin_status": "Stable",
+    "vegas_strength": 33
+   },
+   {
+    "sport": "NFL",
+    "game": "CAR@TB",
+    "final": "CAR 38 - TB 20",
+    "side": "TB",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "bet": "Buccaneers -3.5",
+    "market": "SPREAD",
+    "matchup": "NFL - Panthers @ Buccaneers - 7:15pm CT",
+    "price": -104,
+    "u": -1.04,
+    "line": -3.5,
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 44
+   },
+   {
+    "sport": "NFL",
+    "game": "CAR@TB",
+    "final": "CAR 38 - TB 20",
+    "side": "TB",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "SF_LOCK"
+    ],
+    "bet": "Buccaneers ML",
+    "market": "ML",
+    "matchup": "NFL - Panthers @ Buccaneers - 7:15pm CT",
+    "price": -186,
+    "u": -1.86,
+    "line": null,
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "sport": "NBA",
+    "game": "NO@SAC",
+    "final": "NO 113 - SAC 105",
+    "side": "SAC",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "bet": "Kings +2.5",
+    "market": "SPREAD",
+    "matchup": "NBA - Pelicans @ Kings - 9:00pm CT",
+    "price": -116,
+    "u": -1.16,
+    "line": 2.5,
+    "pin_tier": "Lean",
+    "pin_status": "Flipped",
+    "vegas_strength": 46
+   },
+   {
+    "sport": "NBA",
+    "game": "NO@SAC",
+    "final": "NO 113 - SAC 105",
+    "side": "SAC",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "bet": "Kings ML",
+    "market": "ML",
+    "matchup": "NBA - Pelicans @ Kings - 9:00pm CT",
+    "price": 110,
+    "u": -1.0,
+    "line": null,
+    "vegas_strength": 41
+   },
+   {
+    "sport": "NBA",
+    "game": "WSH@CHA",
+    "final": "WSH 103 - CHA 115",
+    "side": "CHA",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "SF_SIDE",
+     "SF_SIZEDUP",
+     "SF_LOCK"
+    ],
+    "bet": "Hornets ML",
+    "market": "ML",
+    "matchup": "NBA - Wizards @ Hornets - 6:00pm CT",
+    "price": -144,
+    "u": 1.0,
+    "line": null
+   },
+   {
+    "sport": "NBA",
+    "game": "WSH@CHA",
+    "final": "WSH 103 - CHA 115",
+    "side": "WSH",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "SF_STRONGWEAK",
+     "SF_SIZEDUP"
+    ],
+    "bet": "Wizards ML",
+    "market": "ML",
+    "matchup": "NBA - Wizards @ Hornets - 6:00pm CT",
+    "price": 138,
+    "u": -1.0,
+    "line": null
+   },
+   {
+    "sport": "NBA",
+    "game": "WSH@CHA",
+    "final": "WSH 103 - CHA 115",
+    "side": "Over",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "SF_STRONG_UNOPP",
+     "SF_SIZEDUP",
+     "SF_SIZED_15",
+     "SF_SIZED_2"
+    ],
+    "bet": "Over 212.5",
+    "market": "TOTAL",
+    "matchup": "NBA - Wizards @ Hornets - 6:00pm CT",
+    "price": -104,
+    "u": 1.0,
+    "line": 212.5
+   },
+   {
+    "sport": "NBA",
+    "game": "DEN@DET",
+    "final": "DEN 99 - DET 112",
+    "side": "DEN",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "SF_SIDE",
+     "SF_POOLED",
+     "SF_STRONGWEAK",
+     "SF_SIZEDUP",
+     "SF_SIZED_15",
+     "SF_SIZED_2",
+     "SF_TAIL",
+     "SF_LOCK"
+    ],
+    "bet": "Nuggets ML",
+    "market": "ML",
+    "matchup": "NBA - Nuggets @ Pistons - 6:00pm CT",
+    "price": 108,
+    "u": -1.0,
+    "line": null
+   },
+   {
+    "sport": "NHL",
+    "game": "CBJ@PIT",
+    "final": "CBJ 5 - PIT 3",
+    "side": "PIT",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "SF_SIDE",
+     "SF_STRONG_UNOPP",
+     "SF_LOCK"
+    ],
+    "bet": "Penguins ML",
+    "market": "ML",
+    "matchup": "NHL - Blue Jackets @ Penguins - 6:00pm CT",
+    "price": -108,
+    "u": -1.08,
+    "line": null
+   },
+   {
+    "sport": "NBA",
+    "game": "SA@MIL",
+    "final": "SA 125 - MIL 132",
+    "side": "SA",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "SF_SIDE",
+     "SF_POOLED",
+     "SF_STRONG_UNOPP",
+     "SF_SIZEDUP",
+     "SF_LOCK",
+     "SF_VS_PIN",
+     "SF_VS_VEGAS"
+    ],
+    "bet": "Spurs -8.5",
+    "market": "SPREAD",
+    "matchup": "NBA - Spurs @ Bucks - 7:00pm CT",
+    "price": -108,
+    "u": -1.08,
+    "line": -8.5
+   },
+   {
+    "sport": "NBA",
+    "game": "SA@MIL",
+    "final": "SA 125 - MIL 132",
+    "side": "SA",
+    "result": "L",
+    "first_seen": "15:51",
+    "buckets": [
+     "SF_COLD_SKIPPED"
+    ],
+    "bet": "Spurs ML",
+    "market": "ML",
+    "matchup": "NBA - Spurs @ Bucks - 7:00pm CT",
+    "price": -355,
+    "u": -3.55,
+    "line": null
+   },
+   {
+    "sport": "NBA",
+    "game": "BOS@DAL",
+    "final": "BOS 125 - DAL 101",
+    "side": "BOS",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "SF_SIDE",
+     "SF_STRONG_UNOPP",
+     "SF_SIZEDUP",
+     "SF_SIZED_15",
+     "SF_SIZED_2",
+     "SF_TAIL"
+    ],
+    "bet": "Celtics ML",
+    "market": "ML",
+    "matchup": "NBA - Celtics @ Mavericks - 7:00pm CT",
+    "price": -127,
+    "u": 1.0,
+    "line": null
+   },
+   {
+    "sport": "NBA",
+    "game": "BOS@DAL",
+    "final": "BOS 125 - DAL 101",
+    "side": "BOS",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "SF_SIDE",
+     "SF_POOLED",
+     "SF_SIZEDUP"
+    ],
+    "bet": "Celtics -1.5",
+    "market": "SPREAD",
+    "matchup": "NBA - Celtics @ Mavericks - 7:00pm CT",
+    "price": -113,
+    "u": 1.0,
+    "line": -1.5
+   },
+   {
+    "sport": "NFL",
+    "game": "CAR@TB",
+    "final": "CAR 38 - TB 20",
+    "side": "CAR",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "SF_STRONGWEAK",
+     "SF_SIZEDUP",
+     "SF_SIZED_15"
+    ],
+    "bet": "Panthers +5.5",
+    "market": "SPREAD",
+    "matchup": "NFL - Panthers @ Buccaneers - 7:15pm CT",
+    "price": -138,
+    "u": 1.0,
+    "line": 5.5
+   },
+   {
+    "sport": "NBA",
+    "game": "NO@SAC",
+    "final": "NO 113 - SAC 105",
+    "side": "NO",
+    "result": "W",
+    "first_seen": "15:51",
+    "buckets": [
+     "SF_LOCK"
+    ],
+    "bet": "Pelicans -2.5",
+    "market": "SPREAD",
+    "matchup": "NBA - Pelicans @ Kings - 9:00pm CT",
+    "price": -100,
+    "u": 1.0,
+    "line": -2.5
+   }
+  ]
+ }
+}
