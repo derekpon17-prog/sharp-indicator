@@ -112,6 +112,12 @@ def chips(r):
             out.append((f"{int(r['sf_wallets'])} wallets (same-side, not independent)", "n"))
     else:
         out.append(("WALLETS none", "n"))
+    # SharpFlow's own record for this sport + bet type (Derek, Dec 4 2026), set on the row by the daily summary task from the
+    # pull's record.bySportMarket: {"label","tier","record","units","c"}. Always shown; display only, never a tier input.
+    sr = r.get("sf_site_rec")
+    if sr and sr.get("label"):
+        txt = f"SHARPFLOW REC {sr['label']}" + (f" {sr['tier']}" if sr.get("tier") else "") + (f" {sr['record']} {sr['units']}" if sr.get("record") else " none yet")
+        out.append((txt, {"red": "r", "green": "g"}.get(sr.get("c"), "n")))
     # Polymarket (Nov 18 addition, display only - real on-chain wallets, NOT the SharpFlow "wallet"
     # terminology corrected in RUNBOOK section 11). Never affects PLAY/LEAN/PASS.
     poly_d = float(r.get("poly_dollars") or 0)

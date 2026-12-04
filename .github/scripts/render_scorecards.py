@@ -398,6 +398,17 @@ def sharpflow_html(c):
             tagrow = (
                 '<div class="tag">' + (e(tag.get("icon")) + ' ' if tag.get("icon") else '⚠️ ') + e(tag.get("t")) + srctags + '</div>'
             ) if tag.get("t") else ""
+            # SharpFlow's own record for this sport + bet type (Derek, Dec 4 2026): always visible, right under the verdict.
+            sr = p.get("siteRec") or {}
+            srrow = ""
+            if sr.get("label"):
+                srrow = (
+                    '<div class="siterec sr-' + e(sr.get("c") or "grey") + '"><span class="srl">SHARPFLOW RECORD</span>'
+                    '<span class="srb">' + e(sr.get("label")) + '</span>'
+                    + ('<span class="srt">' + e(sr.get("tier")) + '</span>' if sr.get("tier") else '')
+                    + ('<span class="srv">' + e(sr.get("record")) + ' &middot; ' + e(sr.get("units")) + '</span>' if sr.get("record") else '<span class="srv">no record yet</span>')
+                    + '</div>'
+                )
             conf = p.get("confidence")
             confrow = ""
             if conf is not None:
@@ -414,7 +425,7 @@ def sharpflow_html(c):
             footlabel = ('<div class="footlabel">' + e(p.get("footerLabel")) + '</div>') if p.get("footerLabel") else ""
             cards_html += (
                 '<div class="gm"><div class="ghead"><div class="eyebrow">' + e(p.get("eyebrow")) + '</div>' + timepill + '</div>'
-                + tagrow
+                + tagrow + srrow
                 + '<div class="gt">' + e(p.get("bet")) + '</div>' + pricechip
                 + forsec + agsec
                 + '<div class="bl">Where the sharp money went</div>' + bar(p.get("moneyBar"), "no counted money either side")
@@ -466,6 +477,14 @@ def sharpflow_html(c):
         '.seg{display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;white-space:nowrap;overflow:hidden}'
         '.barempty{height:40px;border-radius:10px;background:#ECE8DD;display:flex;align-items:center;justify-content:center;'
         'font-size:13px;color:#6B7280}'
+        '.siterec{display:flex;align-items:center;flex-wrap:wrap;gap:10px;border-radius:12px;padding:10px 14px;font-weight:800}'
+        '.siterec .srl{font-size:11px;letter-spacing:1.2px;opacity:.75}'
+        '.siterec .srb{font-size:15px;letter-spacing:.4px}'
+        '.siterec .srt{font-size:16px;font-weight:900;border-radius:6px;padding:1px 9px;background:rgba(255,255,255,.9)}'
+        '.siterec .srv{font-size:15px;margin-left:auto}'
+        '.sr-red{background:#FBE3E1;color:#B3261E}.sr-red .srt{color:#B3261E}'
+        '.sr-green{background:#DDF3E6;color:#15703F}.sr-green .srt{color:#15703F}'
+        '.sr-grey{background:#ECE8DD;color:#5B5646}.sr-grey .srt{color:#5B5646}'
         '.confrow{display:flex;align-items:center;gap:14px;margin-top:4px}'
         '.confl{font-size:12px;font-weight:800;letter-spacing:1px;color:#6B7280;white-space:nowrap}'
         '.conftrack{flex:1;height:10px;border-radius:5px;background:#E7E3D8}'
