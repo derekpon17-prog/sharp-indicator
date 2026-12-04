@@ -337,12 +337,19 @@ def sharpflow_html(c):
             '<div class="row2">'
             + '<div class="rtop">' + srcpill + '<span class="rteam">' + e(r.get("team")) + '</span>'
             + '<span class="rwal">' + e(r.get("wallet")) + '</span>'
+            + (('<span class="same' + (' sameopp' if (r.get("same") or {}).get("opp") else '') + '">\U0001F501 ' + ('SAME WALLET - BOTH SIDES' if (r.get("same") or {}).get("opp") else 'SAME WALLET') + '</span>') if r.get("same") else '')
             + '<span class="rmk">' + e(r.get("market")) + '</span>'
             + '<span class="rrecw"><span class="rrec">' + e(r.get("record")) + '</span>'
             # Label under the record (Derek, Nov 20 2026): which sport, bet type and window the record is for.
             + ('<span class="rrecl">' + e(r.get("recLabel") or ((r.get("market") or "") + " record")) + '</span>' if r.get("record") else '')
             + '</span></div>'
             + ('<div class="rn">' + e(note) + '</div>' if note else '')
+            + (('<div class="samedet' + (' sameopp' if (r.get("same") or {}).get("opp") else '') + '">Also on: ' + e((r.get("same") or {}).get("detail")) + '</div>') if r.get("same") else '')
+            # Labeled record lines (Derek, Dec 4 2026): sport record and press record, each with its own label.
+            + "".join(
+                '<div class="rl"><span class="rll">' + e(x.get("label")) + '</span><span class="rlv">' + e(x.get("value")) + '</span>'
+                + (('<span class="rlt rlt-' + e((x.get("tag") or {}).get("c") or "grey") + '">' + e((x.get("tag") or {}).get("t")) + '</span>') if x.get("tag") else '')
+                + '</div>' for x in (r.get("recs") or []))
             + '<div class="rbot"><span class="rroi" style="color:' + fg + '">' + e(roitxt) + '</span>'
             + ('<span class="rstatus" style="color:' + stcol + '">' + e(st.get("t")) + '</span>' if st.get("t") else '')
             + '</div></div>'
@@ -477,6 +484,14 @@ def sharpflow_html(c):
         '.seg{display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:800;white-space:nowrap;overflow:hidden}'
         '.barempty{height:40px;border-radius:10px;background:#ECE8DD;display:flex;align-items:center;justify-content:center;'
         'font-size:13px;color:#6B7280}'
+        '.same{font-size:10px;font-weight:900;letter-spacing:.6px;border-radius:5px;padding:3px 8px;background:#1B2238;color:#fff;white-space:nowrap}'
+        '.same.sameopp{background:#D9770A}'
+        '.samedet{font-size:12px;font-weight:800;color:#1B2238;margin-top:4px}.samedet.sameopp{color:#B45309}'
+        '.rl{display:flex;align-items:center;flex-wrap:wrap;gap:8px;margin-top:5px}'
+        '.rll{font-size:10px;font-weight:800;letter-spacing:.8px;color:#6B7280}'
+        '.rlv{font-size:14px;font-weight:800;color:#1B2238}'
+        '.rlt{font-size:10px;font-weight:800;letter-spacing:.6px;border-radius:5px;padding:2px 7px}'
+        '.rlt-orange{background:#D9770A;color:#fff}.rlt-grey{background:#E7E3D8;color:#6B7280}'
         '.siterec{display:flex;align-items:center;flex-wrap:wrap;gap:10px;border-radius:12px;padding:10px 14px;font-weight:800}'
         '.siterec .srl{font-size:11px;letter-spacing:1.2px;opacity:.75}'
         '.siterec .srb{font-size:15px;letter-spacing:.4px}'
