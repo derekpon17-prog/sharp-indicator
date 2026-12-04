@@ -108,6 +108,36 @@ const recPlay = t => {
    NO READ (nothing to lean on, or the same wallet on both sides) at 2. */
 const confFor = q => Math.min(9, 6 + (q.mktRoi >= 30 ? 1 : 0) + (q.mktRoi >= 50 ? 1 : 0) + (betsOf(q.mktRecord) >= 15 ? 1 : 0));
 const CONF_LEGEND = 'Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.';
+// SharpFlow's own record for a sport + bet type (Derek, Dec 4 2026): the site's Record tab (graded staked locks since Jun 1), carried
+// in the pull as record.bySportMarket. Shown on every card so a pick in a losing category is visible. Display only - never a tier input.
+// The site draws S/A/B/C/D/F tiers but does not publish the cutoffs. From its Dec 3 image the cutoffs lie in these gaps (units):
+// S/A 28.6-46.1, A/B 12.2-18.0, B/C 2.8-8.6, C/D -8.5 to -1.3, D/F -20.7 to -11.2. A category inside a gap gets NO letter - never a guess.
+const round1 = x => Math.sign(x) * Math.round(Math.abs(x) * 10 + 1e-9) / 10;
+function siteTier(u0) {
+  const u = round1(u0); // the site shows units to 1 decimal; compare on what it shows
+  if (u >= 46.1) return 'S';
+  if (u > 28.6) return null;
+  if (u >= 18.0) return 'A';
+  if (u > 12.2) return null;
+  if (u >= 8.6) return 'B';
+  if (u > 2.8) return null;
+  if (u >= -1.3) return 'C';
+  if (u > -8.5) return null;
+  if (u >= -11.2) return 'D';
+  if (u > -20.7) return null;
+  return 'F';
+}
+const MKT_LABEL = { ML: 'ML', SPREAD: 'SPREAD', TOTAL: 'TOTALS' };
+function siteRecFor(rec, sport, market) {
+  const sp = String(sport || '').toUpperCase(), mk = String(market || '').toUpperCase();
+  const e = rec && (rec.bySportMarket || []).find(x => String(x.sport).toUpperCase() === sp && String(x.market).toUpperCase() === mk);
+  const lab = sp + ' ' + (MKT_LABEL[mk] || mk);
+  if (!e) return { label: lab, tier: null, record: null, units: null, c: 'grey', t: lab + ': no SharpFlow record yet' };
+  const u = +e.profit, tier = siteTier(u);
+  const ur = round1(u), us = (ur > 0 ? '+' : ur < 0 ? '-' : '') + Math.abs(ur).toFixed(1) + 'u';
+  const c = u >= 8.6 ? 'green' : u > -1.3 ? 'grey' : 'red';
+  return { label: lab, tier, record: e.record, units: us, c, t: lab + ' ' + e.record + ' ' + us };
+}
 // One row for the image card (Nov 18 design): team/wallet/market/record always shown, ROI% + status on their own line, dollars
 // and context (x usual, sample size, form) as a note. Never implies a number - Derek's rule after the Hornets/Lakers mix-up.
 // Press record (Derek, Dec 2 2026): the wallet's all-time record in this sport when it bets 1.5x or more of its usual bet there,
@@ -291,4 +321,4 @@ function postedNote(posted, sport, matchup, pick, market) {
   return null;
 }
 
-module.exports = { setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };
+module.exports = { siteRecFor, siteTier, setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };

@@ -38,7 +38,7 @@ function transform(payload, OUT, specialistsBySport) {
     money: p.money ? { dollars: p.money.dollars, confirmed: p.money.confirmed, record: p.money.record, opposed: p.money.opposed } : null,
     price: p.price ? { fair: p.price.fair, best: p.price.best, bestBook: p.price.bestBook, hitEdge: p.price.hitEdge, n: p.price.actualWinN } : null,
   }));
-  const snap = { at: new Date().toISOString(), scannedAt: payload.scannedAt, record: payload.record && payload.record.all, tickets, plays };
+  const snap = { at: new Date().toISOString(), scannedAt: payload.scannedAt, record: payload.record && payload.record.all, siteRecord: payload.record || null, tickets, plays };
   const date = payload.date || new Date().toISOString().slice(0, 10);
   const f = path.join(OUT, 'data', date + '.json');
   let day = { date, snapshots: [] };

@@ -181,7 +181,7 @@ function buildCards(sp, latest, flags, before) { // before: optional Date - only
     const siteLock = (a, b, c) => siteLockOf(latest, a, b, c);
     const pv = polyFor(sp, s.matchup, grpOf(s.market), r);
     rows.push({ st: s.st, eyebrow: s.matchup, time: ctTime(s.st) + ' CT', tag: r.tag, sources: pv.sources, bet: (star ? '★ ' : '') + r.bet,
-      price: r.price, for: pv.for, against: pv.against, moneyBar: r.moneyBar, confidence: r.confidence, callout: r.callout,
+      siteRec: R.siteRecFor(latest.siteRecord, sp, s.market), price: r.price, for: pv.for, against: pv.against, moneyBar: r.moneyBar, confidence: r.confidence, callout: r.callout,
       footerLabel: (pv.sources.length > 1 ? 'SHARP FLOW + POLYMARKET READ' : 'SHARP FLOW READ') + (siteLock(sp, s.matchup, grpOf(s.market)) ? ' - ' + siteLock(sp, s.matchup, grpOf(s.market)) : '') });
   }
   rows.sort((a, b) => b.confidence - a.confidence || a.st - b.st); // Derek, Nov 18: order by confidence, not kickoff time
