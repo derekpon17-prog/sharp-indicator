@@ -145,18 +145,26 @@ function siteRecFor(rec, sport, market) {
 // Display only - never changes a tier or star. Under 10 bets is thin. No data for the wallet = nothing shown.
 let SIZES = {};
 const setWalletSizes = o => { SIZES = o && typeof o === 'object' ? o : {}; };
-const pressText = t => {
-  const e = SIZES[t.wid] && SIZES[t.wid][String(t.sport || '').toUpperCase()];
-  if (!e || !e.press) return null;
-  const n = +e.press.n || 0;
-  return n ? 'press 1.5x+ ' + String(t.sport).toUpperCase() + ' ' + e.press.record + (n < 10 ? ' (' + n + ' bet' + (n === 1 ? '' : 's') + ', thin)' : ' (' + n + ' bets)') : 'press 1.5x+: no bets yet';
+// Labeled record lines under each wallet row (Derek, Dec 4 2026): this wallet's record in the SPORT (all bets), and its record when it
+// PRESSES (1.5x or more of its usual bet) in the sport, with whether tonight's bet is a press. The bet-type record is the big figure on
+// the right of the row. SharpFlow does not split press records by bet type, so press is by sport only. Under 10 bets = thin.
+const sizeLine = t => {
+  const sp = String(t.sport || '').toUpperCase(), e = SIZES[t.wid] && SIZES[t.wid][sp];
+  if (!e) return null;
+  const vs = +t.vsUsual || 0, tonight = vs >= 1.5 ? { t: 'PRESSING TONIGHT ' + vs.toFixed(1) + 'x', c: 'orange' } : { t: 'not a press tonight (' + vs.toFixed(1) + 'x)', c: 'grey' };
+  const lines = [];
+  if (e.sport && e.sport.record) lines.push({ label: sp + ' - ALL BETS', value: e.sport.record + (e.sport.roi != null ? ' (' + (e.sport.roi > 0 ? '+' : '') + Math.round(e.sport.roi) + '% ROI)' : '') });
+  if (e.press) {
+    const n = +e.press.n || 0, l30 = e.pressL30 && +e.pressL30.n ? ' | last 30 days ' + e.pressL30.record + ' (' + e.pressL30.n + ')' : '';
+    lines.push({ label: 'WHEN PRESSING (1.5x+ usual) IN ' + sp, value: n ? e.press.record + ' (' + n + (n < 10 ? ' bets, thin)' : ' bets)') + l30 : 'no press bets yet', tag: tonight });
+  }
+  return lines.length ? lines : null;
 };
 const noteOf = t => {
   const parts = [(+t.vsUsual || 0).toFixed(1) + 'x usual'];
   const nb = betsOf(t.mktRecord);
   if (nb < 5) parts.push('only ' + nb + ' bet' + (nb === 1 ? '' : 's') + ' here');
   else if (t.form) parts.push(t.form);
-  const pr = pressText(t); if (pr) parts.push(pr);
   return parts.join(', ');
 };
 const rowOf = t => {
@@ -167,7 +175,7 @@ const rowOf = t => {
     : t.market === 'SPREAD' ? 'SPREAD' + (ln ? ' ' + ln : '') + (pr ? ' ' + pr : '')                   // SPREAD +1.5 -104
     : 'ML' + (pr ? ' ' + pr : '');                                                                     // ML -113
   return { team: teamOf(t.pick) || t.pick, wallet: t.wallet, wid: t.wid, market: betTxt, mk: mkName(t.market).toUpperCase(), record: t.mktRecord,
-    roi: t.mktRoi, dollars: t.dollars, note: noteOf(t), status: cold(t) ? { t: st.t + ' - not counted', c: 'red' } : st };
+    roi: t.mktRoi, dollars: t.dollars, note: noteOf(t), recs: sizeLine(t), status: cold(t) ? { t: st.t + ' - not counted', c: 'red' } : st };
 };
 function matchupRow(sp, tix, grp) {
   const bySide = {};
@@ -299,9 +307,20 @@ const tagWallets = rows => {
   const cnt = {}; rows.forEach(x => { if (x.wid) (cnt[x.wid] ||= []).push(x); });
   return rows.map(x => {
     if (!x.wid) return x;
-    const mine = cnt[x.wid], others = mine.filter(y => y !== x).map(y => y.mk || y.market);
-    return { ...x, wallet: (WNAMES[x.wid] ? WNAMES[x.wid] + ' ' : x.wallet + ' ') + '#' + x.wid, note: (x.note ? x.note + ' \u00b7 ' : '') + (others.length ? 'SAME WALLET as its ' + others.join(' + ') + ' row' : ''), };
-  }).map(x => ({ ...x, note: String(x.note || '').replace(/ \u00b7 $/, '') }));
+    const mine = cnt[x.wid], others = mine.filter(y => y !== x);
+    // Same wallet on more than one row (Derek, Dec 4 2026): a pill on the row itself, with a stronger BOTH SIDES call-out when the other rows are on the other team.
+    const same = others.length ? { opp: others.some(y => y.team !== x.team), detail: others.map(y => (y.team || '') + ' ' + (y.market || '')).join(' + ') } : null;
+    return { ...x, wallet: (WNAMES[x.wid] ? WNAMES[x.wid] + ' ' : x.wallet + ' ') + '#' + x.wid, same };
+  });
+};
+// Tag one card's For and Against rows TOGETHER so a wallet on both sides is caught (labRows alone only sees one block).
+const labBoth = (sp, r) => {
+  const lab = x => ({ ...x, recLabel: x.recLabel || `${sp} ${x.mk || x.market} \u00b7 all-time record` });
+  const nF = r.for && r.for.rows ? r.for.rows.length : 0;
+  const all = tagWallets([...(r.for && r.for.rows || []), ...(r.against && r.against.rows || [])]).map(lab);
+  if (r.for && r.for.rows) r.for = { ...r.for, rows: all.slice(0, nF) };
+  if (r.against && r.against.rows) r.against = { ...r.against, rows: all.slice(nF) };
+  return r;
 };
 const labRows = (sp, v) => v && v.rows ? { ...v, rows: tagWallets(v.rows).map(x => ({ ...x, recLabel: x.recLabel || `${sp} ${x.mk || x.market} \u00b7 all-time record` })) } : v;
 /* Posted-play cross-check (Derek, Nov 22 2026): when new wallet money lands after a card went out, say whether it is WITH or AGAINST a
@@ -321,4 +340,4 @@ function postedNote(posted, sport, matchup, pick, market) {
   return null;
 }
 
-module.exports = { siteRecFor, siteTier, setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };
+module.exports = { labBoth, siteRecFor, siteTier, setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };
