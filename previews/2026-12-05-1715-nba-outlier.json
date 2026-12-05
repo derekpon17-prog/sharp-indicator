@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-05",
+ "posted_ct": "1715",
+ "sport": "NBA",
+ "outlier": true,
+ "first_start": "2026-12-06T00:30:00.000Z",
+ "snapshot": "2026-12-05T23:04:17.467Z",
+ "sides": [
+  {
+   "game": "Celtics at Pistons",
+   "market": "ML",
+   "pick": "Pistons",
+   "start_utc": "2026-12-06T00:40:00.000Z",
+   "dollars": 12943,
+   "opp_dollars": 6568,
+   "wallets": 1,
+   "max_vs_usual": 1,
+   "all_sport_ratio": 1.1,
+   "price": "+188",
+   "line": null,
+   "l30_rec": "43-35",
+   "l30_roi": 16.1,
+   "mkt_rec": "29-24",
+   "mkt_roi": 15.2,
+   "mkt_l30_rec": "29-24",
+   "tail": false
+  },
+  {
+   "game": "Celtics at Pistons",
+   "market": "ML",
+   "pick": "Celtics",
+   "start_utc": "2026-12-06T00:40:00.000Z",
+   "dollars": 6568,
+   "opp_dollars": 12943,
+   "wallets": 2,
+   "max_vs_usual": 4.2,
+   "all_sport_ratio": 0.46,
+   "price": "-197",
+   "line": null,
+   "l30_rec": "92-63",
+   "l30_roi": 12.2,
+   "mkt_rec": "66-58",
+   "mkt_roi": 1.1,
+   "mkt_l30_rec": "28-19",
+   "tail": false
+  }
+ ]
+}
