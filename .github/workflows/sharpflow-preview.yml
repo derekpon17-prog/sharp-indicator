@@ -19,7 +19,7 @@ on:
   # dispatches this workflow after each push; this cron is the backup so a dropped dispatch only costs 20 minutes.
   # Every 20 min, 8:00am-11:59pm CT (UTC 14-23 and 0-5; CST = UTC-6). Public repo, so Actions minutes are free.
   schedule:
-    - cron: '7,27,47 14-23,0-5 * * *'
+    - cron: '7,17,27,37,47,57 14-23,0-5 * * *'
 permissions:
   contents: write
   actions: write

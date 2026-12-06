@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
   # Schedule back on Nov 20 2026 (council): backup to the puller's dispatch, every 20 min 8:00am-11:59pm CT.
   schedule:
-    - cron: '12,32,52 14-23,0-5 * * *'
+    - cron: '12,22,32,42,52,2 14-23,0-5 * * *'
 permissions:
   contents: write
   actions: write
