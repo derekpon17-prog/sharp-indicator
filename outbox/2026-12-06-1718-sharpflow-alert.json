@@ -1,0 +1,97 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 4:53pm CT",
+   "sections": [
+    {
+     "heading": "CBB - 6:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "North Carolina State Wolfpack at Tennessee Volunteers",
+       "time": "6:00pm CT",
+       "tag": {
+        "t": "NO READ",
+        "icon": "⚠️"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "North Carolina State Wolfpack vs Tennessee Volunteers",
+       "price": null,
+       "for": {
+        "team": "NORTH CAROLINA STATE WOLFPACK",
+        "rows": [
+         {
+          "team": "North Carolina State Wolfpack",
+          "wallet": "MAGATheeStallion #51176e",
+          "wid": "51176e",
+          "market": "SPREAD +5.5 -110",
+          "mk": "SPREAD",
+          "record": "2-1",
+          "roi": 27.6,
+          "dollars": 2999,
+          "note": "1.0x usual, only 3 bets here",
+          "recs": null,
+          "status": {
+           "t": "THIN - 3 bets here",
+           "c": "grey"
+          },
+          "same": null,
+          "recLabel": "CBB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "TENNESSEE VOLUNTEERS",
+        "rows": [
+         {
+          "team": "Tennessee Volunteers",
+          "wallet": "lightotunnel35 #858392",
+          "wid": "858392",
+          "market": "SPREAD -4.5 -117",
+          "mk": "SPREAD",
+          "record": "3-0",
+          "roi": 84.7,
+          "dollars": 2105,
+          "note": "0.5x usual, only 3 bets here",
+          "recs": null,
+          "status": {
+           "t": "THIN - 3 bets here",
+           "c": "grey"
+          },
+          "same": null,
+          "recLabel": "CBB SPREAD · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "NORTH CAROLINA STATE WOLFPACK",
+         "dollars": 2999,
+         "pct": 59,
+         "c": "green"
+        },
+        {
+         "team": "TENNESSEE VOLUNTEERS",
+         "dollars": 2105,
+         "pct": 41,
+         "c": "grey"
+        }
+       ],
+       "confidence": 2,
+       "callout": null,
+       "footerLabel": "NEW $3K on North Carolina State Wolfpack +5.5 - kickoff in 42 min"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
