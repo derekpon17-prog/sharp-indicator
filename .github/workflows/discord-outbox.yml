@@ -36,4 +36,11 @@ jobs:
           git config user.name "discord-outbox"
           git config user.email "discord-outbox@users.noreply.github.com"
           git add -A outbox sent
-          git diff --cached --quiet || (git commit -m "Posted outbox cards [skip ci]" && git push)
+          git diff --cached --quiet && exit 0
+          git commit -m "Posted outbox cards [skip ci]"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase -X theirs origin outbox || git rebase --abort
+            sleep $((i*3))
+          done
+          exit 1
