@@ -27,12 +27,13 @@
    "firstSeenAt": "2026-12-06T16:57:38.724Z",
    "firstPrice": "-108",
    "tags": [
-    "STRONG_UNOPPOSED"
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
    ],
-   "maxVsUsual": 0.9,
+   "maxVsUsual": 1.4,
    "maxDollars": 13100,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 3
   },
   "Panthers at Vikings|SPREAD|Vikings -7.5": {
    "sport": "NFL",
@@ -43,12 +44,14 @@
    "firstSeenAt": "2026-12-06T16:57:38.724Z",
    "firstPrice": "+117",
    "tags": [
-    "STRONG_UNOPPOSED"
+    "STRONG_UNOPPOSED",
+    "STRONG_VS_OTHER",
+    "SIZED_15X"
    ],
-   "maxVsUsual": 0.8,
-   "maxDollars": 2300,
-   "opposedSeen": false,
-   "snapshots": 1
+   "maxVsUsual": 1.5,
+   "maxDollars": 4449,
+   "opposedSeen": true,
+   "snapshots": 3
   },
   "Bengals at Browns|ML|Browns": {
    "sport": "NFL",
@@ -144,7 +147,7 @@
    "maxVsUsual": 3.4,
    "maxDollars": 2047,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Siena Saints at Quinnipiac Bobcats|ML|Siena Saints": {
    "sport": "CBB",
@@ -221,12 +224,13 @@
    "firstPrice": "-376",
    "tags": [
     "SIZED_15X",
-    "SIZED_UP"
+    "SIZED_UP",
+    "SIZED_2X"
    ],
-   "maxVsUsual": 1.6,
-   "maxDollars": 9945,
+   "maxVsUsual": 4.3,
+   "maxDollars": 14998,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Mount St. Mary's Mountaineers at Canisius Golden Griffins|ML|Mount St. Mary's Mountaineers": {
    "sport": "CBB",
@@ -273,8 +277,8 @@
    ],
    "maxVsUsual": 1.3,
    "maxDollars": 3000,
-   "opposedSeen": false,
-   "snapshots": 1
+   "opposedSeen": true,
+   "snapshots": 2
   },
   "Kings at Nuggets|TOTAL|Over 228.5": {
    "sport": "NBA",
@@ -290,7 +294,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 3000,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Clippers at Timberwolves|TOTAL|Over 215.5": {
    "sport": "NBA",
@@ -306,7 +310,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 3000,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Wizards at Knicks|TOTAL|Under 218.5": {
    "sport": "NBA",
@@ -322,7 +326,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 2999,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Clippers at Timberwolves|TOTAL|Under 217.5": {
    "sport": "NBA",
@@ -338,7 +342,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 2999,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Lions at Falcons|SPREAD|Lions": {
    "sport": "NFL",
@@ -353,6 +357,268 @@
    ],
    "maxVsUsual": 1.1,
    "maxDollars": 3000,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Bucks at Jazz|SPREAD|Jazz -2.5": {
+   "sport": "NBA",
+   "matchup": "Bucks at Jazz",
+   "market": "SPREAD",
+   "pick": "Jazz -2.5",
+   "kickoffEt": "Sun, Dec 6, 5:12 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "-104",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X",
+    "SIZED_15X",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 3.3,
+   "maxDollars": 24905,
+   "opposedSeen": false,
+   "snapshots": 5
+  },
+  "Panthers at Vikings|TOTAL|Over 46.5": {
+   "sport": "NFL",
+   "matchup": "Panthers at Vikings",
+   "market": "TOTAL",
+   "pick": "Over 46.5",
+   "kickoffEt": "Sun, Dec 6, 4:25 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "+122",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.2,
+   "maxDollars": 9000,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Predators at Blues|ML|Predators": {
+   "sport": "NHL",
+   "matchup": "Predators at Blues",
+   "market": "ML",
+   "pick": "Predators",
+   "kickoffEt": "Sun, Dec 6, 5:08 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "+122",
+   "tags": [
+    "STRONG_VS_OTHER",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 3000,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "North Carolina State Wolfpack at Tennessee Volunteers|SPREAD|North Carolina State Wolfpack +5.5": {
+   "sport": "CBB",
+   "matchup": "North Carolina State Wolfpack at Tennessee Volunteers",
+   "market": "SPREAD",
+   "pick": "North Carolina State Wolfpack +5.5",
+   "kickoffEt": "Sun, Dec 6, 7:00 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "-110",
+   "tags": [
+    "STRONG_VS_STRONG"
+   ],
+   "maxVsUsual": 1,
+   "maxDollars": 2999,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Magic at Cavaliers|TOTAL|Over 220.5": {
+   "sport": "NBA",
+   "matchup": "Magic at Cavaliers",
+   "market": "TOTAL",
+   "pick": "Over 220.5",
+   "kickoffEt": "Sun, Dec 6, 6:10 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "-104",
+   "tags": [
+    "STRONG_VS_OTHER",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 2550,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "North Carolina State Wolfpack at Tennessee Volunteers|SPREAD|Tennessee Volunteers -4.5": {
+   "sport": "CBB",
+   "matchup": "North Carolina State Wolfpack at Tennessee Volunteers",
+   "market": "SPREAD",
+   "pick": "Tennessee Volunteers -4.5",
+   "kickoffEt": "Sun, Dec 6, 7:00 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "-117",
+   "tags": [
+    "STRONG_VS_STRONG"
+   ],
+   "maxVsUsual": 0.5,
+   "maxDollars": 2105,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Texans at Steelers|TOTAL|Under 36.5": {
+   "sport": "NFL",
+   "matchup": "Texans at Steelers",
+   "market": "TOTAL",
+   "pick": "Under 36.5",
+   "kickoffEt": "Sun, Dec 6, 8:20 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "-108",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 3120,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Lakers at Thunder|SPREAD|Thunder +26.5": {
+   "sport": "NBA",
+   "matchup": "Lakers at Thunder",
+   "market": "SPREAD",
+   "pick": "Thunder +26.5",
+   "kickoffEt": "Sun, Dec 6, 7:10 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "-1135",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 5.6,
+   "maxDollars": 1673,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Magic at Cavaliers|ML|Magic": {
+   "sport": "NBA",
+   "matchup": "Magic at Cavaliers",
+   "market": "ML",
+   "pick": "Magic",
+   "kickoffEt": "Sun, Dec 6, 6:10 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "+108",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 5.4,
+   "maxDollars": 3913,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Clippers at Timberwolves|ML|Timberwolves": {
+   "sport": "NBA",
+   "matchup": "Clippers at Timberwolves",
+   "market": "ML",
+   "pick": "Timberwolves",
+   "kickoffEt": "Sun, Dec 6, 7:10 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "-245",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.3,
+   "maxDollars": 9400,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Bills at Patriots|SPREAD|Bills": {
+   "sport": "NFL",
+   "matchup": "Bills at Patriots",
+   "market": "SPREAD",
+   "pick": "Bills",
+   "kickoffEt": "Sun, Dec 6, 4:25 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "+104",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.5,
+   "maxDollars": 1960,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Magic at Cavaliers|TOTAL|Under 220.5": {
+   "sport": "NBA",
+   "matchup": "Magic at Cavaliers",
+   "market": "TOTAL",
+   "pick": "Under 220.5",
+   "kickoffEt": "Sun, Dec 6, 6:10 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": null,
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 5999,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Bucks at Jazz|TOTAL|Under 231.5": {
+   "sport": "NBA",
+   "matchup": "Bucks at Jazz",
+   "market": "TOTAL",
+   "pick": "Under 231.5",
+   "kickoffEt": "Sun, Dec 6, 5:12 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "-111",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 2999,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Predators at Blues|TOTAL|Over 6.5": {
+   "sport": "NHL",
+   "matchup": "Predators at Blues",
+   "market": "TOTAL",
+   "pick": "Over 6.5",
+   "kickoffEt": "Sun, Dec 6, 5:08 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "-101",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 2999,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Predators at Blues|ML|Blues": {
+   "sport": "NHL",
+   "matchup": "Predators at Blues",
+   "market": "ML",
+   "pick": "Blues",
+   "kickoffEt": "Sun, Dec 6, 5:08 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "-125",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 8167,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Panthers at Vikings|ML|Vikings": {
+   "sport": "NFL",
+   "matchup": "Panthers at Vikings",
+   "market": "ML",
+   "pick": "Vikings",
+   "kickoffEt": "Sun, Dec 6, 4:25 PM",
+   "firstSeenAt": "2026-12-06T23:17:19.405Z",
+   "firstPrice": "-270",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 43070,
    "opposedSeen": false,
    "snapshots": 1
   }
