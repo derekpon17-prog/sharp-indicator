@@ -29,18 +29,31 @@ jobs:
           HOOK: ${{ secrets.DISCORD_NFLPROPS }}
           HOOK_SIGNALS: ${{ secrets.DISCORD_SIGNALS }}
           HOOK_PROPS: ${{ secrets.DISCORD_PROPS }}
-        run: python3 .github/scripts/post_outbox.py
+        run: |
+          ls outbox/*.json 2>/dev/null | sort > /tmp/before.txt || true
+          python3 .github/scripts/post_outbox.py || echo "post step reported errors"
+          ls outbox/*.json 2>/dev/null | sort > /tmp/after.txt || true
+          # cards that left outbox/ during this run were posted: remember them
+          comm -23 /tmp/before.txt /tmp/after.txt > /tmp/moved.txt || true
+          cat /tmp/moved.txt
       - name: Move posted cards to sent/
         if: always()
         run: |
           git config user.name "discord-outbox"
           git config user.email "discord-outbox@users.noreply.github.com"
-          git add -A outbox sent
-          git diff --cached --quiet && exit 0
-          git commit -m "Posted outbox cards [skip ci]"
-          for i in 1 2 3 4 5; do
-            git push && exit 0
-            git pull --rebase -X theirs origin outbox || git rebase --abort
-            sleep $((i*3))
+          [ -s /tmp/moved.txt ] || { echo "nothing posted"; exit 0; }
+          for i in 1 2 3 4 5 6; do
+            # start from the newest remote state, then redo only the moves for cards this run posted
+            git fetch -q origin outbox
+            git reset -q --hard origin/outbox
+            mkdir -p sent
+            while read f; do
+              b=$(basename "$f")
+              if [ -f "$f" ]; then git mv -f "$f" "sent/$b"; elif [ ! -f "sent/$b" ]; then echo "gone: $b"; fi
+            done < /tmp/moved.txt
+            git diff --cached --quiet && { echo "already moved"; exit 0; }
+            git commit -q -m "Posted outbox cards [skip ci]"
+            git push -q origin HEAD:outbox && exit 0
+            sleep $((i*4))
           done
           exit 1
