@@ -1,0 +1,100 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 12:40pm CT",
+   "sections": [
+    {
+     "heading": "NBA - 6:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Heat at Pacers",
+       "time": "6:10pm CT",
+       "tag": {
+        "t": "SPLIT - BOTH SIDES",
+        "icon": "⚖️"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Heat vs Pacers",
+       "price": null,
+       "for": {
+        "team": "PACERS",
+        "rows": [
+         {
+          "team": "Pacers",
+          "wallet": "A #a0cff6",
+          "wid": "a0cff6",
+          "market": "SPREAD -2.5 +108",
+          "mk": "SPREAD",
+          "record": "157-113",
+          "roi": 24.3,
+          "dollars": 810,
+          "note": "1.1x usual, L10 7-3",
+          "recs": null,
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "HEAT",
+        "rows": [
+         {
+          "team": "Heat",
+          "wallet": "B #955c26",
+          "wid": "955c26",
+          "market": "ML +114",
+          "mk": "ML",
+          "record": "69-58",
+          "roi": 2.6,
+          "dollars": 4198,
+          "note": "1.6x usual, L10 6-4",
+          "recs": null,
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NBA ML · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "HEAT",
+         "dollars": 4198,
+         "pct": 84,
+         "c": "grey"
+        },
+        {
+         "team": "PACERS",
+         "dollars": 810,
+         "pct": 16,
+         "c": "green"
+        }
+       ],
+       "confidence": 4,
+       "callout": {
+        "plain": "157-113 (+24%) wallet on Pacers. ",
+        "highlight": "$4.2K from one profitable wallet against."
+       },
+       "footerLabel": "NEW $4.2K on Heat - kickoff in 5h 17m"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
