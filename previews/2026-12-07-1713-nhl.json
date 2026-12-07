@@ -1,0 +1,48 @@
+{
+ "date": "2026-12-07",
+ "posted_ct": "1713",
+ "sport": "NHL",
+ "outlier": false,
+ "first_start": "2026-12-08T00:00:00.000Z",
+ "snapshot": "2026-12-07T22:59:50.294Z",
+ "sides": [
+  {
+   "game": "Devils at Rangers",
+   "market": "SPREAD",
+   "pick": "Rangers +1.5",
+   "start_utc": "2026-12-08T00:10:00.000Z",
+   "dollars": 24739,
+   "opp_dollars": 6516,
+   "wallets": 4,
+   "max_vs_usual": 1.7,
+   "all_sport_ratio": 8.56,
+   "price": "-178",
+   "line": 1.5,
+   "l30_rec": "44-26",
+   "l30_roi": 13.3,
+   "mkt_rec": "21-9",
+   "mkt_roi": 22.6,
+   "mkt_l30_rec": "21-8",
+   "tail": false
+  },
+  {
+   "game": "Devils at Rangers",
+   "market": "SPREAD",
+   "pick": "Devils -1.5",
+   "start_utc": "2026-12-08T00:10:00.000Z",
+   "dollars": 6516,
+   "opp_dollars": 24739,
+   "wallets": 1,
+   "max_vs_usual": 1,
+   "all_sport_ratio": 4.38,
+   "price": "+170",
+   "line": -1.5,
+   "l30_rec": "67-43",
+   "l30_roi": 20.4,
+   "mkt_rec": "11-7",
+   "mkt_roi": 26.7,
+   "mkt_l30_rec": "11-7",
+   "tail": false
+  }
+ ]
+}
