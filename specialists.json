@@ -1,6 +1,6 @@
 {
  "date": "2026-12-07",
- "scannedAt": "2026-12-07T18:40:38.547Z",
+ "scannedAt": "2026-12-07T22:02:47.498Z",
  "sports": {
   "NFL": [
    {
@@ -21,6 +21,26 @@
       "dollars": 38930,
       "vsUsual": 0.2,
       "vsUsualAll": 0.6
+     },
+     {
+      "matchup": "Cowboys at Seahawks",
+      "market": "ML",
+      "pick": "Seahawks",
+      "line": null,
+      "price": "-223",
+      "dollars": 34260,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.5
+     },
+     {
+      "matchup": "Cowboys at Seahawks",
+      "market": "SPREAD",
+      "pick": "Seahawks -6.5",
+      "line": -6.5,
+      "price": "+113",
+      "dollars": 5672,
+      "vsUsual": 0,
+      "vsUsualAll": 0.1
      }
     ]
    },
@@ -63,32 +83,21 @@
       "dollars": 1000,
       "vsUsual": 0.6,
       "vsUsualAll": 1.3
+     },
+     {
+      "matchup": "Cowboys at Seahawks",
+      "market": "ML",
+      "pick": "Seahawks",
+      "line": null,
+      "price": "-233",
+      "dollars": 1000,
+      "vsUsual": 0.6,
+      "vsUsualAll": 1.3
      }
     ]
    }
   ],
   "NBA": [
-   {
-    "id": "a0cff6",
-    "gap": 3.4,
-    "overall": "1080-954",
-    "sport": "537-413",
-    "returnPct": 8.1,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Heat at Pacers",
-      "market": "SPREAD",
-      "pick": "Pacers -2.5",
-      "line": -2.5,
-      "price": "+108",
-      "dollars": 810,
-      "vsUsual": 1.1,
-      "vsUsualAll": 0.2
-     }
-    ]
-   },
    {
     "id": "a87a20",
     "gap": 1.9,
@@ -111,59 +120,28 @@
     ]
    },
    {
-    "id": "955c26",
-    "gap": -0.2,
-    "overall": "267-207",
-    "sport": "161-126",
-    "returnPct": 7.9,
+    "id": "45232f",
+    "gap": -7.9,
+    "overall": "52-30",
+    "sport": "15-12",
+    "returnPct": 9.6,
     "last10": "6-4",
-    "bettingBig": true,
+    "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Warriors at Pelicans",
+      "matchup": "Nets at Bulls",
       "market": "SPREAD",
-      "pick": "Warriors -3.5",
-      "line": -3.5,
-      "price": "+106",
-      "dollars": 3251,
-      "vsUsual": 1.3,
-      "vsUsualAll": 0.4
-     },
-     {
-      "matchup": "Heat at Pacers",
-      "market": "ML",
-      "pick": "Heat",
-      "line": null,
-      "price": "+114",
-      "dollars": 4198,
-      "vsUsual": 1.6,
-      "vsUsualAll": 0.5
+      "pick": "Nets +3.5",
+      "line": 3.5,
+      "price": "-113",
+      "dollars": 1060,
+      "vsUsual": 0.9,
+      "vsUsualAll": 0.8
      }
     ]
    }
   ],
   "NHL": [
-   {
-    "id": "3102d7",
-    "gap": 16.5,
-    "overall": "148-151",
-    "sport": "31-16",
-    "returnPct": 34.2,
-    "last10": "7-3",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Avalanche at Islanders",
-      "market": "ML",
-      "pick": "Avalanche",
-      "line": null,
-      "price": "-133",
-      "dollars": 1326,
-      "vsUsual": 2.1,
-      "vsUsualAll": 1.8
-     }
-    ]
-   },
    {
     "id": "70be3f",
     "gap": 11.5,
@@ -186,23 +164,23 @@
     ]
    },
    {
-    "id": "8b0e4c",
+    "id": "0cd77e",
     "gap": 7.5,
-    "overall": "82-66",
-    "sport": "39-23",
-    "returnPct": 5.5,
-    "last10": "5-5",
+    "overall": "375-363",
+    "sport": "49-35",
+    "returnPct": 15.8,
+    "last10": "9-1",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Avalanche at Islanders",
-      "market": "ML",
-      "pick": "Avalanche",
-      "line": null,
-      "price": "-133",
-      "dollars": 1000,
-      "vsUsual": 1,
-      "vsUsualAll": 0.5
+      "matchup": "Devils at Rangers",
+      "market": "SPREAD",
+      "pick": "Rangers +1.5",
+      "line": 1.5,
+      "price": "-178",
+      "dollars": 870,
+      "vsUsual": 0.5,
+      "vsUsualAll": 2.6
      }
     ]
    },
@@ -216,55 +194,14 @@
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Avalanche at Islanders",
-      "market": "ML",
-      "pick": "Avalanche",
-      "line": null,
-      "price": "-144",
-      "dollars": 1297,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.9
-     },
-     {
-      "matchup": "Avalanche at Islanders",
+      "matchup": "Blue Jackets at Lightning",
       "market": "SPREAD",
-      "pick": "Islanders +1.5",
-      "line": 1.5,
-      "price": "-170",
-      "dollars": 901,
+      "pick": "Blue Jackets +2.5",
+      "line": 2.5,
+      "price": "-355",
+      "dollars": 539,
       "vsUsual": 0.1,
-      "vsUsualAll": 0.6
-     },
-     {
-      "matchup": "Avalanche at Islanders",
-      "market": "TOTAL",
-      "pick": "Over 6.5",
-      "line": 6.5,
-      "price": "+109",
-      "dollars": 2009,
-      "vsUsual": 0.3,
-      "vsUsualAll": 1.4
-     }
-    ]
-   },
-   {
-    "id": "8a3782",
-    "gap": 5.4,
-    "overall": "67-67",
-    "sport": "31-25",
-    "returnPct": 3.9,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Avalanche at Islanders",
-      "market": "ML",
-      "pick": "Avalanche",
-      "line": null,
-      "price": "-137",
-      "dollars": 150663,
-      "vsUsual": 1,
-      "vsUsualAll": 1
+      "vsUsualAll": 0.4
      }
     ]
    }
@@ -298,6 +235,37 @@
       "dollars": 864,
       "vsUsual": 1.5,
       "vsUsualAll": 1.9
+     }
+    ]
+   },
+   {
+    "id": "ef68ca",
+    "gap": 4.4,
+    "overall": "138-119",
+    "sport": "25-18",
+    "returnPct": 27.4,
+    "last10": "3-7",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Houston Christian Huskies at Southeastern Louisiana Lions",
+      "market": "ML",
+      "pick": "Houston Christian Huskies",
+      "line": null,
+      "price": "-113",
+      "dollars": 1590,
+      "vsUsual": 2.6,
+      "vsUsualAll": 2.9
+     },
+     {
+      "matchup": "Houston Christian Huskies at Southeastern Louisiana Lions",
+      "market": "SPREAD",
+      "pick": "Houston Christian Huskies",
+      "line": null,
+      "price": null,
+      "dollars": 1794,
+      "vsUsual": 2,
+      "vsUsualAll": 2.2
      }
     ]
    }
