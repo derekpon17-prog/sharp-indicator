@@ -1,0 +1,3227 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Signals \u00b7 MONDAY SLATE \u00b7 Dec 7** \u00b7 games not yet started at 4:11pm CT (NBA, NHL, NFL, NCAAB)",
+ "slate": {
+  "title": "Monday slate, games from 6:00pm CT",
+  "stamp": "MON DEC 7 - 4:11PM",
+  "sources": "Pinnacle 4:07pm CT - Vegas 4:12pm CT (NFL, CBB; NBA, NHL not read; no CFB games) - SharpFlow 4:02pm CT - Novig not read",
+  "sf_current": true,
+  "footer": "Daily summary run. Pinnacle first-seen times were not tracked, so ties follow start time. Cowboys at Seahawks: sharp wallets are on both sides (two-sided), so no wallet read there. Alabama State at Oklahoma and Houston Christian money comes from wallets that are negative in that market, so it is not counted. Returns cover Sun Dec 6 only (Sat Dec 5 is graded and saved in ledger_daily, not shown). Star is a rule-based screen, not a prediction.",
+  "rows": [
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "NCCU@VCU",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 141.5,
+    "price": -111,
+    "bet": "Over 141.5",
+    "matchup": "NCAAB - NCCU @ VCU - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED"
+    ],
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Flipped"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "IU@IOWA",
+    "market": "SPREAD",
+    "side": "IU",
+    "line": 1.5,
+    "price": -108,
+    "bet": "IU +1.5",
+    "matchup": "NCAAB - IU @ Iowa - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "6-2",
+     "units": "+6.6u",
+     "c": "grey"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 41
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "IU@IOWA",
+    "market": "ML",
+    "side": "IU",
+    "line": null,
+    "price": 104,
+    "bet": "IU ML",
+    "matchup": "NCAAB - IU @ Iowa - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "28-16",
+     "units": "+5.2u",
+     "c": "grey"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Flipped"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "HCU@SELA",
+    "market": "ML",
+    "side": "SELA",
+    "line": null,
+    "price": -107,
+    "bet": "SELA ML",
+    "matchup": "NCAAB - HCU @ SELA - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "28-16",
+     "units": "+5.2u",
+     "c": "grey"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "PENN@LAF",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 151.5,
+    "price": -113,
+    "bet": "Over 151.5",
+    "matchup": "NCAAB - Penn @ Lafayette - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "PENN@LAF",
+    "market": "ML",
+    "side": "PENN",
+    "line": null,
+    "price": -208,
+    "bet": "Penn ML",
+    "matchup": "NCAAB - Penn @ Lafayette - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "28-16",
+     "units": "+5.2u",
+     "c": "grey"
+    },
+    "vegas_strength": 68,
+    "site_lock": "Penn Quakers ML 1u - no wallet money"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "MERC@COPP",
+    "market": "ML",
+    "side": "COPP",
+    "line": null,
+    "price": 109,
+    "bet": "COPP ML",
+    "matchup": "NCAAB - Mercer @ Coppin St - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "28-16",
+     "units": "+5.2u",
+     "c": "grey"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "ETAM@LAM",
+    "market": "ML",
+    "side": "ETAM",
+    "line": null,
+    "price": 437,
+    "bet": "ETAM ML",
+    "matchup": "NCAAB - East Texas A&M @ Lamar - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "28-16",
+     "units": "+5.2u",
+     "c": "grey"
+    },
+    "vegas_strength": 86
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "UIW@MCN",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 144.5,
+    "price": -110,
+    "bet": "Over 144.5",
+    "matchup": "NCAAB - UIW @ McNeese - 6:30pm CT",
+    "start_ct": "18:30",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "UIW@MCN",
+    "market": "SPREAD",
+    "side": "UIW",
+    "line": 17.5,
+    "price": -110,
+    "bet": "UIW +17.5",
+    "matchup": "NCAAB - UIW @ McNeese - 6:30pm CT",
+    "start_ct": "18:30",
+    "first_seen": "16:10",
+    "buckets": [
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "6-2",
+     "units": "+6.6u",
+     "c": "grey"
+    },
+    "vegas_strength": 82
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "UIW@MCN",
+    "market": "ML",
+    "side": "UIW",
+    "line": null,
+    "price": 1153,
+    "bet": "UIW ML",
+    "matchup": "NCAAB - UIW @ McNeese - 6:30pm CT",
+    "start_ct": "18:30",
+    "first_seen": "16:10",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "28-16",
+     "units": "+5.2u",
+     "c": "grey"
+    },
+    "vegas_strength": 63
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "FGCU@LMU",
+    "market": "SPREAD",
+    "side": "FGCU",
+    "line": 7.5,
+    "price": -113,
+    "bet": "FGCU +7.5",
+    "matchup": "NCAAB - FGCU @ LMU - 6:30pm CT",
+    "start_ct": "18:30",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "6-2",
+     "units": "+6.6u",
+     "c": "grey"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "FGCU@LMU",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 146.5,
+    "price": -110,
+    "bet": "Over 146.5",
+    "matchup": "NCAAB - FGCU @ LMU - 6:30pm CT",
+    "start_ct": "18:30",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "FGCU@LMU",
+    "market": "ML",
+    "side": "FGCU",
+    "line": null,
+    "price": 254,
+    "bet": "FGCU ML",
+    "matchup": "NCAAB - FGCU @ LMU - 6:30pm CT",
+    "start_ct": "18:30",
+    "first_seen": "16:10",
+    "buckets": [
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "28-16",
+     "units": "+5.2u",
+     "c": "grey"
+    },
+    "vegas_strength": 91
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "AMCC@NOLA",
+    "market": "SPREAD",
+    "side": "AMCC",
+    "line": -3.5,
+    "price": -115,
+    "bet": "AMCC -3.5",
+    "matchup": "NCAAB - TAMU-CC @ New Orleans - 6:30pm CT",
+    "start_ct": "18:30",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "6-2",
+     "units": "+6.6u",
+     "c": "grey"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "AMCC@NOLA",
+    "market": "ML",
+    "side": "AMCC",
+    "line": null,
+    "price": -181,
+    "bet": "AMCC ML",
+    "matchup": "NCAAB - TAMU-CC @ New Orleans - 6:30pm CT",
+    "start_ct": "18:30",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "28-16",
+     "units": "+5.2u",
+     "c": "grey"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 46
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "W&M@MISS",
+    "market": "SPREAD",
+    "side": "W&M",
+    "line": 21.5,
+    "price": -111,
+    "bet": "W&M +21.5",
+    "matchup": "NCAAB - W&M @ Mississippi - 7:00pm CT",
+    "start_ct": "19:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "6-2",
+     "units": "+6.6u",
+     "c": "grey"
+    },
+    "vegas_strength": 71
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "ALST@OU",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 140.5,
+    "price": -112,
+    "bet": "Under 140.5",
+    "matchup": "NCAAB - Alabama St @ Oklahoma - 8:00pm CT",
+    "start_ct": "20:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NBA",
+    "game": "MIA@IND",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 235.5,
+    "price": -111,
+    "bet": "Under 235.5",
+    "matchup": "NBA - MIA @ IND - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED"
+    ],
+    "sf_site_rec": {
+     "label": "NBA TOTALS",
+     "record": "12-20",
+     "units": "-22.7u",
+     "c": "red",
+     "tier": "F"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Flipped"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NBA",
+    "game": "CHA@TOR",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 207.5,
+    "price": -109,
+    "bet": "Under 207.5",
+    "matchup": "NBA - CHA @ TOR - 6:30pm CT",
+    "start_ct": "18:30",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED"
+    ],
+    "sf_site_rec": {
+     "label": "NBA TOTALS",
+     "record": "12-20",
+     "units": "-22.7u",
+     "c": "red",
+     "tier": "F"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Flipped"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NBA",
+    "game": "BKN@CHI",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 228.5,
+    "price": -109,
+    "bet": "Under 228.5",
+    "matchup": "NBA - BKN @ CHI - 7:00pm CT",
+    "start_ct": "19:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "NBA TOTALS",
+     "record": "12-20",
+     "units": "-22.7u",
+     "c": "red",
+     "tier": "F"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NBA",
+    "game": "GS@NO",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 234.5,
+    "price": -112,
+    "bet": "Over 234.5",
+    "matchup": "NBA - GS @ NO - 7:00pm CT",
+    "start_ct": "19:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "NBA TOTALS",
+     "record": "12-20",
+     "units": "-22.7u",
+     "c": "red",
+     "tier": "F"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NHL",
+    "game": "CBJ@TB",
+    "market": "SPREAD",
+    "side": "CBJ",
+    "line": 1.5,
+    "price": -228,
+    "bet": "CBJ +1.5",
+    "matchup": "NHL - CBJ @ TB - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "NHL SPREAD",
+     "record": "9-9",
+     "units": "-6.5u",
+     "c": "red"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NHL",
+    "game": "CBJ@TB",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 5.5,
+    "price": -114,
+    "bet": "Under 5.5",
+    "matchup": "NHL - CBJ @ TB - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "NHL TOTALS",
+     "record": "23-16",
+     "units": "+8.5u",
+     "c": "grey"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NHL",
+    "game": "CBJ@TB",
+    "market": "ML",
+    "side": "CBJ",
+    "line": null,
+    "price": 114,
+    "bet": "CBJ ML",
+    "matchup": "NHL - CBJ @ TB - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "NHL ML",
+     "record": "72-57",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NFL",
+    "game": "DAL@SEA",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 51.5,
+    "price": -113,
+    "bet": "Under 51.5",
+    "matchup": "NFL - DAL @ SEA - 7:15pm CT",
+    "start_ct": "19:15",
+    "first_seen": "16:10",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "NFL TOTALS",
+     "record": "14-13",
+     "units": "+3.3u",
+     "c": "grey"
+    },
+    "vegas_strength": 36
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NFL",
+    "game": "DAL@SEA",
+    "market": "SPREAD",
+    "side": "DAL",
+    "line": 6.0,
+    "price": -108,
+    "bet": "Cowboys +6",
+    "matchup": "NFL - DAL @ SEA - 7:15pm CT",
+    "start_ct": "19:15",
+    "first_seen": "16:10",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "18-16",
+     "units": "-2.3u",
+     "c": "red"
+    },
+    "vegas_strength": 28
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NFL",
+    "game": "DAL@SEA",
+    "market": "ML",
+    "side": "DAL",
+    "line": null,
+    "price": 245,
+    "bet": "Cowboys ML",
+    "matchup": "NFL - DAL @ SEA - 7:15pm CT",
+    "start_ct": "19:15",
+    "first_seen": "16:10",
+    "buckets": [
+     "SF_SIDE",
+     "SF_POOLED",
+     "SF_CONTESTED"
+    ],
+    "sf_site_rec": {
+     "label": "NFL ML",
+     "record": "38-29",
+     "units": "+1.7u",
+     "c": "grey",
+     "tier": "C"
+    },
+    "sf_dollars": 39930,
+    "sf_team": 39930,
+    "sf_opp": 40932,
+    "sf_wallets": 2,
+    "sf_max_vs_usual": 0.2,
+    "sf_mkt_rec": "38-27",
+    "sf_mkt_roi": 13.9,
+    "sf_l30_roi": 10.1,
+    "sf_mkt_l30_roi": 6.9,
+    "sf_l30_rec": "14-7",
+    "sf_all_ratio": 0.6,
+    "sf_first_price": 245,
+    "sf_snapshot": "16:02",
+    "two_sided_wallets": true
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NFL",
+    "game": "DAL@SEA",
+    "market": "ML",
+    "side": "SEA",
+    "line": null,
+    "price": -223,
+    "bet": "Seahawks ML",
+    "matchup": "NFL - DAL @ SEA - 7:15pm CT",
+    "start_ct": "19:15",
+    "first_seen": "16:10",
+    "buckets": [
+     "SF_SIDE",
+     "SF_POOLED",
+     "SF_CONTESTED"
+    ],
+    "sf_site_rec": {
+     "label": "NFL ML",
+     "record": "38-29",
+     "units": "+1.7u",
+     "c": "grey",
+     "tier": "C"
+    },
+    "sf_dollars": 35260,
+    "sf_team": 40932,
+    "sf_opp": 39930,
+    "sf_wallets": 2,
+    "sf_max_vs_usual": 0.2,
+    "sf_mkt_rec": "38-27",
+    "sf_mkt_roi": 13.9,
+    "sf_l30_roi": 10.1,
+    "sf_mkt_l30_roi": 6.9,
+    "sf_l30_rec": "14-7",
+    "sf_all_ratio": 0.5,
+    "sf_first_price": -223,
+    "sf_snapshot": "16:02",
+    "two_sided_wallets": true
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NFL",
+    "game": "DAL@SEA",
+    "market": "SPREAD",
+    "side": "SEA",
+    "line": -6.5,
+    "price": 113,
+    "bet": "Seahawks -6.5",
+    "matchup": "NFL - DAL @ SEA - 7:15pm CT",
+    "start_ct": "19:15",
+    "first_seen": "16:10",
+    "buckets": [
+     "SF_SIDE",
+     "SF_CONTESTED"
+    ],
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "18-16",
+     "units": "-2.3u",
+     "c": "red"
+    },
+    "sf_dollars": 5672,
+    "sf_team": 40932,
+    "sf_opp": 39930,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 0.0,
+    "sf_mkt_rec": "30-25",
+    "sf_mkt_roi": 16.1,
+    "sf_l30_roi": 10.1,
+    "sf_mkt_l30_roi": 8.1,
+    "sf_l30_rec": "10-9",
+    "sf_all_ratio": 0.1,
+    "sf_first_price": 113,
+    "sf_snapshot": "16:02"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NFL",
+    "game": "DAL@SEA",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 54.5,
+    "price": -156,
+    "bet": "Under 54.5",
+    "matchup": "NFL - DAL @ SEA - 7:15pm CT",
+    "start_ct": "19:15",
+    "first_seen": "16:10",
+    "buckets": [
+     "SF_SIDE"
+    ],
+    "sf_site_rec": {
+     "label": "NFL TOTALS",
+     "record": "14-13",
+     "units": "+3.3u",
+     "c": "grey"
+    },
+    "sf_dollars": 1000,
+    "sf_team": 1000,
+    "sf_opp": 0,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 0.3,
+    "sf_mkt_rec": "1-0",
+    "sf_mkt_roi": 88.7,
+    "sf_l30_roi": 13.4,
+    "sf_mkt_l30_roi": 88.7,
+    "sf_l30_rec": "6-3",
+    "sf_all_ratio": 0.4,
+    "sf_first_price": -156,
+    "sf_snapshot": "16:02"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NBA",
+    "game": "BKN@CHI",
+    "market": "SPREAD",
+    "side": "BKN",
+    "line": 3.5,
+    "price": -113,
+    "bet": "Nets +3.5",
+    "matchup": "NBA - BKN @ CHI - 7:00pm CT",
+    "start_ct": "19:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "SF_SIDE"
+    ],
+    "sf_site_rec": {
+     "label": "NBA SPREAD",
+     "record": "34-30",
+     "units": "+2.8u",
+     "c": "grey",
+     "tier": "C"
+    },
+    "sf_dollars": 1060,
+    "sf_team": 1060,
+    "sf_opp": 0,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 0.9,
+    "sf_mkt_rec": "13-9",
+    "sf_mkt_roi": 13.3,
+    "sf_l30_roi": 29.4,
+    "sf_mkt_l30_roi": 24.7,
+    "sf_l30_rec": "8-4",
+    "sf_all_ratio": 0.8,
+    "sf_first_price": -113,
+    "sf_snapshot": "16:02"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "ALST@OU",
+    "market": "ML",
+    "side": "OU",
+    "line": null,
+    "price": -3900,
+    "bet": "Oklahoma ML",
+    "matchup": "NCAAB - Alabama St @ Oklahoma - 8:00pm CT",
+    "start_ct": "20:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "SF_SIDE",
+     "SF_CONTESTED"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "28-16",
+     "units": "+5.2u",
+     "c": "grey"
+    },
+    "sf_dollars": 2047,
+    "sf_team": 0,
+    "sf_opp": 0,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 3.4,
+    "sf_mkt_rec": "32-12",
+    "sf_mkt_roi": -2.4,
+    "sf_l30_roi": 10.2,
+    "sf_mkt_l30_roi": -3.0,
+    "sf_l30_rec": "29-12",
+    "sf_all_ratio": 4.6,
+    "sf_first_price": -3900,
+    "sf_snapshot": "16:02"
+   },
+   {
+    "date": "2026-12-07",
+    "sport": "NCAAB",
+    "game": "HCU@SELA",
+    "market": "ML",
+    "side": "HCU",
+    "line": null,
+    "price": -113,
+    "bet": "HCU ML",
+    "matchup": "NCAAB - HCU @ SELA - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "16:10",
+    "buckets": [
+     "SF_SIDE",
+     "SF_CONTESTED"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "28-16",
+     "units": "+5.2u",
+     "c": "grey"
+    },
+    "sf_dollars": 1590,
+    "sf_team": 0,
+    "sf_opp": 0,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 2.6,
+    "sf_mkt_rec": "2-4",
+    "sf_mkt_roi": -12.7,
+    "sf_l30_roi": 25.7,
+    "sf_mkt_l30_roi": -45.6,
+    "sf_l30_rec": "1-4",
+    "sf_all_ratio": 2.9,
+    "sf_first_price": -113,
+    "sf_snapshot": "16:02"
+   }
+  ]
+ },
+ "returns": {
+  "date_label": "SUN DEC 6",
+  "day_label": "Sunday",
+  "rows": [
+   {
+    "sport": "NCAAB",
+    "game": "MSM@CAN",
+    "market": "ML",
+    "side": "CAN",
+    "price": 173,
+    "bet": "CAN ML",
+    "matchup": "NCAAB - MSM @ CAN - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "SF_VS_PIN"
+    ],
+    "result": "L",
+    "u": -1.0,
+    "final": "MSM 68, CAN 65",
+    "posted_tier": "PASS",
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "25-16",
+     "units": "+1.2u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "MSM@CAN",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 141.5,
+    "price": -112,
+    "bet": "Over 141.5",
+    "matchup": "NCAAB - MSM @ CAN - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Max",
+    "pin_status": "Flipped",
+    "buckets": [
+     "PIN_MAX",
+     "PIN_FLIPPED",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.12,
+    "final": "68-65 (total 133)",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "WSH@TEN",
+    "market": "SPREAD",
+    "side": "TEN",
+    "line": 3.5,
+    "price": -108,
+    "bet": "Titans +3.5",
+    "matchup": "NFL - WSH @ TEN - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 57,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "WSH 20, TEN 27",
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "18-15",
+     "units": "-1.3u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "WSH@TEN",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 42,
+    "price": -110,
+    "bet": "Under 42",
+    "matchup": "NFL - WSH @ TEN - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 68,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.1,
+    "final": "20-27 (total 47)",
+    "sf_site_rec": {
+     "label": "NFL TOTALS",
+     "record": "12-12",
+     "units": "+1.6u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "WSH@TEN",
+    "market": "ML",
+    "side": "TEN",
+    "price": 172,
+    "bet": "Titans ML",
+    "matchup": "NFL - WSH @ TEN - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 83,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "result": "W",
+    "u": 1.72,
+    "final": "WSH 20, TEN 27",
+    "posted_tier": "PLAY",
+    "sf_site_rec": {
+     "label": "NFL ML",
+     "record": "35-27",
+     "units": "+2.8u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "LAC@TB",
+    "market": "SPREAD",
+    "side": "LAC",
+    "line": 6,
+    "price": -108,
+    "bet": "Chargers +6",
+    "matchup": "NFL - LAC @ TB - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.08,
+    "final": "LAC 12, TB 20",
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "18-15",
+     "units": "-1.3u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "LAC@TB",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 41.5,
+    "price": -110,
+    "bet": "Over 41.5",
+    "matchup": "NFL - LAC @ TB - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.1,
+    "final": "12-20 (total 32)",
+    "sf_site_rec": {
+     "label": "NFL TOTALS",
+     "record": "12-12",
+     "units": "+1.6u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "CIN@CLE",
+    "market": "SPREAD",
+    "side": "CLE",
+    "line": 7,
+    "price": -111,
+    "bet": "Browns +7",
+    "matchup": "NFL - CIN @ CLE - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "SF_VS_PIN"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "CIN 10, CLE 27",
+    "posted_tier": "PASS",
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "18-15",
+     "units": "-1.3u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "CIN@CLE",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 39.5,
+    "price": -112,
+    "bet": "Under 39.5",
+    "matchup": "NFL - CIN @ CLE - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Flipped",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "10-27 (total 37)",
+    "sf_site_rec": {
+     "label": "NFL TOTALS",
+     "record": "12-12",
+     "units": "+1.6u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "GB@NO",
+    "market": "SPREAD",
+    "side": "NO",
+    "line": 6.5,
+    "price": -112,
+    "bet": "Saints +6.5",
+    "matchup": "NFL - GB @ NO - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "SF_VS_PIN"
+    ],
+    "result": "L",
+    "u": -1.12,
+    "final": "GB 33, NO 20",
+    "posted_tier": "PASS",
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "18-15",
+     "units": "-1.3u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "FAIR@MRMK",
+    "market": "ML",
+    "side": "FAIR",
+    "price": 225,
+    "bet": "FAIR ML",
+    "matchup": "NCAAB - FAIR @ MRMK - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 20,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.0,
+    "final": "FAIR 60, MRMK 67",
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "25-16",
+     "units": "+1.2u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "PRIN@NE",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 149.5,
+    "price": -110,
+    "bet": "Over 149.5",
+    "matchup": "NCAAB - PRIN @ NE - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.1,
+    "final": "72-77 (total 149)",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "MRST@IONA",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 125,
+    "price": -110,
+    "bet": "Under 125",
+    "matchup": "NCAAB - MRST @ IONA - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "55-57 (total 112)",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "USI@INST",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 143.5,
+    "price": -110,
+    "bet": "Over 143.5",
+    "matchup": "NCAAB - USI @ INST - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 39,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.1,
+    "final": "65-64 (total 129)",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "WAKE@MASS",
+    "market": "SPREAD",
+    "side": "MASS",
+    "line": 10.5,
+    "price": -111,
+    "bet": "MASS +10.5",
+    "matchup": "NCAAB - WAKE @ MASS - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.11,
+    "final": "WAKE 88, MASS 59",
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "6-2",
+     "units": "+6.6u",
+     "c": "grey"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "JAX@CHI",
+    "market": "SPREAD",
+    "side": "JAX",
+    "line": 3,
+    "price": -107,
+    "bet": "Jaguars +3",
+    "matchup": "NFL - JAX @ CHI - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.07,
+    "final": "JAX 9, CHI 27",
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "18-15",
+     "units": "-1.3u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "JAX@CHI",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 42.5,
+    "price": -108,
+    "bet": "Under 42.5",
+    "matchup": "NFL - JAX @ CHI - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 83,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "9-27 (total 36)",
+    "posted_tier": "PLAY",
+    "sf_site_rec": {
+     "label": "NFL TOTALS",
+     "record": "12-12",
+     "units": "+1.6u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "JAX@CHI",
+    "market": "ML",
+    "side": "JAX",
+    "price": 144,
+    "bet": "Jaguars ML",
+    "matchup": "NFL - JAX @ CHI - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "SF_VS_PIN"
+    ],
+    "result": "L",
+    "u": -1.0,
+    "final": "JAX 9, CHI 27",
+    "posted_tier": "PASS",
+    "sf_site_rec": {
+     "label": "NFL ML",
+     "record": "35-27",
+     "units": "+2.8u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "DET@ATL",
+    "market": "SPREAD",
+    "side": "DET",
+    "line": -6.5,
+    "price": -110,
+    "bet": "Lions -6.5",
+    "matchup": "NFL - DET @ ATL - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "DET 20, ATL 12",
+    "posted_tier": "PLAY",
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "18-15",
+     "units": "-1.3u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "DET@ATL",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 54.5,
+    "price": -110,
+    "bet": "Over 54.5",
+    "matchup": "NFL - DET @ ATL - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.1,
+    "final": "20-12 (total 32)",
+    "sf_site_rec": {
+     "label": "NFL TOTALS",
+     "record": "12-12",
+     "units": "+1.6u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "DET@ATL",
+    "market": "ML",
+    "side": "DET",
+    "price": -312,
+    "bet": "Lions ML",
+    "matchup": "NFL - DET @ ATL - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 94,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "DET 20, ATL 12",
+    "posted_tier": "PLAY",
+    "sf_site_rec": {
+     "label": "NFL ML",
+     "record": "35-27",
+     "units": "+2.8u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "SF@NYG",
+    "market": "SPREAD",
+    "side": "SF",
+    "line": -7.5,
+    "price": -104,
+    "bet": "49ers -7.5",
+    "matchup": "NFL - SF @ NYG - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "SF 33, NYG 23",
+    "posted_tier": "PLAY",
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "18-15",
+     "units": "-1.3u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "SF@NYG",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 47.5,
+    "price": -111,
+    "bet": "Over 47.5",
+    "matchup": "NFL - SF @ NYG - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "33-23 (total 56)",
+    "sf_site_rec": {
+     "label": "NFL TOTALS",
+     "record": "12-12",
+     "units": "+1.6u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "SF@NYG",
+    "market": "ML",
+    "side": "SF",
+    "price": -365,
+    "bet": "49ers ML",
+    "matchup": "NFL - SF @ NYG - 12:00pm CT",
+    "start_ct": "12:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 73,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "SF 33, NYG 23",
+    "posted_tier": "PLAY",
+    "sf_site_rec": {
+     "label": "NFL ML",
+     "record": "35-27",
+     "units": "+2.8u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "NAVY@AF",
+    "market": "SPREAD",
+    "side": "AF",
+    "line": -8.5,
+    "price": -111,
+    "bet": "AF -8.5",
+    "matchup": "NCAAB - NAVY @ AF - 1:00pm CT",
+    "start_ct": "13:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "NAVY 74, AF 88",
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "6-2",
+     "units": "+6.6u",
+     "c": "grey"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "NAVY@AF",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 149.5,
+    "price": -112,
+    "bet": "Over 149.5",
+    "matchup": "NCAAB - NAVY @ AF - 1:00pm CT",
+    "start_ct": "13:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "74-88 (total 162)",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "RID@NIA",
+    "market": "SPREAD",
+    "side": "NIA",
+    "line": -5.5,
+    "price": -110,
+    "bet": "NIA -5.5",
+    "matchup": "NCAAB - RID @ NIA - 1:00pm CT",
+    "start_ct": "13:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 42,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.1,
+    "final": "RID 75, NIA 80",
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "6-2",
+     "units": "+6.6u",
+     "c": "grey"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "SIE@QUIN",
+    "market": "SPREAD",
+    "side": "SIE",
+    "line": -4.5,
+    "price": -114,
+    "bet": "SIE -4.5",
+    "matchup": "NCAAB - SIE @ QUIN - 1:00pm CT",
+    "start_ct": "13:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "SIE 99, QUIN 78",
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "6-2",
+     "units": "+6.6u",
+     "c": "grey"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "SIE@QUIN",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 165.5,
+    "price": -110,
+    "bet": "Over 165.5",
+    "matchup": "NCAAB - SIE @ QUIN - 1:00pm CT",
+    "start_ct": "13:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "99-78 (total 177)",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "SIE@QUIN",
+    "market": "ML",
+    "side": "SIE",
+    "price": -217,
+    "bet": "SIE ML",
+    "matchup": "NCAAB - SIE @ QUIN - 1:00pm CT",
+    "start_ct": "13:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 76,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "SIE 99, QUIN 78",
+    "posted_tier": "PLAY",
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "25-16",
+     "units": "+1.2u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "MVSU@UNT",
+    "market": "SPREAD",
+    "side": "MVSU",
+    "line": 22.5,
+    "price": -108,
+    "bet": "MVSU +22.5",
+    "matchup": "NCAAB - MVSU @ UNT - 3:00pm CT",
+    "start_ct": "15:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "MVSU 60, UNT 67",
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "6-2",
+     "units": "+6.6u",
+     "c": "grey"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "NDSU@WSU",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 148.5,
+    "price": -111,
+    "bet": "Under 148.5",
+    "matchup": "NCAAB - NDSU @ WSU - 3:00pm CT",
+    "start_ct": "15:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.11,
+    "final": "95-86 (total 181)",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "MUR@GT",
+    "market": "SPREAD",
+    "side": "MUR",
+    "line": -9.5,
+    "price": -114,
+    "bet": "MUR -9.5",
+    "matchup": "NCAAB - MUR @ GT - 3:00pm CT",
+    "start_ct": "15:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Flipped",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "MUR 88, GT 77",
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "6-2",
+     "units": "+6.6u",
+     "c": "grey"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "MUR@GT",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 169.5,
+    "price": -109,
+    "bet": "Over 169.5",
+    "matchup": "NCAAB - MUR @ GT - 3:00pm CT",
+    "start_ct": "15:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.09,
+    "final": "88-77 (total 165)",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "UAPB@TA&M",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 169.5,
+    "price": -109,
+    "bet": "Over 169.5",
+    "matchup": "NCAAB - UAPB @ TA&M - 3:00pm CT",
+    "start_ct": "15:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 67,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.09,
+    "final": "42-120 (total 162)",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "MIA@DEN",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 37,
+    "price": -109,
+    "bet": "Under 37",
+    "matchup": "NFL - MIA @ DEN - 3:05pm CT",
+    "start_ct": "15:05",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 82,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "result": "L",
+    "u": -1.09,
+    "final": "10-41 (total 51)",
+    "posted_tier": "PLAY",
+    "sf_site_rec": {
+     "label": "NFL TOTALS",
+     "record": "12-12",
+     "units": "+1.6u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "CAR@MIN",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 44.5,
+    "price": -110,
+    "bet": "Over 44.5",
+    "matchup": "NFL - CAR @ MIN - 3:25pm CT",
+    "start_ct": "15:25",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "17-30 (total 47)",
+    "sf_site_rec": {
+     "label": "NFL TOTALS",
+     "record": "12-12",
+     "units": "+1.6u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "BUF@NE",
+    "market": "SPREAD",
+    "side": "NE",
+    "line": 8.5,
+    "price": -110,
+    "bet": "Patriots +8.5",
+    "matchup": "NFL - BUF @ NE - 3:25pm CT",
+    "start_ct": "15:25",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 94,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70",
+     "SF_VS_PIN"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "BUF 24, NE 26",
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "18-15",
+     "units": "-1.3u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "BUF@NE",
+    "market": "ML",
+    "side": "NE",
+    "price": 351,
+    "bet": "Patriots ML",
+    "matchup": "NFL - BUF @ NE - 3:25pm CT",
+    "start_ct": "15:25",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 100,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70",
+     "SF_VS_PIN"
+    ],
+    "result": "W",
+    "u": 3.51,
+    "final": "BUF 24, NE 26",
+    "posted_tier": "PASS",
+    "sf_site_rec": {
+     "label": "NFL ML",
+     "record": "35-27",
+     "units": "+2.8u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NBA",
+    "game": "ORL@CLE",
+    "market": "ML",
+    "side": "ORL",
+    "price": -107,
+    "bet": "Magic ML",
+    "matchup": "NBA - ORL @ CLE - 5:00pm CT",
+    "start_ct": "17:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "ORL 118, CLE 105",
+    "sf_site_rec": {
+     "label": "NBA ML",
+     "record": "89-43",
+     "units": "+48.3u",
+     "c": "green",
+     "tier": "S"
+    }
+   },
+   {
+    "sport": "NBA",
+    "game": "WSH@NY",
+    "market": "SPREAD",
+    "side": "WSH",
+    "line": 10.5,
+    "price": -111,
+    "bet": "Wizards +10.5",
+    "matchup": "NBA - WSH @ NY - 5:00pm CT",
+    "start_ct": "17:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "WSH 115, NY 112",
+    "sf_site_rec": {
+     "label": "NBA SPREAD",
+     "record": "34-30",
+     "units": "+2.8u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NBA",
+    "game": "LAL@OKC",
+    "market": "SPREAD",
+    "side": "OKC",
+    "line": -1.5,
+    "price": -108,
+    "bet": "Thunder -1.5",
+    "matchup": "NBA - LAL @ OKC - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.08,
+    "final": "LAL 117, OKC 113",
+    "sf_site_rec": {
+     "label": "NBA SPREAD",
+     "record": "34-30",
+     "units": "+2.8u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NBA",
+    "game": "LAL@OKC",
+    "market": "ML",
+    "side": "OKC",
+    "price": -119,
+    "bet": "Thunder ML",
+    "matchup": "NBA - LAL @ OKC - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.19,
+    "final": "LAL 117, OKC 113",
+    "sf_site_rec": {
+     "label": "NBA ML",
+     "record": "89-43",
+     "units": "+48.3u",
+     "c": "green",
+     "tier": "S"
+    }
+   },
+   {
+    "sport": "NBA",
+    "game": "LAC@MIN",
+    "market": "SPREAD",
+    "side": "MIN",
+    "line": -8.5,
+    "price": -111,
+    "bet": "Timberwolves -8.5",
+    "matchup": "NBA - LAC @ MIN - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.11,
+    "final": "LAC 104, MIN 105",
+    "sf_site_rec": {
+     "label": "NBA SPREAD",
+     "record": "34-30",
+     "units": "+2.8u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NBA",
+    "game": "LAC@MIN",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 216.5,
+    "price": -110,
+    "bet": "Under 216.5",
+    "matchup": "NBA - LAC @ MIN - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "104-105 (total 209)",
+    "sf_site_rec": {
+     "label": "NBA TOTALS",
+     "record": "12-20",
+     "units": "-22.6u",
+     "c": "red",
+     "tier": "F"
+    }
+   },
+   {
+    "sport": "NBA",
+    "game": "LAC@MIN",
+    "market": "ML",
+    "side": "MIN",
+    "price": -363,
+    "bet": "Timberwolves ML",
+    "matchup": "NBA - LAC @ MIN - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "LAC 104, MIN 105",
+    "sf_site_rec": {
+     "label": "NBA ML",
+     "record": "89-43",
+     "units": "+48.3u",
+     "c": "green",
+     "tier": "S"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "TLSA@MOST",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 141.5,
+    "price": -110,
+    "bet": "Over 141.5",
+    "matchup": "NCAAB - TLSA @ MOST - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.1,
+    "final": "75-50 (total 125)",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "sport": "NCAAB",
+    "game": "NCSU@TENN",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 146.5,
+    "price": -110,
+    "bet": "Over 146.5",
+    "matchup": "NCAAB - NCSU @ TENN - 6:00pm CT",
+    "start_ct": "18:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 39,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "79-78 (total 157)",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "13-7",
+     "units": "+10.7u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "sport": "NHL",
+    "game": "BUF@SEA",
+    "market": "ML",
+    "side": "BUF",
+    "price": -167,
+    "bet": "Sabres ML",
+    "matchup": "NHL - BUF @ SEA - 7:00pm CT",
+    "start_ct": "19:00",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "L",
+    "u": -1.67,
+    "final": "BUF 3, SEA 5",
+    "sf_site_rec": {
+     "label": "NHL ML",
+     "record": "70-55",
+     "units": "+7.9u",
+     "c": "grey"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "HOU@PIT",
+    "market": "SPREAD",
+    "side": "PIT",
+    "line": 2,
+    "price": -109,
+    "bet": "Steelers +2",
+    "matchup": "NFL - HOU @ PIT - 7:20pm CT",
+    "start_ct": "19:20",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "HOU 10, PIT 13",
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "18-15",
+     "units": "-1.3u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "HOU@PIT",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 36.5,
+    "price": -110,
+    "bet": "Under 36.5",
+    "matchup": "NFL - HOU @ PIT - 7:20pm CT",
+    "start_ct": "19:20",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 80,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "result": "W",
+    "u": 1.0,
+    "final": "10-13 (total 23)",
+    "posted_tier": "PLAY",
+    "sf_site_rec": {
+     "label": "NFL TOTALS",
+     "record": "12-12",
+     "units": "+1.6u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "HOU@PIT",
+    "market": "ML",
+    "side": "PIT",
+    "price": 111,
+    "bet": "Steelers ML",
+    "matchup": "NFL - HOU @ PIT - 7:20pm CT",
+    "start_ct": "19:20",
+    "first_seen": "11:30",
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 95,
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "result": "W",
+    "u": 1.11,
+    "final": "HOU 10, PIT 13",
+    "posted_tier": "PLAY",
+    "sf_site_rec": {
+     "label": "NFL ML",
+     "record": "35-27",
+     "units": "+2.8u",
+     "c": "grey",
+     "tier": "C"
+    }
+   },
+   {
+    "sport": "NFL",
+    "game": "Jaguars at Bears",
+    "market": "ML",
+    "side": "Jaguars",
+    "bet": "Jaguars",
+    "matchup": "Jaguars at Bears",
+    "price": 156,
+    "result": "L",
+    "u": -1,
+    "final": "Jacksonville 9, Chicago 27",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_STRONGWEAK",
+     "SF_SIZED_2"
+    ],
+    "sf_dollars": 99974,
+    "sf_max_vs_usual": 12.7,
+    "kickoff_et": "Sun, Dec 6, 1:00 PM",
+    "flog_tags": [
+     "STRONG_VS_WEAK",
+     "SIZED_2X"
+    ]
+   },
+   {
+    "sport": "NFL",
+    "game": "Panthers at Vikings",
+    "market": "SPREAD",
+    "side": "Vikings -7.5",
+    "bet": "Vikings -7.5",
+    "matchup": "Panthers at Vikings",
+    "price": 117,
+    "result": "W",
+    "u": 1.17,
+    "final": "Carolina 17, Minnesota 30",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_STRONG_UNOPPOSED",
+     "SF_STRONG_VS_OTHER",
+     "SF_SIZED_15"
+    ],
+    "sf_dollars": 4449,
+    "sf_max_vs_usual": 1.5,
+    "kickoff_et": "Sun, Dec 6, 4:25 PM",
+    "flog_tags": [
+     "STRONG_UNOPPOSED",
+     "STRONG_VS_OTHER",
+     "SIZED_15X"
+    ]
+   },
+   {
+    "sport": "NFL",
+    "game": "Bengals at Browns",
+    "market": "ML",
+    "side": "Browns",
+    "bet": "Browns",
+    "matchup": "Bengals at Browns",
+    "price": 300,
+    "result": "W",
+    "u": 3,
+    "final": "Cincinnati 10, Cleveland 27",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_STRONG_VS_OTHER"
+    ],
+    "sf_dollars": 2000,
+    "sf_max_vs_usual": 0.8,
+    "kickoff_et": "Sun, Dec 6, 1:00 PM",
+    "flog_tags": [
+     "STRONG_VS_OTHER"
+    ]
+   },
+   {
+    "sport": "NCAAB",
+    "game": "Maryland Terrapins at Ohio State Buckeyes",
+    "market": "TOTAL",
+    "side": "Under 154.5",
+    "bet": "Under 154.5",
+    "matchup": "Maryland Terrapins at Ohio State Buckeyes",
+    "price": -115,
+    "result": "W",
+    "u": 1,
+    "final": "Maryland 66, Ohio State 65 (total 131)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZED_2"
+    ],
+    "sf_dollars": 24780,
+    "sf_max_vs_usual": 11.4,
+    "kickoff_et": "Sun, Dec 6, 12:00 PM",
+    "flog_tags": [
+     "SIZED_2X"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Bucks at Jazz",
+    "market": "SPREAD",
+    "side": "Bucks +2.5",
+    "bet": "Bucks +2.5",
+    "matchup": "Bucks at Jazz",
+    "price": 104,
+    "result": "L",
+    "u": -1,
+    "final": "Milwaukee 109, Utah 136",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZED_2"
+    ],
+    "sf_dollars": 2857,
+    "sf_max_vs_usual": 4,
+    "kickoff_et": "Sun, Dec 6, 5:10 PM",
+    "flog_tags": [
+     "SIZED_2X"
+    ]
+   },
+   {
+    "sport": "NFL",
+    "game": "Packers at Saints",
+    "market": "SPREAD",
+    "side": "Packers -5.5",
+    "bet": "Packers -5.5",
+    "matchup": "Packers at Saints",
+    "price": -108,
+    "result": "W",
+    "u": 1,
+    "final": "Green Bay 33, New Orleans 20",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZED_2"
+    ],
+    "sf_dollars": 22169,
+    "sf_max_vs_usual": 3.5,
+    "kickoff_et": "Sun, Dec 6, 1:00 PM",
+    "flog_tags": [
+     "SIZED_2X"
+    ]
+   },
+   {
+    "sport": "NCAAB",
+    "game": "Siena Saints at Quinnipiac Bobcats",
+    "market": "ML",
+    "side": "Siena Saints",
+    "bet": "Siena Saints",
+    "matchup": "Siena Saints at Quinnipiac Bobcats",
+    "price": -154,
+    "result": "W",
+    "u": 1,
+    "final": "Siena 99, Quinnipiac 78",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZED_2"
+    ],
+    "sf_dollars": 1803,
+    "sf_max_vs_usual": 2.1,
+    "kickoff_et": "Sun, Dec 6, 2:00 PM",
+    "flog_tags": [
+     "SIZED_2X"
+    ]
+   },
+   {
+    "sport": "NFL",
+    "game": "49ers at Giants",
+    "market": "SPREAD",
+    "side": "49ers -6.5",
+    "bet": "49ers -6.5",
+    "matchup": "49ers at Giants",
+    "price": -122,
+    "result": "W",
+    "u": 1,
+    "final": "San Francisco 33, New York 23",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZED_15"
+    ],
+    "sf_dollars": 10456,
+    "sf_max_vs_usual": 1.7,
+    "kickoff_et": "Sun, Dec 6, 1:00 PM",
+    "flog_tags": [
+     "SIZED_15X"
+    ]
+   },
+   {
+    "sport": "NFL",
+    "game": "Jaguars at Bears",
+    "market": "ML",
+    "side": "Bears",
+    "bet": "Bears",
+    "matchup": "Jaguars at Bears",
+    "price": -156,
+    "result": "W",
+    "u": 1,
+    "final": "Jacksonville 9, Chicago 27",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZED_15",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 213500,
+    "sf_max_vs_usual": 1.7,
+    "kickoff_et": "Sun, Dec 6, 1:00 PM",
+    "flog_tags": [
+     "SIZED_15X",
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NFL",
+    "game": "Bills at Patriots",
+    "market": "ML",
+    "side": "Bills",
+    "bet": "Bills",
+    "matchup": "Bills at Patriots",
+    "price": -376,
+    "result": "L",
+    "u": -3.76,
+    "final": "Buffalo 24, New England 26",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZED_15",
+     "SF_SIZEDUP",
+     "SF_SIZED_2"
+    ],
+    "sf_dollars": 14998,
+    "sf_max_vs_usual": 4.3,
+    "kickoff_et": "Sun, Dec 6, 4:25 PM",
+    "flog_tags": [
+     "SIZED_15X",
+     "SIZED_UP",
+     "SIZED_2X"
+    ]
+   },
+   {
+    "sport": "NCAAB",
+    "game": "Mount St. Mary's Mountaineers at Canisius Golden Griffins",
+    "market": "ML",
+    "side": "Mount St. Mary's Mountaineers",
+    "bet": "Mount St. Mary's Mountaineers",
+    "matchup": "Mount St. Mary's Mountaineers at Canisius Golden Griffins",
+    "price": -185,
+    "result": "W",
+    "u": 1,
+    "final": "Mount St. Mary's 68, Canisius 65",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 1242,
+    "sf_max_vs_usual": 1.4,
+    "kickoff_et": "Sun, Dec 6, 1:00 PM",
+    "flog_tags": [
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Magic at Cavaliers",
+    "market": "TOTAL",
+    "side": "Under 222.5",
+    "bet": "Under 222.5",
+    "matchup": "Magic at Cavaliers",
+    "price": -108,
+    "result": "L",
+    "u": -1.08,
+    "final": "Orlando 118, Cleveland 105 (total 223)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 3000,
+    "sf_max_vs_usual": 1.3,
+    "kickoff_et": "Sun, Dec 6, 6:10 PM",
+    "flog_tags": [
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Lakers at Thunder",
+    "market": "ML",
+    "side": "Thunder",
+    "bet": "Thunder",
+    "matchup": "Lakers at Thunder",
+    "price": 109,
+    "result": "L",
+    "u": -1,
+    "final": "Los Angeles 117, Oklahoma City 113",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 3000,
+    "sf_max_vs_usual": 1.3,
+    "kickoff_et": "Sun, Dec 6, 7:10 PM",
+    "flog_tags": [
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Kings at Nuggets",
+    "market": "TOTAL",
+    "side": "Over 228.5",
+    "bet": "Over 228.5",
+    "matchup": "Kings at Nuggets",
+    "price": -113,
+    "result": "L",
+    "u": -1.13,
+    "final": "Sacramento 102, Denver 115 (total 217)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 3000,
+    "sf_max_vs_usual": 1.3,
+    "kickoff_et": "Sun, Dec 6, 9:10 PM",
+    "flog_tags": [
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Clippers at Timberwolves",
+    "market": "TOTAL",
+    "side": "Over 215.5",
+    "bet": "Over 215.5",
+    "matchup": "Clippers at Timberwolves",
+    "price": -108,
+    "result": "L",
+    "u": -1.08,
+    "final": "LA 104, Minnesota 105 (total 209)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 3000,
+    "sf_max_vs_usual": 1.3,
+    "kickoff_et": "Sun, Dec 6, 7:10 PM",
+    "flog_tags": [
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Wizards at Knicks",
+    "market": "TOTAL",
+    "side": "Under 218.5",
+    "bet": "Under 218.5",
+    "matchup": "Wizards at Knicks",
+    "price": -109,
+    "result": "L",
+    "u": -1.09,
+    "final": "Washington 115, New York 112 (total 227)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 2999,
+    "sf_max_vs_usual": 1.3,
+    "kickoff_et": "Sun, Dec 6, 6:10 PM",
+    "flog_tags": [
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Clippers at Timberwolves",
+    "market": "TOTAL",
+    "side": "Under 217.5",
+    "bet": "Under 217.5",
+    "matchup": "Clippers at Timberwolves",
+    "price": -107,
+    "result": "W",
+    "u": 1,
+    "final": "LA 104, Minnesota 105 (total 209)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 2999,
+    "sf_max_vs_usual": 1.3,
+    "kickoff_et": "Sun, Dec 6, 7:10 PM",
+    "flog_tags": [
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Bucks at Jazz",
+    "market": "SPREAD",
+    "side": "Jazz -2.5",
+    "bet": "Jazz -2.5",
+    "matchup": "Bucks at Jazz",
+    "price": -104,
+    "result": "W",
+    "u": 1,
+    "final": "Milwaukee 109, Utah 136",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_STRONG_UNOPPOSED",
+     "SF_SIZED_2",
+     "SF_SIZED_15",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 24905,
+    "sf_max_vs_usual": 3.3,
+    "kickoff_et": "Sun, Dec 6, 5:12 PM",
+    "flog_tags": [
+     "STRONG_UNOPPOSED",
+     "SIZED_2X",
+     "SIZED_15X",
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NFL",
+    "game": "Panthers at Vikings",
+    "market": "TOTAL",
+    "side": "Over 46.5",
+    "bet": "Over 46.5",
+    "matchup": "Panthers at Vikings",
+    "price": 122,
+    "result": "W",
+    "u": 1.22,
+    "final": "Carolina 17, Minnesota 30 (total 47)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_STRONG_UNOPPOSED"
+    ],
+    "sf_dollars": 9000,
+    "sf_max_vs_usual": 0.2,
+    "kickoff_et": "Sun, Dec 6, 4:25 PM",
+    "flog_tags": [
+     "STRONG_UNOPPOSED"
+    ]
+   },
+   {
+    "sport": "NHL",
+    "game": "Predators at Blues",
+    "market": "ML",
+    "side": "Predators",
+    "bet": "Predators",
+    "matchup": "Predators at Blues",
+    "price": 122,
+    "result": "L",
+    "u": -1,
+    "final": "Nashville 4, St. Louis 5",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_STRONG_VS_OTHER",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 3000,
+    "sf_max_vs_usual": 1.3,
+    "kickoff_et": "Sun, Dec 6, 5:08 PM",
+    "flog_tags": [
+     "STRONG_VS_OTHER",
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NCAAB",
+    "game": "North Carolina State Wolfpack at Tennessee Volunteers",
+    "market": "SPREAD",
+    "side": "North Carolina State Wolfpack +5.5",
+    "bet": "North Carolina State Wolfpack +5.5",
+    "matchup": "North Carolina State Wolfpack at Tennessee Volunteers",
+    "price": -110,
+    "result": "W",
+    "u": 1,
+    "final": "North Carolina State 79, Tennessee 78 (manual)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_STRONGSTRONG"
+    ],
+    "sf_dollars": 2999,
+    "sf_max_vs_usual": 1,
+    "kickoff_et": "Sun, Dec 6, 7:00 PM",
+    "flog_tags": [
+     "STRONG_VS_STRONG"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Magic at Cavaliers",
+    "market": "TOTAL",
+    "side": "Over 220.5",
+    "bet": "Over 220.5",
+    "matchup": "Magic at Cavaliers",
+    "price": -104,
+    "result": "W",
+    "u": 1,
+    "final": "Orlando 118, Cleveland 105 (total 223)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_STRONG_VS_OTHER",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 2550,
+    "sf_max_vs_usual": 1.1,
+    "kickoff_et": "Sun, Dec 6, 6:10 PM",
+    "flog_tags": [
+     "STRONG_VS_OTHER",
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NCAAB",
+    "game": "North Carolina State Wolfpack at Tennessee Volunteers",
+    "market": "SPREAD",
+    "side": "Tennessee Volunteers -4.5",
+    "bet": "Tennessee Volunteers -4.5",
+    "matchup": "North Carolina State Wolfpack at Tennessee Volunteers",
+    "price": -117,
+    "result": "L",
+    "u": -1.17,
+    "final": "North Carolina State 79, Tennessee 78 (manual)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_STRONGSTRONG"
+    ],
+    "sf_dollars": 2105,
+    "sf_max_vs_usual": 0.5,
+    "kickoff_et": "Sun, Dec 6, 7:00 PM",
+    "flog_tags": [
+     "STRONG_VS_STRONG"
+    ]
+   },
+   {
+    "sport": "NFL",
+    "game": "Texans at Steelers",
+    "market": "TOTAL",
+    "side": "Under 36.5",
+    "bet": "Under 36.5",
+    "matchup": "Texans at Steelers",
+    "price": -108,
+    "result": "W",
+    "u": 1,
+    "final": "Houston 10, Pittsburgh 13 (total 23)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_STRONG_UNOPPOSED",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 3120,
+    "sf_max_vs_usual": 1.2,
+    "kickoff_et": "Sun, Dec 6, 8:20 PM",
+    "flog_tags": [
+     "STRONG_UNOPPOSED",
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Lakers at Thunder",
+    "market": "SPREAD",
+    "side": "Thunder +26.5",
+    "bet": "Thunder +26.5",
+    "matchup": "Lakers at Thunder",
+    "price": -1135,
+    "result": "W",
+    "u": 1,
+    "final": "Los Angeles 117, Oklahoma City 113",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZED_2"
+    ],
+    "sf_dollars": 1673,
+    "sf_max_vs_usual": 5.6,
+    "kickoff_et": "Sun, Dec 6, 7:10 PM",
+    "flog_tags": [
+     "SIZED_2X"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Magic at Cavaliers",
+    "market": "ML",
+    "side": "Magic",
+    "bet": "Magic",
+    "matchup": "Magic at Cavaliers",
+    "price": 108,
+    "result": "W",
+    "u": 1.08,
+    "final": "Orlando 118, Cleveland 105",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZED_2"
+    ],
+    "sf_dollars": 3913,
+    "sf_max_vs_usual": 5.4,
+    "kickoff_et": "Sun, Dec 6, 6:10 PM",
+    "flog_tags": [
+     "SIZED_2X"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Clippers at Timberwolves",
+    "market": "ML",
+    "side": "Timberwolves",
+    "bet": "Timberwolves",
+    "matchup": "Clippers at Timberwolves",
+    "price": -245,
+    "result": "W",
+    "u": 1,
+    "final": "LA 104, Minnesota 105",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZED_2"
+    ],
+    "sf_dollars": 9400,
+    "sf_max_vs_usual": 2.3,
+    "kickoff_et": "Sun, Dec 6, 7:10 PM",
+    "flog_tags": [
+     "SIZED_2X"
+    ]
+   },
+   {
+    "sport": "NBA",
+    "game": "Bucks at Jazz",
+    "market": "TOTAL",
+    "side": "Under 231.5",
+    "bet": "Under 231.5",
+    "matchup": "Bucks at Jazz",
+    "price": -111,
+    "result": "L",
+    "u": -1.11,
+    "final": "Milwaukee 109, Utah 136 (total 245)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 2999,
+    "sf_max_vs_usual": 1.3,
+    "kickoff_et": "Sun, Dec 6, 5:12 PM",
+    "flog_tags": [
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NHL",
+    "game": "Predators at Blues",
+    "market": "TOTAL",
+    "side": "Over 6.5",
+    "bet": "Over 6.5",
+    "matchup": "Predators at Blues",
+    "price": -101,
+    "result": "W",
+    "u": 1,
+    "final": "Nashville 4, St. Louis 5 (total 9)",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 2999,
+    "sf_max_vs_usual": 1.3,
+    "kickoff_et": "Sun, Dec 6, 5:08 PM",
+    "flog_tags": [
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NHL",
+    "game": "Predators at Blues",
+    "market": "ML",
+    "side": "Blues",
+    "bet": "Blues",
+    "matchup": "Predators at Blues",
+    "price": -125,
+    "result": "W",
+    "u": 1,
+    "final": "Nashville 4, St. Louis 5",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 8167,
+    "sf_max_vs_usual": 1.2,
+    "kickoff_et": "Sun, Dec 6, 5:08 PM",
+    "flog_tags": [
+     "SIZED_UP"
+    ]
+   },
+   {
+    "sport": "NFL",
+    "game": "Panthers at Vikings",
+    "market": "ML",
+    "side": "Vikings",
+    "bet": "Vikings",
+    "matchup": "Panthers at Vikings",
+    "price": -270,
+    "result": "W",
+    "u": 1,
+    "final": "Carolina 17, Minnesota 30",
+    "buckets": [
+     "SF_CALLED",
+     "SF_CALLED_V2",
+     "SF_SIZEDUP"
+    ],
+    "sf_dollars": 43070,
+    "sf_max_vs_usual": 1.1,
+    "kickoff_et": "Sun, Dec 6, 4:25 PM",
+    "flog_tags": [
+     "SIZED_UP"
+    ]
+   }
+  ]
+ }
+}
