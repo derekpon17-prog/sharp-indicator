@@ -16,7 +16,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 1000,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Alabama State Hornets at Oklahoma Sooners|ML|Oklahoma Sooners": {
    "sport": "CBB",
@@ -32,7 +32,7 @@
    "maxVsUsual": 3.4,
    "maxDollars": 2047,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Avalanche at Islanders|ML|Avalanche": {
    "sport": "NHL",
@@ -95,9 +95,9 @@
     "STRONG_VS_STRONG"
    ],
    "maxVsUsual": 0.6,
-   "maxDollars": 1000,
+   "maxDollars": 2400,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Houston Christian Huskies at Southeastern Louisiana Lions|ML|Houston Christian Huskies": {
    "sport": "CBB",
@@ -113,7 +113,7 @@
    "maxVsUsual": 2.6,
    "maxDollars": 1590,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Houston Christian Huskies at Southeastern Louisiana Lions|SPREAD|Houston Christian Huskies": {
    "sport": "CBB",
@@ -129,6 +129,38 @@
    "maxVsUsual": 2,
    "maxDollars": 1794,
    "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Indiana Hoosiers at Iowa Hawkeyes|SPREAD|Iowa Hawkeyes -1.5": {
+   "sport": "CBB",
+   "matchup": "Indiana Hoosiers at Iowa Hawkeyes",
+   "market": "SPREAD",
+   "pick": "Iowa Hawkeyes -1.5",
+   "kickoffEt": "Mon, Dec 7, 7:00 PM",
+   "firstSeenAt": "2026-12-07T23:13:33.085Z",
+   "firstPrice": "-104",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.4,
+   "maxDollars": 1508,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Devils at Rangers|SPREAD|Rangers +1.5": {
+   "sport": "NHL",
+   "matchup": "Devils at Rangers",
+   "market": "SPREAD",
+   "pick": "Rangers +1.5",
+   "kickoffEt": "Mon, Dec 7, 7:10 PM",
+   "firstSeenAt": "2026-12-07T23:13:33.085Z",
+   "firstPrice": "-178",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.5,
+   "maxDollars": 22517,
+   "opposedSeen": true,
    "snapshots": 1
   }
  }

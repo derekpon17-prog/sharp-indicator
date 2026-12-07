@@ -1,46 +1,26 @@
 {
  "date": "2026-12-07",
- "scannedAt": "2026-12-07T22:02:47.498Z",
+ "scannedAt": "2026-12-07T22:59:50.294Z",
  "sports": {
   "NFL": [
    {
-    "id": "06c80c",
-    "gap": 10.5,
-    "overall": "199-204",
-    "sport": "85-57",
-    "returnPct": 16.6,
-    "last10": "6-4",
+    "id": "12c933",
+    "gap": 26.4,
+    "overall": "25-15",
+    "sport": "8-1",
+    "returnPct": 72.8,
+    "last10": "8-1",
     "bettingBig": false,
     "tonight": [
      {
       "matchup": "Cowboys at Seahawks",
       "market": "ML",
-      "pick": "Cowboys",
-      "line": null,
-      "price": "+245",
-      "dollars": 38930,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.6
-     },
-     {
-      "matchup": "Cowboys at Seahawks",
-      "market": "ML",
       "pick": "Seahawks",
       "line": null,
-      "price": "-223",
-      "dollars": 34260,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.5
-     },
-     {
-      "matchup": "Cowboys at Seahawks",
-      "market": "SPREAD",
-      "pick": "Seahawks -6.5",
-      "line": -6.5,
-      "price": "+113",
-      "dollars": 5672,
-      "vsUsual": 0,
-      "vsUsualAll": 0.1
+      "price": "-233",
+      "dollars": 1400,
+      "vsUsual": 0.6,
+      "vsUsualAll": 0.6
      }
     ]
    },
@@ -77,9 +57,9 @@
      {
       "matchup": "Cowboys at Seahawks",
       "market": "ML",
-      "pick": "Cowboys",
+      "pick": "Seahawks",
       "line": null,
-      "price": "+233",
+      "price": "-233",
       "dollars": 1000,
       "vsUsual": 0.6,
       "vsUsualAll": 1.3
@@ -87,9 +67,9 @@
      {
       "matchup": "Cowboys at Seahawks",
       "market": "ML",
-      "pick": "Seahawks",
+      "pick": "Cowboys",
       "line": null,
-      "price": "-233",
+      "price": "+233",
       "dollars": 1000,
       "vsUsual": 0.6,
       "vsUsualAll": 1.3
@@ -98,6 +78,27 @@
    }
   ],
   "NBA": [
+   {
+    "id": "d3567c",
+    "gap": 3.3,
+    "overall": "12-10",
+    "sport": "11-8",
+    "returnPct": 24.7,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Heat at Pacers",
+      "market": "ML",
+      "pick": "Heat",
+      "line": null,
+      "price": "+152",
+      "dollars": 2583,
+      "vsUsual": 0.7,
+      "vsUsualAll": 0.7
+     }
+    ]
+   },
    {
     "id": "a87a20",
     "gap": 1.9,
@@ -116,6 +117,37 @@
       "dollars": 700,
       "vsUsual": 0.5,
       "vsUsualAll": 1
+     }
+    ]
+   },
+   {
+    "id": "3bdd7e",
+    "gap": 1,
+    "overall": "577-487",
+    "sport": "106-86",
+    "returnPct": 3.5,
+    "last10": "8-2",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Heat at Pacers",
+      "market": "ML",
+      "pick": "Pacers",
+      "line": null,
+      "price": "-149",
+      "dollars": 606,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.4
+     },
+     {
+      "matchup": "Hornets at Raptors",
+      "market": "ML",
+      "pick": "Raptors",
+      "line": null,
+      "price": "-223",
+      "dollars": 1132,
+      "vsUsual": 0.3,
+      "vsUsualAll": 0.8
      }
     ]
    },
@@ -143,14 +175,45 @@
   ],
   "NHL": [
    {
+    "id": "3102d7",
+    "gap": 16.5,
+    "overall": "148-151",
+    "sport": "31-16",
+    "returnPct": 34.2,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Devils at Rangers",
+      "market": "SPREAD",
+      "pick": "Rangers +1.5",
+      "line": 1.5,
+      "price": "-178",
+      "dollars": 712,
+      "vsUsual": 1.1,
+      "vsUsualAll": 0.9
+     }
+    ]
+   },
+   {
     "id": "70be3f",
     "gap": 11.5,
     "overall": "354-288",
     "sport": "34-17",
     "returnPct": 25.4,
     "last10": "7-3",
-    "bettingBig": false,
+    "bettingBig": true,
     "tonight": [
+     {
+      "matchup": "Devils at Rangers",
+      "market": "SPREAD",
+      "pick": "Rangers +1.5",
+      "line": 1.5,
+      "price": "-178",
+      "dollars": 640,
+      "vsUsual": 1.7,
+      "vsUsualAll": 15.6
+     },
      {
       "matchup": "Blue Jackets at Lightning",
       "market": "ML",
@@ -160,6 +223,27 @@
       "dollars": 517,
       "vsUsual": 1.4,
       "vsUsualAll": 12.6
+     }
+    ]
+   },
+   {
+    "id": "85aa98",
+    "gap": 9.3,
+    "overall": "221-200",
+    "sport": "47-29",
+    "returnPct": 18.7,
+    "last10": "8-2",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Devils at Rangers",
+      "market": "SPREAD",
+      "pick": "Rangers +1.5",
+      "line": 1.5,
+      "price": "-178",
+      "dollars": 22517,
+      "vsUsual": 1.5,
+      "vsUsualAll": 8.6
      }
     ]
    },
@@ -194,6 +278,16 @@
     "bettingBig": false,
     "tonight": [
      {
+      "matchup": "Devils at Rangers",
+      "market": "SPREAD",
+      "pick": "Devils -1.5",
+      "line": -1.5,
+      "price": "+170",
+      "dollars": 6516,
+      "vsUsual": 1,
+      "vsUsualAll": 4.4
+     },
+     {
       "matchup": "Blue Jackets at Lightning",
       "market": "SPREAD",
       "pick": "Blue Jackets +2.5",
@@ -207,6 +301,27 @@
    }
   ],
   "CBB": [
+   {
+    "id": "858392",
+    "gap": 8.2,
+    "overall": "97-60",
+    "sport": "7-3",
+    "returnPct": 53,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Indiana Hoosiers at Iowa Hawkeyes",
+      "market": "SPREAD",
+      "pick": "Iowa Hawkeyes -1.5",
+      "line": -1.5,
+      "price": "-104",
+      "dollars": 1508,
+      "vsUsual": 0.4,
+      "vsUsualAll": 0.5
+     }
+    ]
+   },
    {
     "id": "aaedcd",
     "gap": 6.1,
