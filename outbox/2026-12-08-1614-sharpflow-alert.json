@@ -1,0 +1,121 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 4:00pm CT",
+   "sections": [
+    {
+     "heading": "NHL - 6:07PM CT",
+     "picks": [
+      {
+       "eyebrow": "Rangers at Hurricanes",
+       "time": "6:07pm CT",
+       "tag": {
+        "t": "EDGE - HURRICANES",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Hurricanes ML -286",
+       "price": "-286",
+       "for": {
+        "team": "HURRICANES",
+        "rows": [
+         {
+          "team": "Hurricanes",
+          "wallet": "purplegatto #2f2a9e",
+          "wid": "2f2a9e",
+          "market": "ML -300",
+          "mk": "ML",
+          "record": "17-11",
+          "roi": -3.2,
+          "dollars": 4281,
+          "note": "1.6x usual, L10 4-6",
+          "recs": null,
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "same": null,
+          "recLabel": "NHL ML · all-time record"
+         },
+         {
+          "team": "Hurricanes",
+          "wallet": "sirluca888 #36b57a",
+          "wid": "36b57a",
+          "market": "ML -286",
+          "mk": "ML",
+          "record": "25-20",
+          "roi": 24.3,
+          "dollars": 1827,
+          "note": "4.2x usual, L10 6-4",
+          "recs": null,
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NHL ML · all-time record"
+         },
+         {
+          "team": "Hurricanes",
+          "wallet": "nigiri99 #3bdd7e",
+          "wid": "3bdd7e",
+          "market": "ML -376",
+          "mk": "ML",
+          "record": "35-24",
+          "roi": 7.6,
+          "dollars": 1085,
+          "note": "0.2x usual, L10 8-2",
+          "recs": [
+           {
+            "label": "NHL - ALL BETS",
+            "value": "73-44 (+22% ROI)"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN NHL",
+            "value": "11-4 (15 bets) | last 30 days 6-2 (8)",
+            "tag": {
+             "t": "not a press tonight (0.2x)",
+             "c": "grey"
+            }
+           }
+          ],
+          "status": {
+           "t": "HOT (last 10: 8-2)",
+           "c": "gold"
+          },
+          "same": null,
+          "recLabel": "NHL ML · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "HURRICANES",
+         "dollars": 7193,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "25-20 (+24%) wallet on Hurricanes. ",
+        "highlight": "Nothing against it."
+       },
+       "footerLabel": "GREW $1.8K to $2.9K - kickoff in 1h 52m"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
