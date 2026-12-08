@@ -17,7 +17,7 @@
    "maxVsUsual": 4.2,
    "maxDollars": 4281,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 6
   },
   "Blackhawks at Penguins|ML|Penguins": {
    "sport": "NHL",
@@ -34,7 +34,7 @@
    "maxVsUsual": 2.3,
    "maxDollars": 1002,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Spurs at Grizzlies|ML|Grizzlies": {
    "sport": "NBA",
@@ -49,8 +49,8 @@
    ],
    "maxVsUsual": 2.3,
    "maxDollars": 6002,
-   "opposedSeen": false,
-   "snapshots": 1
+   "opposedSeen": true,
+   "snapshots": 2
   },
   "North Dakota State Bison at Idaho Vandals|ML|Idaho Vandals": {
    "sport": "CBB",
@@ -65,6 +65,40 @@
    ],
    "maxVsUsual": 1.2,
    "maxDollars": 1039,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Bruins at Panthers|ML|Bruins": {
+   "sport": "NHL",
+   "matchup": "Bruins at Panthers",
+   "market": "ML",
+   "pick": "Bruins",
+   "kickoffEt": "Tue, Dec 8, 7:08 PM",
+   "firstSeenAt": "2026-12-08T18:52:06.709Z",
+   "firstPrice": "+138",
+   "tags": [
+    "STRONG_VS_OTHER",
+    "SIZED_2X",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 2.3,
+   "maxDollars": 11372,
+   "opposedSeen": true,
+   "snapshots": 3
+  },
+  "Sharks at Kings|ML|Sharks": {
+   "sport": "NHL",
+   "matchup": "Sharks at Kings",
+   "market": "ML",
+   "pick": "Sharks",
+   "kickoffEt": "Wed, Dec 9, 9:40 PM",
+   "firstSeenAt": "2026-12-08T18:52:06.709Z",
+   "firstPrice": "+122",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0,
+   "maxDollars": 1025,
    "opposedSeen": false,
    "snapshots": 1
   }
