@@ -33,6 +33,7 @@ const cold = R.cold;
 const readJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 
 const latest = readJson(OUT + '/latest.json', null);
+R.setWalletSizes(readJson(OUT + '/wallet_sizes.json', {}));   // press + sport records per wallet (Derek, Dec 8 2026: alert cards were missing them)
 if (!latest) { console.log('no latest.json'); process.exit(0); }
 const age = (now - new Date(latest.scannedAt)) / 60000;
 if (!process.env.FAKE_NOW && age > 45) { console.log('snapshot too old', Math.round(age), 'min - skipping'); process.exit(0); }
