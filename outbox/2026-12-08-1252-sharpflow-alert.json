@@ -1,0 +1,358 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 3 new sharp-money sides",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 12:34pm CT",
+   "sections": [
+    {
+     "heading": "NHL - 6:08PM CT",
+     "picks": [
+      {
+       "eyebrow": "Bruins at Panthers",
+       "time": "6:08pm CT",
+       "tag": {
+        "t": "SPLIT - BOTH SIDES",
+        "icon": "⚖️"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Bruins vs Panthers",
+       "price": null,
+       "for": {
+        "team": "BRUINS",
+        "rows": [
+         {
+          "team": "Bruins",
+          "wallet": "nigiri99 #3bdd7e",
+          "wid": "3bdd7e",
+          "market": "ML +127",
+          "mk": "ML",
+          "record": "35-24",
+          "roi": 7.6,
+          "dollars": 11372,
+          "note": "1.7x usual, L10 8-2",
+          "recs": null,
+          "status": {
+           "t": "HOT (last 10: 8-2)",
+           "c": "gold"
+          },
+          "same": null,
+          "recLabel": "NHL ML · all-time record"
+         },
+         {
+          "team": "Bruins",
+          "wallet": "purplegatto #2f2a9e",
+          "wid": "2f2a9e",
+          "market": "ML +122",
+          "mk": "ML",
+          "record": "17-11",
+          "roi": -3.2,
+          "dollars": 6349,
+          "note": "2.3x usual, L10 4-6",
+          "recs": null,
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "same": null,
+          "recLabel": "NHL ML · all-time record"
+         },
+         {
+          "team": "Bruins",
+          "wallet": "justwins #b70cbc",
+          "wid": "b70cbc",
+          "market": "ML +138",
+          "mk": "ML",
+          "record": "11-8",
+          "roi": 48.9,
+          "dollars": 1436,
+          "note": "0.0x usual, L10 6-4",
+          "recs": null,
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NHL ML · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "PANTHERS",
+        "rows": [
+         {
+          "team": "Panthers",
+          "wallet": "toottoot #3102d7",
+          "wid": "3102d7",
+          "market": "ML -127",
+          "mk": "ML",
+          "record": "21-9",
+          "roi": 43.2,
+          "dollars": 636,
+          "note": "1.0x usual, L10 6-4",
+          "recs": null,
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NHL ML · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "BRUINS",
+         "dollars": 19157,
+         "pct": 97,
+         "c": "green"
+        },
+        {
+         "team": "PANTHERS",
+         "dollars": 636,
+         "pct": 3,
+         "c": "grey"
+        }
+       ],
+       "confidence": 4,
+       "callout": {
+        "plain": "Quality wallets on both sides - ",
+        "highlight": "no clean lean here."
+       },
+       "footerLabel": "NEW $13K on Bruins - kickoff in 5h 15m"
+      }
+     ]
+    },
+    {
+     "heading": "NBA - 6:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Celtics at Hawks",
+       "time": "6:10pm CT",
+       "tag": {
+        "t": "NO READ",
+        "icon": "⚠️"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Hawks vs Celtics",
+       "price": null,
+       "for": {
+        "team": "HAWKS",
+        "rows": [
+         {
+          "team": "Hawks",
+          "wallet": "E #a0cff6",
+          "wid": "a0cff6",
+          "market": "ML +163",
+          "mk": "ML",
+          "record": "221-167",
+          "roi": 9.5,
+          "dollars": 956,
+          "note": "1.3x usual, L10 6-4",
+          "recs": null,
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NBA ML · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "CELTICS",
+        "rows": [
+         {
+          "team": "Celtics",
+          "wallet": "B #bc915a",
+          "wid": "bc915a",
+          "market": "SPREAD -5.5 -102",
+          "mk": "SPREAD",
+          "record": "5-5",
+          "roi": -7.1,
+          "dollars": 1501,
+          "note": "0.9x usual, L10 5-5",
+          "recs": null,
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "same": null,
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "HAWKS",
+         "dollars": 956,
+         "pct": 39,
+         "c": "green"
+        },
+        {
+         "team": "CELTICS",
+         "dollars": 1501,
+         "pct": 61,
+         "c": "red"
+        }
+       ],
+       "confidence": 2,
+       "callout": null,
+       "footerLabel": "NEW $956 on Hawks - kickoff in 5h 17m - SITE LOCK: Hawks ML 2u (wallet money behind it)"
+      }
+     ]
+    },
+    {
+     "heading": "NBA - 8:40PM CT",
+     "picks": [
+      {
+       "eyebrow": "Spurs at Grizzlies",
+       "time": "8:40pm CT",
+       "tag": {
+        "t": "NO READ",
+        "icon": "⚠️"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Grizzlies vs Spurs",
+       "price": null,
+       "for": {
+        "team": "GRIZZLIES",
+        "rows": [
+         {
+          "team": "Grizzlies",
+          "wallet": "F #955c26",
+          "wid": "955c26",
+          "market": "ML +307",
+          "mk": "ML",
+          "record": "69-59",
+          "roi": 1.7,
+          "dollars": 6002,
+          "note": "2.3x usual, L10 7-3",
+          "recs": null,
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Grizzlies",
+          "wallet": "B #bc915a",
+          "wid": "bc915a",
+          "market": "SPREAD +8.5 -100",
+          "mk": "SPREAD",
+          "record": "5-5",
+          "roi": -7.1,
+          "dollars": 1500,
+          "note": "0.9x usual, L10 5-5",
+          "recs": null,
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "same": null,
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "SPURS",
+        "rows": [
+         {
+          "team": "Spurs",
+          "wallet": "nigiri99 #3bdd7e",
+          "wid": "3bdd7e",
+          "market": "SPREAD -8.5 -110",
+          "mk": "SPREAD",
+          "record": "40-33",
+          "roi": 2.6,
+          "dollars": 3083,
+          "note": "0.7x usual, L10 7-3",
+          "recs": null,
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": {
+           "opp": false,
+           "detail": "Spurs ML -339"
+          },
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Spurs",
+          "wallet": "nigiri99 #3bdd7e",
+          "wid": "3bdd7e",
+          "market": "ML -339",
+          "mk": "ML",
+          "record": "38-29",
+          "roi": -0.7,
+          "dollars": 1022,
+          "note": "0.2x usual, L10 7-3",
+          "recs": null,
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "same": {
+           "opp": false,
+           "detail": "Spurs SPREAD -8.5 -110"
+          },
+          "recLabel": "NBA ML · all-time record"
+         },
+         {
+          "team": "Spurs",
+          "wallet": "Yerlan69 #770f89",
+          "wid": "770f89",
+          "market": "SPREAD -2.5 -261",
+          "mk": "SPREAD",
+          "record": "6-0",
+          "roi": 67,
+          "dollars": 550,
+          "note": "0.7x usual, L10 8-2",
+          "recs": null,
+          "status": {
+           "t": "HOT (last 10: 8-2)",
+           "c": "gold"
+          },
+          "same": null,
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "GRIZZLIES",
+         "dollars": 7502,
+         "pct": 62,
+         "c": "green"
+        },
+        {
+         "team": "SPURS",
+         "dollars": 4655,
+         "pct": 38,
+         "c": "red"
+        }
+       ],
+       "confidence": 2,
+       "callout": null,
+       "footerLabel": "NEW $3.6K on Spurs - kickoff in 7h 47m - SITE LOCK: Spurs ML 1u (wallet money AGAINST it)"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
