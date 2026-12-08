@@ -79,7 +79,10 @@ try {
 
 const fresh = []; // sides to announce
 for (const s of sides) {
-  const prev = st.sides[s.key] != null ? st.sides[s.key].d : (seeded[s.key] != null ? seeded[s.key] : null);
+  // prev = the larger of what an earlier alert run saw and what a pre-game card already showed, so money a card just carded
+  // does not come back as a "grew" alert (Dec 8 2026: Hurricanes ML went out on the NHL card and again as an alert).
+  const pa = st.sides[s.key] != null ? st.sides[s.key].d : null, pc = seeded[s.key] != null ? seeded[s.key] : null;
+  const prev = pa == null ? pc : (pc == null ? pa : Math.max(pa, pc));
   const isNew = prev == null, grew = prev != null && s.good >= prev * 1.5 && s.good - prev >= MIN_DOLLARS;
   if (st.baselined && (isNew || grew)) fresh.push({ ...s, prev });
   st.sides[s.key] = { d: s.good, t: st.sides[s.key] ? st.sides[s.key].t : now.toISOString(), a: (st.baselined && (isNew || grew)) ? now.toISOString() : (st.sides[s.key] || {}).a };

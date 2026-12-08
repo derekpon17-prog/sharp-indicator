@@ -134,8 +134,8 @@ function polyRecordLine() {
 }
 const polyFor = (sp, matchup, grp, r) => R.polyFor(POLY, sp, matchup, grp, r);
 const siteLockOf = (latest, sp, matchup, grp) => R.siteLockTxt(latest.plays, sp, matchup, grp);
-function buildCards(sp, latest, flags, before) { // before: optional Date - only include tickets starting earlier than this (for an outlier/one-off card, so it doesn't swallow the main slate too)
-  const tickets = (latest.tickets || []).filter(t => t.sport === sp).map(t => ({ ...t, st: startUtc(t.kickoffEt) })).filter(t => t.st && t.st > now && (!before || t.st < before));
+function buildCards(sp, latest, flags, before, after) { // before: optional Date - only include tickets starting earlier than this (for an outlier/one-off card, so it doesn't swallow the main slate too)
+  const tickets = (latest.tickets || []).filter(t => t.sport === sp).map(t => ({ ...t, st: startUtc(t.kickoffEt) })).filter(t => t.st && t.st > now && (!before || t.st < before) && (!after || t.st >= after));
   const games = {};
   for (const t of tickets) (games[t.matchup + '|' + t.market] ||= []).push(t);
   const tails = new Set((flags.sides || []).filter(s => s.tail).map(s => [s.matchup, s.market, s.pick].join('|')));
@@ -345,7 +345,9 @@ function buildPolyCard(sp, latest, before, firstStart, outlier) {
     const sp = outlier ? token.slice(0, -'_OUTLIER'.length) : token;
     const cluster = clusterStarts(startsAll[sp] || []);
     const before = outlier ? cluster.mainStart : null;
-    const res = buildCards(sp, latest, flags, before);
+    // main card leaves out the one-off games that get their own _OUTLIER card (Dec 8 2026: NBA 6:10pm sides were on both)
+    const after = !outlier && cluster.outliers.length ? cluster.mainStart : null;
+    const res = buildCards(sp, latest, flags, before, after);
     if (!res || !res.cards || !res.cards.length) { console.log(token, 'no sides over threshold yet - will retry next run'); continue; }
     const firstSt = outlier ? cluster.outliers[0] : cluster.mainStart;
     const first = firstSt ? ctTime(firstSt) : '';
