@@ -17,7 +17,7 @@
    "maxVsUsual": 4.2,
    "maxDollars": 4281,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 9
   },
   "Blackhawks at Penguins|ML|Penguins": {
    "sport": "NHL",
@@ -34,7 +34,7 @@
    "maxVsUsual": 2.3,
    "maxDollars": 1002,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Spurs at Grizzlies|ML|Grizzlies": {
    "sport": "NBA",
@@ -50,7 +50,7 @@
    "maxVsUsual": 2.3,
    "maxDollars": 6002,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "North Dakota State Bison at Idaho Vandals|ML|Idaho Vandals": {
    "sport": "CBB",
@@ -66,7 +66,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 1039,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Bruins at Panthers|ML|Bruins": {
    "sport": "NHL",
@@ -84,7 +84,7 @@
    "maxVsUsual": 2.3,
    "maxDollars": 11372,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 6
   },
   "Sharks at Kings|ML|Sharks": {
    "sport": "NHL",
@@ -100,6 +100,54 @@
    "maxVsUsual": 0,
    "maxDollars": 1025,
    "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Rangers at Hurricanes|TOTAL|Over 6.5": {
+   "sport": "NHL",
+   "matchup": "Rangers at Hurricanes",
+   "market": "TOTAL",
+   "pick": "Over 6.5",
+   "kickoffEt": "Tue, Dec 8, 7:07 PM",
+   "firstSeenAt": "2026-12-08T22:13:54.701Z",
+   "firstPrice": "+108",
+   "tags": [
+    "STRONG_VS_STRONG"
+   ],
+   "maxVsUsual": 0.8,
+   "maxDollars": 5368,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Rangers at Hurricanes|TOTAL|Under 6.5": {
+   "sport": "NHL",
+   "matchup": "Rangers at Hurricanes",
+   "market": "TOTAL",
+   "pick": "Under 6.5",
+   "kickoffEt": "Tue, Dec 8, 7:07 PM",
+   "firstSeenAt": "2026-12-08T22:13:54.701Z",
+   "firstPrice": "-108",
+   "tags": [
+    "STRONG_VS_STRONG"
+   ],
+   "maxVsUsual": 2.1,
+   "maxDollars": 1040,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Celtics at Hawks|ML|Celtics": {
+   "sport": "NBA",
+   "matchup": "Celtics at Hawks",
+   "market": "ML",
+   "pick": "Celtics",
+   "kickoffEt": "Tue, Dec 8, 7:10 PM",
+   "firstSeenAt": "2026-12-08T22:13:54.701Z",
+   "firstPrice": "-178",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 4.3,
+   "maxDollars": 3000,
+   "opposedSeen": true,
    "snapshots": 1
   }
  }
