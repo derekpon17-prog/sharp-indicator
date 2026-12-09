@@ -6,11 +6,10 @@ A scorecard is a dict:
   "bet": "Hornets -1.5", "price": "-109",
   "pinnacle": {"tier": "STRONG", "line1": "...", "line2": "..."} or null,
   "vegas": {"strength": 94, "line1": "...", "bets": 22, "money": 25} or null,
-  "novig": {"tier": "LEAN"|"STRONG"|"NEUTRAL"|"AGAINST", "line1": "...", "line2": "..."} or null,
   "record_label": "PINNACLE STRONG + VEGAS 70+ RECORD", "record": "12-8 · +3.1u · 14%",
   "checked": "Checked 6:08pm CT"
 }
-Agreement count = Pinnacle present (STRONG/MAX) + Vegas strength >= 70 + Novig LEAN/STRONG.
+Agreement count = Pinnacle present (STRONG/MAX) + Vegas strength >= 70. Novig was removed on Dec 8 2026.
 """
 import html, os
 
@@ -22,16 +21,15 @@ def e(x):
 def agreement(c):
     p = bool(c.get("pinnacle"))
     v = bool(c.get("vegas")) and (c["vegas"].get("strength") or 0) >= 70
-    n = bool(c.get("novig")) and str(c["novig"].get("tier", "")).upper() in ("LEAN", "STRONG")
-    return p, v, n
+    return p, v
 
 def panel(label, color, big, big_color, body):
     return f'''<div class="panel"><div class="pl"><div class="lab" style="color:{color}">{e(label)}</div>
 <div class="big" style="color:{big_color}">{e(big)}</div></div><div class="pb">{body}</div></div>'''
 
 def card_html(c):
-    p, v, n = agreement(c)
-    count = p + v + n
+    p, v = agreement(c)
+    count = p + v
     seg = lambda on, col: f'<div class="seg" style="background:{col if on else "#1B212B"};{"" if on else "border:1px solid #263041;"}"></div>'
     panels = []
     if c.get("pinnacle"):
@@ -53,14 +51,6 @@ def card_html(c):
                             f'<div>{e(vc.get("line1"))}</div>' + (f'<div class="bars">{bars}</div>' if bars else "")))
     else:
         panels.append(panel("VEGAS", BLUE, "NO SIGNAL", GREY, '<div class="muted">No Vegas signal on this side</div>'))
-    if c.get("novig"):
-        nc = c["novig"]
-        t = str(nc.get("tier", "NEUTRAL")).upper()
-        col = "#E8ECF2" if t in ("LEAN", "STRONG") else ("#FF8A65" if t == "AGAINST" else GREY)
-        panels.append(panel("NOVIG", GREEN, t, col,
-                            f'<div>{e(nc.get("line1"))}</div><div class="muted">{e(nc.get("line2"))}</div>'))
-    else:
-        panels.append(panel("NOVIG", GREEN, "NO DATA", GREY, '<div class="muted">No Novig book read for this market</div>'))
     top = "TOP PLAY" if count >= 2 else "SIGNAL"
     return f'''<!doctype html><html lang="en"><head><meta charset="utf-8">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -96,8 +86,8 @@ body{{margin:0;background:#0B0E13}}
 <div class="row"><div class="brand">SHARP SIGNALS · {top}</div><div class="meta">{e(c.get("sport"))} · {e(c.get("date"))} · {e(c.get("start"))}</div></div>
 <div style="display:flex;flex-direction:column;gap:10px"><div class="match">{e(c.get("matchup"))}</div>
 <div class="bet"><div class="betname">{e(c.get("bet"))}</div><div class="price">{e(c.get("price"))}</div></div></div>
-<div style="display:flex;flex-direction:column;gap:10px"><div class="agree"><div>SIGNAL AGREEMENT</div><div style="color:#E8ECF2">{count} OF 3</div></div>
-<div class="segs">{seg(p, GOLD)}{seg(v, BLUE)}{seg(n, GREEN)}</div></div>
+<div style="display:flex;flex-direction:column;gap:10px"><div class="agree"><div>SIGNAL AGREEMENT</div><div style="color:#E8ECF2">{count} OF 2</div></div>
+<div class="segs">{seg(p, GOLD)}{seg(v, BLUE)}</div></div>
 <div class="panels">{"".join(panels)}</div>
 <div class="foot"><div style="display:flex;flex-direction:column;gap:4px"><div class="rl">{e(c.get("record_label") or "SIGNAL RECORD")}</div>
 <div class="rec">{e(c.get("record") or "tracking started Oct 21")}</div></div>
@@ -191,7 +181,7 @@ def board_html(c):
     """NFL Props Tier A board (design A, Oct 22). Card dict:
     {"brand","title","subtitle","sections":[{"heading","picks":[{"player","market","side":"U"|"O","line":43.5,
       "book":"FD","price":-113,"model":61,"pin":"LEAN+STRONG agrees"|"against LEAN"|null,"pf":"U65"|null,
-      "novig":{"pct":48,"state":"agree"|"neutral"|"disagree"}|null,"note":"Q ankle, void if out"|null}]}],"footer"}
+      "note":"Q ankle, void if out"|null}]}],"footer"}
     Break-even is computed from the price here, so it cannot be mis-stated."""
     def be(p):
         p = float(p)
@@ -257,18 +247,12 @@ def board_html(c):
             else:
                 pc = chip("PIN not posted", GREY)
             pf = chip("PF " + str(p["pf"]), BLUE) if p.get("pf") else ""
-            nv = p.get("novig")
-            if nv:
-                col = {"agree": GREEN, "neutral": GREY, "disagree": RED}.get(str(nv.get("state")), GREY)
-                nc = chip(f'NOVIG {nv.get("pct")}% {nv.get("state")}', col)
-            else:
-                nc = chip("NOVIG -", GREY)
             note = chip(p["note"], ORANGE) if p.get("note") else ""
             edge = m - b
             ptxt = f'{price:+.0f}'
             rows += (f'<div class="pr"><div class="pn">{i}</div>'
                      f'<div><div class="pt">{e(p.get("player"))} <span class="pp">{side}{e(p.get("line"))} {e(p.get("market"))}</span></div>'
-                     f'<div class="cs">{pc}{pf}{nc}{note}</div></div>'
+                     f'<div class="cs">{pc}{pf}{note}</div></div>'
                      f'<div><div class="pm"><span class="bk">{e(p.get("book"))} {ptxt}</span><span class="mp">{m:.0f}%</span></div>'
                      f'<div class="bt"><div class="bf" style="width:{min(m,100):.0f}%;background:{GREEN}"></div><div class="tick" style="left:{b:.1f}%"></div></div>'
                      f'<div class="ed">edge {edge:+.0f} pts</div></div></div>')
