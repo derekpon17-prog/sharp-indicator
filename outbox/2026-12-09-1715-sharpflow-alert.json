@@ -1,0 +1,89 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 5:00pm CT",
+   "sections": [
+    {
+     "heading": "CBB - 6:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Eastern Michigan Eagles at Toledo Rockets",
+       "time": "6:00pm CT",
+       "tag": {
+        "t": "EDGE - Over",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "Over 144.5 -113",
+       "price": "-113",
+       "for": {
+        "team": "Over",
+        "rows": [
+         {
+          "team": "Over",
+          "wallet": "ic4cream #bc44b0",
+          "wid": "bc44b0",
+          "market": "OVER 144.5 -113",
+          "mk": "TOTAL",
+          "record": "25-12",
+          "roi": 38.9,
+          "dollars": 600,
+          "note": "0.9x usual, L10 7-3",
+          "recs": [
+           {
+            "label": "CBB - ALL BETS",
+            "value": "39-20 (+44% ROI)"
+           },
+           {
+            "label": "CBB TOTALS - ALL BETS",
+            "value": "25-12 (+39% ROI) | last 30 days 22-12 (+37%)"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN CBB",
+            "value": "9-2 (11 bets) | last 30 days 7-2 (9)",
+            "tag": {
+             "t": "not a press tonight (0.9x)",
+             "c": "grey"
+            }
+           }
+          ],
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "CBB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Over",
+         "dollars": 600,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 8,
+       "callout": {
+        "plain": "25-12 (+39%) wallet on Over. ",
+        "highlight": "Nothing against it."
+       },
+       "footerLabel": "NEW $600 on Over 144.5 - kickoff in 45 min"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
