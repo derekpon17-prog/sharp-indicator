@@ -150,10 +150,16 @@ const setWalletSizes = o => { SIZES = o && typeof o === 'object' ? o : {}; };
 // the right of the row. SharpFlow does not split press records by bet type, so press is by sport only. Under 10 bets = thin.
 const sizeLine = t => {
   const sp = String(t.sport || '').toUpperCase(), e = SIZES[t.wid] && SIZES[t.wid][sp];
-  if (!e) return null;
+  // Bet-type record line (Derek, Dec 9 2026): this wallet's record in the SPORT + MARKET (e.g. CBB TOTALS), all time and last 30 days.
+  // Comes from the ticket itself (mktRecord / mktL30Rec), so it shows even when wallet_sizes.json has nothing for the wallet.
+  const mkLine = t.mktRecord ? { label: sp + ' ' + (t.market === 'ML' ? 'MONEYLINES' : t.market === 'SPREAD' ? 'SPREADS' : 'TOTALS') + ' - ALL BETS',
+    value: t.mktRecord + (t.mktRoi != null ? ' (' + (t.mktRoi > 0 ? '+' : '') + Math.round(t.mktRoi) + '% ROI)' : '') +
+      (t.mktL30Rec ? ' | last 30 days ' + t.mktL30Rec + (t.mktL30Roi != null ? ' (' + (t.mktL30Roi > 0 ? '+' : '') + Math.round(t.mktL30Roi) + '%)' : '') : '') } : null;
+  if (!e) return mkLine ? [mkLine] : null;
   const vs = +t.vsUsual || 0, tonight = vs >= 1.5 ? { t: 'PRESSING TONIGHT ' + vs.toFixed(1) + 'x', c: 'orange' } : { t: 'not a press tonight (' + vs.toFixed(1) + 'x)', c: 'grey' };
   const lines = [];
   if (e.sport && e.sport.record) lines.push({ label: sp + ' - ALL BETS', value: e.sport.record + (e.sport.roi != null ? ' (' + (e.sport.roi > 0 ? '+' : '') + Math.round(e.sport.roi) + '% ROI)' : '') });
+  if (mkLine) lines.push(mkLine);
   if (e.press) {
     const n = +e.press.n || 0, l30 = e.pressL30 && +e.pressL30.n ? ' | last 30 days ' + e.pressL30.record + ' (' + e.pressL30.n + ')' : '';
     lines.push({ label: 'WHEN PRESSING (1.5x+ usual) IN ' + sp, value: n ? e.press.record + ' (' + n + (n < 10 ? ' bets, thin)' : ' bets)') + l30 : 'no press bets yet', tag: tonight });
