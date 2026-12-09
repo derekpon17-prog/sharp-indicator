@@ -1,6 +1,6 @@
 {
  "date": "2026-12-09",
- "scannedAt": "2026-12-09T15:32:20.383Z",
+ "scannedAt": "2026-12-09T18:19:28.263Z",
  "sports": {
   "NFL": [
    {
@@ -71,6 +71,27 @@
   ],
   "NHL": [
    {
+    "id": "3bdd7e",
+    "gap": 7.5,
+    "overall": "609-505",
+    "sport": "79-48",
+    "returnPct": 20,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Red Wings at Devils",
+      "market": "SPREAD",
+      "pick": "Devils",
+      "line": 1.5,
+      "price": "-426",
+      "dollars": 799,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.5
+     }
+    ]
+   },
+   {
     "id": "0cd77e",
     "gap": 7.3,
     "overall": "377-364",
@@ -82,7 +103,7 @@
      {
       "matchup": "Red Wings at Devils",
       "market": "SPREAD",
-      "pick": "Devils -1.5",
+      "pick": "Devils",
       "line": -1.5,
       "price": "+127",
       "dollars": 995,
@@ -109,6 +130,16 @@
       "dollars": 770,
       "vsUsual": 1.6,
       "vsUsualAll": 0.4
+     },
+     {
+      "matchup": "Golden Knights at Senators",
+      "market": "ML",
+      "pick": "Golden Knights",
+      "line": null,
+      "price": "+102",
+      "dollars": 678,
+      "vsUsual": 1.4,
+      "vsUsualAll": 0.3
      }
     ]
    }
@@ -136,6 +167,27 @@
     ]
    },
    {
+    "id": "51176e",
+    "gap": 12.8,
+    "overall": "283-242",
+    "sport": "8-4",
+    "returnPct": 37,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Michigan State Spartans at Maryland Terrapins",
+      "market": "SPREAD",
+      "pick": "Maryland Terrapins +4.5",
+      "line": 4.5,
+      "price": "-111",
+      "dollars": 3000,
+      "vsUsual": 1,
+      "vsUsualAll": 2.5
+     }
+    ]
+   },
+   {
     "id": "bc44b0",
     "gap": 11,
     "overall": "357-291",
@@ -153,6 +205,37 @@
       "dollars": 846,
       "vsUsual": 1.2,
       "vsUsualAll": 0.6
+     },
+     {
+      "matchup": "Utah State Aggies at BYU Cougars",
+      "market": "TOTAL",
+      "pick": "Under 164.5",
+      "line": 164.5,
+      "price": "-104",
+      "dollars": 787,
+      "vsUsual": 1.2,
+      "vsUsualAll": 0.5
+     }
+    ]
+   },
+   {
+    "id": "ef68ca",
+    "gap": 2.1,
+    "overall": "140-122",
+    "sport": "25-20",
+    "returnPct": 17.6,
+    "last10": "3-7",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Washington State Cougars at Weber State Wildcats",
+      "market": "SPREAD",
+      "pick": "Weber State Wildcats",
+      "line": null,
+      "price": null,
+      "dollars": 3020,
+      "vsUsual": 1.9,
+      "vsUsualAll": 1.9
      }
     ]
    }

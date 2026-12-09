@@ -1,7 +1,96 @@
 {
  "date": "2026-12-09",
- "scannedAt": "2026-12-09T15:32:20.383Z",
+ "scannedAt": "2026-12-09T18:19:28.263Z",
  "sides": [
+  {
+   "tail": false,
+   "sport": "CBB",
+   "matchup": "Washington State Cougars at Weber State Wildcats",
+   "market": "SPREAD",
+   "pick": "Weber State Wildcats",
+   "kickoffEt": "Wed, Dec 9, 2:00 PM",
+   "dollars": 3020,
+   "oppDollars": 0,
+   "wallets": 1,
+   "maxVsUsual": 1.9,
+   "leanCounted": 0,
+   "oppCounted": 0,
+   "oppCountedWallets": 0,
+   "size": "1.5x and up",
+   "mktRecord": "0-2",
+   "mktRoi": -100,
+   "l30Roi": 8.8,
+   "contested": false,
+   "sfPoints": 18,
+   "parts": {
+    "money": 8,
+    "sizing": 7,
+    "quality": 0,
+    "pooled": 0,
+    "unopposed": 3,
+    "contested": 0
+   }
+  },
+  {
+   "tail": false,
+   "sport": "NHL",
+   "matchup": "Red Wings at Devils",
+   "market": "SPREAD",
+   "pick": "Devils",
+   "kickoffEt": "Wed, Dec 9, 7:10 PM",
+   "dollars": 1794,
+   "oppDollars": 0,
+   "wallets": 2,
+   "maxVsUsual": 0.6,
+   "leanCounted": 1794,
+   "oppCounted": 770,
+   "oppCountedWallets": 1,
+   "price": "+127",
+   "size": "0.5x",
+   "mktRecord": "15-15",
+   "mktRoi": 22.5,
+   "l30Roi": 44.4,
+   "contested": false,
+   "sfPoints": 17,
+   "parts": {
+    "money": 4,
+    "sizing": 0,
+    "quality": 6,
+    "pooled": 4,
+    "unopposed": 3,
+    "contested": 0
+   }
+  },
+  {
+   "tail": false,
+   "sport": "CBB",
+   "matchup": "Michigan State Spartans at Maryland Terrapins",
+   "market": "SPREAD",
+   "pick": "Maryland Terrapins +4.5",
+   "kickoffEt": "Wed, Dec 9, 8:30 PM",
+   "dollars": 3000,
+   "oppDollars": 0,
+   "wallets": 1,
+   "maxVsUsual": 1,
+   "leanCounted": 3000,
+   "oppCounted": 0,
+   "oppCountedWallets": 0,
+   "price": "-111",
+   "size": "1x",
+   "mktRecord": "3-2",
+   "mktRoi": 14.7,
+   "l30Roi": 49.4,
+   "contested": false,
+   "sfPoints": 11,
+   "parts": {
+    "money": 8,
+    "sizing": 0,
+    "quality": 0,
+    "pooled": 0,
+    "unopposed": 3,
+    "contested": 0
+   }
+  },
   {
    "tail": false,
    "sport": "NFL",
@@ -81,5 +170,22 @@
    "maxVsUsual": 0.3
   }
  ],
- "sizedUp": []
+ "sizedUp": [
+  {
+   "matchup": "Washington State Cougars at Weber State Wildcats",
+   "market": "SPREAD",
+   "pick": "Weber State Wildcats",
+   "kickoffEt": "Wed, Dec 9, 2:00 PM",
+   "sport": "CBB",
+   "dollars": 3020,
+   "vsUsual": 1.9,
+   "size": "1.5x and up",
+   "form": "L10 3-7",
+   "l30Roi": 8.8,
+   "mktRecord": "0-2",
+   "mktRoi": -100,
+   "opposed": "unopposed",
+   "fp": "19-17|2116|0-2"
+  }
+ ]
 }
