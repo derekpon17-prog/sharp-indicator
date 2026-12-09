@@ -1,12 +1,33 @@
 {
- "date": "2026-12-08",
- "scannedAt": "2026-12-08T23:03:17.362Z",
+ "date": "2026-12-09",
+ "scannedAt": "2026-12-09T15:32:20.383Z",
  "sports": {
   "NFL": [
    {
+    "id": "2f2a9e",
+    "gap": 8.4,
+    "overall": "541-525",
+    "sport": "29-20",
+    "returnPct": 27.8,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Vikings at Patriots",
+      "market": "ML",
+      "pick": "Patriots",
+      "line": null,
+      "price": "+223",
+      "dollars": 3367,
+      "vsUsual": 0.3,
+      "vsUsualAll": 0.3
+     }
+    ]
+   },
+   {
     "id": "5fcee5",
     "gap": 8.2,
-    "overall": "361-209",
+    "overall": "365-211",
     "sport": "68-27",
     "returnPct": 4.7,
     "last10": "7-3",
@@ -18,303 +39,76 @@
       "pick": "Vikings",
       "line": null,
       "price": "-223",
-      "dollars": 1682,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.8
+      "dollars": 6433,
+      "vsUsual": 0.9,
+      "vsUsualAll": 3.9
      }
     ]
    }
   ],
   "NBA": [
    {
-    "id": "770f89",
-    "gap": 7.3,
-    "overall": "8-3",
-    "sport": "8-2",
-    "returnPct": 53.4,
-    "last10": "8-2",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Spurs at Grizzlies",
-      "market": "SPREAD",
-      "pick": "Spurs -2.5",
-      "line": -2.5,
-      "price": "-261",
-      "dollars": 550,
-      "vsUsual": 0.7,
-      "vsUsualAll": 0
-     }
-    ]
-   },
-   {
-    "id": "3da1a1",
-    "gap": 4.9,
-    "overall": "63-61",
-    "sport": "49-39",
-    "returnPct": 21.2,
-    "last10": "6-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Celtics at Hawks",
-      "market": "ML",
-      "pick": "Hawks",
-      "line": null,
-      "price": "+178",
-      "dollars": 15063,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.3
-     },
-     {
-      "matchup": "Celtics at Hawks",
-      "market": "SPREAD",
-      "pick": "Hawks +5.5",
-      "line": 5.5,
-      "price": "-104",
-      "dollars": 10105,
-      "vsUsual": 0.8,
-      "vsUsualAll": 0.9
-     }
-    ]
-   },
-   {
     "id": "a0cff6",
     "gap": 3.4,
-    "overall": "1087-959",
-    "sport": "542-416",
-    "returnPct": 8.4,
-    "last10": "6-4",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Celtics at Hawks",
-      "market": "ML",
-      "pick": "Hawks",
-      "line": null,
-      "price": "+164",
-      "dollars": 986,
-      "vsUsual": 1.4,
-      "vsUsualAll": 0.3
-     },
-     {
-      "matchup": "Celtics at Hawks",
-      "market": "ML",
-      "pick": "Celtics",
-      "line": null,
-      "price": "-178",
-      "dollars": 1165,
-      "vsUsual": 1.6,
-      "vsUsualAll": 0.4
-     }
-    ]
-   },
-   {
-    "id": "3bdd7e",
-    "gap": 1.1,
-    "overall": "594-493",
-    "sport": "111-88",
-    "returnPct": 3.7,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Spurs at Grizzlies",
-      "market": "ML",
-      "pick": "Spurs",
-      "line": null,
-      "price": "-337",
-      "dollars": 2322,
-      "vsUsual": 0.5,
-      "vsUsualAll": 1.5
-     },
-     {
-      "matchup": "Spurs at Grizzlies",
-      "market": "SPREAD",
-      "pick": "Spurs -2.5",
-      "line": null,
-      "price": null,
-      "dollars": 4241,
-      "vsUsual": 0.7,
-      "vsUsualAll": 2
-     }
-    ]
-   },
-   {
-    "id": "bc915a",
-    "gap": 0,
-    "overall": "13-9",
-    "sport": "13-9",
-    "returnPct": 9.9,
+    "overall": "1089-961",
+    "sport": "544-418",
+    "returnPct": 9.5,
     "last10": "5-5",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Celtics at Hawks",
-      "market": "SPREAD",
-      "pick": "Celtics -5.5",
-      "line": -5.5,
-      "price": "-102",
-      "dollars": 1501,
-      "vsUsual": 0.9,
-      "vsUsualAll": 1.8
-     },
-     {
-      "matchup": "Spurs at Grizzlies",
-      "market": "SPREAD",
-      "pick": "Grizzlies +8.5",
-      "line": 8.5,
-      "price": "-100",
-      "dollars": 1500,
-      "vsUsual": 0.9,
-      "vsUsualAll": 1.8
+      "matchup": "Pistons at 76ers",
+      "market": "ML",
+      "pick": "76ers",
+      "line": null,
+      "price": "-163",
+      "dollars": 867,
+      "vsUsual": 1.2,
+      "vsUsualAll": 0.3
      }
     ]
    }
   ],
   "NHL": [
    {
-    "id": "2a8409",
-    "gap": 17.6,
-    "overall": "304-316",
-    "sport": "6-3",
-    "returnPct": 6.3,
-    "last10": "6-3",
+    "id": "0cd77e",
+    "gap": 7.3,
+    "overall": "377-364",
+    "sport": "50-36",
+    "returnPct": 15.3,
+    "last10": "8-2",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Rangers at Hurricanes",
-      "market": "TOTAL",
-      "pick": "Over 6.5",
-      "line": 6.5,
-      "price": "+108",
-      "dollars": 5368,
-      "vsUsual": 0.8,
-      "vsUsualAll": 0.7
+      "matchup": "Red Wings at Devils",
+      "market": "SPREAD",
+      "pick": "Devils -1.5",
+      "line": -1.5,
+      "price": "+127",
+      "dollars": 995,
+      "vsUsual": 0.6,
+      "vsUsualAll": 3.2
      }
     ]
    },
    {
-    "id": "3102d7",
-    "gap": 15.8,
-    "overall": "152-155",
-    "sport": "32-17",
-    "returnPct": 33,
-    "last10": "6-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Bruins at Panthers",
-      "market": "ML",
-      "pick": "Panthers",
-      "line": null,
-      "price": "-127",
-      "dollars": 636,
-      "vsUsual": 1,
-      "vsUsualAll": 0.8
-     }
-    ]
-   },
-   {
-    "id": "70be3f",
-    "gap": 8.3,
-    "overall": "367-305",
-    "sport": "34-20",
-    "returnPct": 18.1,
+    "id": "36b57a",
+    "gap": 2.3,
+    "overall": "41-35",
+    "sport": "27-21",
+    "returnPct": 22.4,
     "last10": "5-5",
     "bettingBig": true,
     "tonight": [
      {
-      "matchup": "Rangers at Hurricanes",
-      "market": "TOTAL",
-      "pick": "Under 6.5",
-      "line": 6.5,
-      "price": "-108",
-      "dollars": 795,
-      "vsUsual": 2.1,
-      "vsUsualAll": 18.1
-     }
-    ]
-   },
-   {
-    "id": "ef68ca",
-    "gap": 7.9,
-    "overall": "139-122",
-    "sport": "11-7",
-    "returnPct": 53.9,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Rangers at Hurricanes",
-      "market": "TOTAL",
-      "pick": "Under 6.5",
-      "line": 6.5,
-      "price": "-108",
-      "dollars": 1040,
-      "vsUsual": 0.4,
-      "vsUsualAll": 1.7
-     }
-    ]
-   },
-   {
-    "id": "3bdd7e",
-    "gap": 7.7,
-    "overall": "594-493",
-    "sport": "73-44",
-    "returnPct": 21.6,
-    "last10": "8-2",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Bruins at Panthers",
+      "matchup": "Red Wings at Devils",
       "market": "ML",
-      "pick": "Bruins",
+      "pick": "Red Wings",
       "line": null,
-      "price": "+127",
-      "dollars": 11372,
-      "vsUsual": 1.7,
-      "vsUsualAll": 7.3
-     },
-     {
-      "matchup": "Golden Knights at Canadiens",
-      "market": "SPREAD",
-      "pick": "Golden Knights +2.5",
-      "line": 2.5,
-      "price": "-456",
-      "dollars": 950,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.6
-     },
-     {
-      "matchup": "Golden Knights at Canadiens",
-      "market": "SPREAD",
-      "pick": "Canadiens +1.5",
-      "line": 1.5,
-      "price": "-245",
-      "dollars": 709,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.5
-     },
-     {
-      "matchup": "Rangers at Hurricanes",
-      "market": "ML",
-      "pick": "Hurricanes",
-      "line": null,
-      "price": "-376",
-      "dollars": 2927,
-      "vsUsual": 0.5,
-      "vsUsualAll": 1.9
-     },
-     {
-      "matchup": "Rangers at Hurricanes",
-      "market": "TOTAL",
-      "pick": "Under 6.5",
-      "line": 6.5,
-      "price": "-120",
-      "dollars": 785,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.5
+      "price": "+198",
+      "dollars": 770,
+      "vsUsual": 1.6,
+      "vsUsualAll": 0.4
      }
     ]
    }
@@ -342,33 +136,12 @@
     ]
    },
    {
-    "id": "51176e",
-    "gap": 18.6,
-    "overall": "283-240",
-    "sport": "8-3",
-    "returnPct": 49.4,
-    "last10": "8-2",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "North Dakota State Bison at Idaho Vandals",
-      "market": "SPREAD",
-      "pick": "North Dakota State Bison +1.5",
-      "line": 1.5,
-      "price": "-107",
-      "dollars": 2999,
-      "vsUsual": 1,
-      "vsUsualAll": 2.5
-     }
-    ]
-   },
-   {
     "id": "bc44b0",
-    "gap": 12.1,
-    "overall": "357-290",
-    "sport": "39-19",
-    "returnPct": 44.7,
-    "last10": "8-2",
+    "gap": 11,
+    "overall": "357-291",
+    "sport": "39-20",
+    "returnPct": 44.2,
+    "last10": "7-3",
     "bettingBig": false,
     "tonight": [
      {
@@ -379,49 +152,7 @@
       "price": "-426",
       "dollars": 846,
       "vsUsual": 1.2,
-      "vsUsualAll": 0.4
-     }
-    ]
-   },
-   {
-    "id": "c2aeea",
-    "gap": 8.1,
-    "overall": "301-298",
-    "sport": "7-5",
-    "returnPct": 3.9,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Denver Pioneers at Kansas City Roos",
-      "market": "ML",
-      "pick": "Kansas City Roos",
-      "line": null,
-      "price": "-156",
-      "dollars": 11262,
-      "vsUsual": 0.7,
-      "vsUsualAll": 0.7
-     }
-    ]
-   },
-   {
-    "id": "aaedcd",
-    "gap": 6.4,
-    "overall": "260-189",
-    "sport": "72-40",
-    "returnPct": 10.3,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "UTSA Roadrunners at SMU Mustangs",
-      "market": "ML",
-      "pick": "SMU Mustangs",
-      "line": null,
-      "price": "-1270",
-      "dollars": 864,
-      "vsUsual": 1.4,
-      "vsUsualAll": 1.9
+      "vsUsualAll": 0.6
      }
     ]
    }
