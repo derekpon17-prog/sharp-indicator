@@ -33,7 +33,7 @@
    "maxVsUsual": 0.8,
    "maxDollars": 5059,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Vikings at Patriots|ML|Patriots": {
    "sport": "NFL",
@@ -49,7 +49,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 3367,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Knicks at Hornets|ML|Knicks": {
    "sport": "NBA",
@@ -66,7 +66,7 @@
    "maxVsUsual": 3,
    "maxDollars": 2500,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 8
   },
   "Timberwolves at Kings|ML|Timberwolves": {
    "sport": "NBA",
@@ -111,12 +111,13 @@
    "firstSeenAt": "2026-12-10T15:46:30.061Z",
    "firstPrice": "+110",
    "tags": [
-    "SIZED_2X"
+    "SIZED_2X",
+    "STRONG_UNOPPOSED"
    ],
    "maxVsUsual": 3.4,
    "maxDollars": 1644,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 5
   },
   "Vikings at Patriots|ML|Vikings": {
    "sport": "NFL",
@@ -132,7 +133,7 @@
    "maxVsUsual": 2.5,
    "maxDollars": 16986,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Nuggets at Warriors|ML|Warriors": {
    "sport": "NBA",
@@ -148,7 +149,7 @@
    "maxVsUsual": 1.8,
    "maxDollars": 1336,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Falcons at Browns|ML|Browns": {
    "sport": "NFL",
@@ -165,7 +166,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 2527,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Broncos at Jets|ML|Jets": {
    "sport": "NFL",
@@ -181,7 +182,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 1283,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Flames at Flyers|ML|Flyers": {
    "sport": "NHL",
@@ -197,7 +198,7 @@
    "maxVsUsual": 5.2,
    "maxDollars": 1430,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Vikings at Patriots|SPREAD|Vikings": {
    "sport": "NFL",
@@ -213,7 +214,7 @@
    "maxVsUsual": 3.8,
    "maxDollars": 7384,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Pacers at Wizards|SPREAD|Pacers -4.5": {
    "sport": "NBA",
@@ -229,7 +230,7 @@
    "maxVsUsual": 3.2,
    "maxDollars": 2356,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Rangers at Red Wings|ML|Red Wings": {
    "sport": "NHL",
@@ -245,7 +246,7 @@
    "maxVsUsual": 2.5,
    "maxDollars": 1216,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Pistons at 76ers|ML|76ers": {
    "sport": "NBA",
@@ -258,10 +259,91 @@
    "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 2.2,
-   "maxDollars": 1659,
+   "maxVsUsual": 3.5,
+   "maxDollars": 2612,
    "opposedSeen": true,
+   "snapshots": 3
+  },
+  "Vikings at Patriots|TOTAL|Over 40.5": {
+   "sport": "NFL",
+   "matchup": "Vikings at Patriots",
+   "market": "TOTAL",
+   "pick": "Over 40.5",
+   "kickoffEt": "Thu, Dec 10, 8:15 PM",
+   "firstSeenAt": "2026-12-10T23:14:50.198Z",
+   "firstPrice": "+117",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 4.2,
+   "maxDollars": 6900,
+   "opposedSeen": false,
    "snapshots": 2
+  },
+  "Chargers at Raiders|SPREAD|Chargers +3.5": {
+   "sport": "NFL",
+   "matchup": "Chargers at Raiders",
+   "market": "SPREAD",
+   "pick": "Chargers +3.5",
+   "kickoffEt": "Sun, Dec 13, 4:05 PM",
+   "firstSeenAt": "2026-12-10T23:14:50.198Z",
+   "firstPrice": "+104",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.3,
+   "maxDollars": 2172,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Cavaliers at Heat|ML|Cavaliers": {
+   "sport": "NBA",
+   "matchup": "Cavaliers at Heat",
+   "market": "ML",
+   "pick": "Cavaliers",
+   "kickoffEt": "Thu, Dec 10, 7:40 PM",
+   "firstSeenAt": "2026-12-10T23:14:50.198Z",
+   "firstPrice": "-103",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 4.7,
+   "maxDollars": 19963,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Oilers at Sabres|ML|Oilers": {
+   "sport": "NHL",
+   "matchup": "Oilers at Sabres",
+   "market": "ML",
+   "pick": "Oilers",
+   "kickoffEt": "Thu, Dec 10, 7:10 PM",
+   "firstSeenAt": "2026-12-10T23:14:50.198Z",
+   "firstPrice": "-117",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 1164,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Penguins at Panthers|ML|Panthers": {
+   "sport": "NHL",
+   "matchup": "Penguins at Panthers",
+   "market": "ML",
+   "pick": "Panthers",
+   "kickoffEt": "Thu, Dec 10, 7:10 PM",
+   "firstSeenAt": "2026-12-10T23:14:50.198Z",
+   "firstPrice": "-186",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 1000,
+   "opposedSeen": false,
+   "snapshots": 1
   }
  }
 }
