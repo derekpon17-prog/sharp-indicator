@@ -263,9 +263,12 @@ function matchupRow(sp, tix, grp) {
     : { t: 'LIGHT SIGNAL - ' + nm(A), icon: '\u{1F440}' };
   const rowsOf = x => !x ? null : { team: nm(x), rows: x.good.concat(x.bad).sort((a, b) => b.dollars - a.dollars).slice(0, 4).map(rowOf) };
   const forView = rowsOf(forSide), againstView = rowsOf(againstSide);
-  const totalD = sides.reduce((a, x) => a + x.goodD + x.badD, 0) || 1;
-  const moneyBar = sides.slice(0, 2).map(x => ({ team: nm(x), dollars: x.goodD + x.badD, pct: Math.round(((x.goodD + x.badD) / totalD) * 100),
-    c: x === forSide ? (hotWins((x.top || {}).form) >= 8 ? 'gold' : 'green') : (x.badD > 0 ? 'red' : 'grey') }));
+  // Money bar (Derek, Dec 11 2026): only COUNTED money is drawn as sharp money. A side with nothing but cold (not counted) wallets is
+  // shown grey, labeled "not counted", and takes no share of the bar - a cold $3K must never read as $3K of sharp money.
+  const totalD = sides.reduce((a, x) => a + x.goodD, 0) || 1;
+  const moneyBar = sides.slice(0, 2).map(x => x.goodD > 0 || !x.badD
+    ? { team: nm(x), dollars: x.goodD, pct: Math.round((x.goodD / totalD) * 100), c: x === forSide ? (hotWins((x.top || {}).form) >= 8 ? 'gold' : 'green') : 'grey' }
+    : { team: nm(x) + ' - ' + kk(x.badD) + ' cold, not counted', dollars: 0, pct: 0, c: 'grey' });
   const rq = rec ? (forSide.q[0] || forSide.top) : null;
   const price = rq && rq.price != null && !isNaN(+rq.price) ? (+rq.price > 0 ? '+' : '') + (+rq.price) : null;
   // Banner (Nov 30): "nothing against" only when counted opposing money is $0, otherwise the dollars and wallet count.
