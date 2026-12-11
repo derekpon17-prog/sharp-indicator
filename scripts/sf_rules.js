@@ -386,7 +386,7 @@ function postedNote(posted, sport, matchup, pick, market) {
 
 /* Tier log (Derek, Dec 11 2026: "fresh record starting after today's plays"). Append-only tierlog.json on the sharpflow branch:
    one entry per date|sport|game|market|pick, first sighting wins. Nothing dated before TIER_START is logged. The daily summary grades it. */
-const TIER_START = process.env.TIER_START || '2026-12-12';
+const TIER_START = process.env.TIER_START || '2026-12-11';
 function appendTierLog(file, entries, day) {
   if (!entries.length || day < TIER_START) return 0;
   const fs = require('fs'); let log = []; try { log = JSON.parse(fs.readFileSync(file, 'utf8')); } catch {}
