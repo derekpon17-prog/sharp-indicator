@@ -281,14 +281,26 @@ function matchupRow(sp, tix, grp) {
     callout = { plain, highlight: v.oppD > 0
       ? kk1(v.oppD) + ' from ' + (NUM_WORDS[v.wallets] || v.wallets) + ' profitable wallet' + (v.wallets === 1 ? '' : 's') + ' against.'
       : coldAgainst ? 'Nothing counted against it (cold money on ' + againstSide.name + ').' : 'Nothing against it.' };
+  } else if (verdict.t.startsWith('SPLIT') && A.q.length && B && B.q.length) {
+    const hv = sumD(A.q) >= sumD(B.q) ? A : B, lo = hv === A ? B : A;
+    callout = { plain: 'Quality wallets on both sides. ', highlight: 'More quality on ' + nm(hv) + ': ' + kk(sumD(hv.q)) + ' from ' + hv.q.length + ' vs ' + kk(sumD(lo.q)) + ' from ' + lo.q.length + ' on ' + nm(lo) + '. No pick.' };
   } else if (verdict.t.startsWith('SPLIT')) callout = { plain: 'Quality wallets on both sides - ', highlight: 'no clean lean here.' };
   // Team (or total side) the headline backs. Only this side can carry the star; SPLIT and NO READ have none.
   const lean = verdict.t.startsWith('SPLIT') || verdict.t.startsWith('NO READ') ? null : forSide.name;
 
   // Tier (Derek, Dec 11 2026): PLAY = EDGE at confidence 7+, LEAN = EDGE below 7, WATCH = SPLIT or light one-sided signal, PASS = NO READ.
   // New labels on top of the existing read - cutoff (7) is a proposal, tier records start from the first card carrying it.
-  const tier = rec ? (confidence >= 7 ? 'PLAY' : 'LEAN') : tag.t.startsWith('NO READ') ? 'PASS' : 'WATCH';
-  return { tier, bet, rec, confidence, chips, goodD: A.goodD, sides, tag, for: forView, against: againstView, moneyBar, price, callout, lean };
+  // Dec 11 council: PLAY needs a quality wallet that passed the size gate, confidence 7+, and NOTHING counted on the other side.
+  // Counted money against, or uncounted (cold or unproven) money against that is bigger than the counted lean side, caps it at LEAN.
+  const isLoser = t => betsOf(t.mktRecord) >= 20 && t.mktRoi != null && t.mktRoi <= -10;
+  const losers = rec && againstSide ? againstSide.bad.filter(isLoser) : [];
+  const oppCounted = vs ? vs.oppD : (B && forSide === A ? B.goodD : 0), oppUnproven = againstSide ? againstSide.bad.filter(t => !isLoser(t)).reduce((x, t) => x + t.dollars, 0) : 0;
+  const capped = rec && (oppCounted > 0 || oppUnproven > forSide.goodD);   // real losers against never cap; unproven or cold money bigger than ours does
+  const tier = rec ? (confidence >= 7 && !capped ? 'PLAY' : 'LEAN') : tag.t.startsWith('NO READ') ? 'PASS' : 'WATCH';
+  // Real losers on the other side (20+ bets in the market, ROI -10% or worse): chip, logged as `fade`, not a PLAY gate until ~200 graded.
+  const fade = losers.length > 0;
+  if (fade) chips.push({ t: 'LOSERS ON THE OTHER SIDE: ' + losers.slice(0, 2).map(walletTxt).join('; ') + ' - tracked, not a gate', c: 'grey' });
+  return { tier, fade, capped: !!capped, bet, rec, confidence, chips, goodD: A.goodD, sides, tag, for: forView, against: againstView, moneyBar, price, callout, lean };
 }
 /* Site lock text (Derek, Nov 21: council COUNCIL_2026-11-21_site-locks). Display-only, never changes a tier.
    grp: 'total' or 'team' (same split the cards use). Returns '' when the Sharp Flow site has no staked lock on that game and market group. */
