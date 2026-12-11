@@ -16,7 +16,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 2527,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Chargers at Raiders|SPREAD|Chargers +3.5": {
    "sport": "NFL",
@@ -32,7 +32,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 2172,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Broncos at Jets|ML|Jets": {
    "sport": "NFL",
@@ -48,7 +48,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 1283,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Flames at Flyers|ML|Flyers": {
    "sport": "NHL",
@@ -59,12 +59,13 @@
    "firstSeenAt": "2026-12-11T15:46:20.979Z",
    "firstPrice": "-139",
    "tags": [
-    "SIZED_2X"
+    "SIZED_2X",
+    "SIZED_UP"
    ],
    "maxVsUsual": 5.2,
-   "maxDollars": 1354,
+   "maxDollars": 6848,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Spurs at Celtics|ML|Spurs": {
    "sport": "NBA",
@@ -77,10 +78,10 @@
    "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 8.9,
-   "maxDollars": 6628,
+   "maxVsUsual": 9.3,
+   "maxDollars": 6922,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 5
   },
   "Islanders at Hurricanes|ML|Hurricanes": {
    "sport": "NHL",
@@ -92,12 +93,13 @@
    "firstPrice": "-355",
    "tags": [
     "STRONG_UNOPPOSED",
-    "SIZED_2X"
+    "SIZED_2X",
+    "SIZED_UP"
    ],
    "maxVsUsual": 2.7,
-   "maxDollars": 1773,
+   "maxDollars": 8210,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 5
   },
   "Denver Pioneers at UTSA Roadrunners|TOTAL|Under 144.5": {
    "sport": "CBB",
@@ -112,6 +114,38 @@
    ],
    "maxVsUsual": 3.2,
    "maxDollars": 1895,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Tennessee Volunteers at Purdue Boilermakers|TOTAL|Over 136.5": {
+   "sport": "CBB",
+   "matchup": "Tennessee Volunteers at Purdue Boilermakers",
+   "market": "TOTAL",
+   "pick": "Over 136.5",
+   "kickoffEt": "Fri, Dec 11, 8:00 PM",
+   "firstSeenAt": "2026-12-11T22:12:46.700Z",
+   "firstPrice": "+104",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 6.1,
+   "maxDollars": 3650,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Rams at 49ers|ML|49ers": {
+   "sport": "NFL",
+   "matchup": "Rams at 49ers",
+   "market": "ML",
+   "pick": "49ers",
+   "kickoffEt": "Sun, Dec 13, 4:25 PM",
+   "firstSeenAt": "2026-12-11T22:12:46.701Z",
+   "firstPrice": "-215",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 9440,
    "opposedSeen": true,
    "snapshots": 1
   }
