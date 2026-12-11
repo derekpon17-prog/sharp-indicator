@@ -282,7 +282,10 @@ function matchupRow(sp, tix, grp) {
   // Team (or total side) the headline backs. Only this side can carry the star; SPLIT and NO READ have none.
   const lean = verdict.t.startsWith('SPLIT') || verdict.t.startsWith('NO READ') ? null : forSide.name;
 
-  return { bet, rec, confidence, chips, goodD: A.goodD, sides, tag, for: forView, against: againstView, moneyBar, price, callout, lean };
+  // Tier (Derek, Dec 11 2026): PLAY = EDGE at confidence 7+, LEAN = EDGE below 7, WATCH = SPLIT or light one-sided signal, PASS = NO READ.
+  // New labels on top of the existing read - cutoff (7) is a proposal, tier records start from the first card carrying it.
+  const tier = rec ? (confidence >= 7 ? 'PLAY' : 'LEAN') : tag.t.startsWith('NO READ') ? 'PASS' : 'WATCH';
+  return { tier, bet, rec, confidence, chips, goodD: A.goodD, sides, tag, for: forView, against: againstView, moneyBar, price, callout, lean };
 }
 /* Site lock text (Derek, Nov 21: council COUNCIL_2026-11-21_site-locks). Display-only, never changes a tier.
    grp: 'total' or 'team' (same split the cards use). Returns '' when the Sharp Flow site has no staked lock on that game and market group. */
