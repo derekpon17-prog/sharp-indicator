@@ -104,13 +104,44 @@ for (const s of sides) {
   if (newWhy.length) trigFresh.push({ s, why: newWhy.map(w => w.txt).join(' + ') });
 }
 for (const { s, why } of trigFresh) { const f = fresh.find(x => x.key === s.key); if (f) f.why = why; else fresh.push({ ...s, prev: st.sides[s.key] && st.sides[s.key].a ? null : null, why, trigOnly: true }); }
+let flipCount = 0;
+// Flip check (Derek, Dec 11): the record keeps the tier we posted. If a posted PLAY loses its tier before kickoff, send one short flip alert and tag the log entry.
+{
+  const gOf = m => m === 'TOTAL' ? 'total' : 'team';
+  const flips = latest ? R.updateTierFlips(OUT + '/tierlog.json', e => {
+    const tix = (latest.tickets || []).filter(t => t.sport === e.sport && t.matchup === e.game && gOf(t.market) === gOf(e.market));
+    const r = tix.length ? R.matchupRow(e.sport, tix, gOf(e.market)) : null; if (!r) return { tier: 'WATCH', row: null };
+    const same = String(r.bet || '').startsWith(e.pick + ' ') || r.bet === e.pick;
+    return { tier: (r.tier === 'PLAY' || r.tier === 'LEAN') && same ? r.tier : 'WATCH', row: r };
+  }, now) : [];
+  if (flips.length) {
+    const frows = [];
+    for (const { e, ev } of flips) {
+      const r = ev.row; if (!r) continue;
+      R.labBoth(e.sport, r);
+      const pv = R.polyFor(POLY, e.sport, e.game, gOf(e.market), r), st0 = new Date(e.start), mins = Math.max(0, Math.round((st0 - now) / 60000));
+      frows.push({ eyebrow: e.game, time: ctTime(st0) + ' CT', tag: { t: 'FLIPPED: was PLAY, now ' + ev.tier, c: 'red' }, sources: pv.sources, bet: 'FLIPPED to ' + ev.tier + ' - ' + e.pick, price: r.price,
+        for: pv.for, against: pv.against, moneyBar: r.moneyBar, confidence: r.confidence, callout: r.callout,
+        footerLabel: 'POSTED PLAY ' + e.pick + ' ' + e.price + ' - cash out is your call - kickoff in ' + (mins >= 90 ? Math.floor(mins / 60) + 'h ' + (mins % 60) + 'm' : mins + ' min'), sp: e.sport, st: st0 });
+    }
+    if (frows.length) {
+      const secs = []; for (const r of frows) { const h = `${r.sp} - ${ctTime(r.st).toUpperCase()} CT`; let x = secs.find(y => y.heading === h); if (!x) secs.push(x = { heading: h, picks: [] }); const { st: _a, sp: _b, ...pk } = r; x.picks.push(pk); }
+      const fcard = { route: 'Sharp Signals', content: `**Sharp Flow flip** - ${frows.length} posted PLAY${frows.length === 1 ? '' : 's'} lost the tier`,
+        boards: [{ design: 'sharpflow', brand: 'SHARP FLOW FLIP', title: 'Posted PLAY flipped', subtitle: 'Money came in against a posted PLAY - the record still counts it as a PLAY at the posted price', sections: secs, legend: R.CONF_LEGEND, footer: 'Wallet money, not a pick. Leans, not guarantees' }] };
+      fs.mkdirSync(CARD_DIR, { recursive: true });
+      const hh = new Intl.DateTimeFormat('en-GB', { timeZone: 'America/Chicago', hour: '2-digit', minute: '2-digit', hour12: false }).format(now).replace(':', '');
+      fs.writeFileSync(`${CARD_DIR}/${today}-${hh}-sharpflow-flip.json`, JSON.stringify(fcard, null, 1));
+      flipCount = frows.length; console.log('wrote flip card', frows.length);
+    }
+  }
+}
 const firstRun = !st.baselined;
 st.baselined = true;
 st.sent = (st.sent || []).filter(t => now - new Date(t) < 3600000);
 
 function finish(wrote) {
   fs.writeFileSync(OUT + '/alerts.json', JSON.stringify(st));
-  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `wrote=${wrote}\n`);
+  if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `wrote=${wrote + flipCount}\n`);
 }
 if (firstRun) { for (let i = fresh.length - 1; i >= 0; i--) if (!fresh[i].why) fresh.splice(i, 1); }
 if (firstRun && !fresh.length) { console.log('baseline recorded:', sides.length, 'sides, no alerts this run'); finish(0); return; }
@@ -137,7 +168,7 @@ for (const s of send) {
   const growTxt = s.prev != null ? `GREW ${k(s.prev)} to ${k(s.good)}` : `NEW ${k(s.good)} on ${s.pick}`;
   R.labBoth(s.sp, r);
   const pv = R.polyFor(POLY, s.sp, s.matchup, grpOf(s.market), r);
-  if (r.rec) tierRows.push({ date: ctDay(s.st), sport: s.sp, game: s.matchup, market: s.market, pick: s.pick, line: s.big && s.big.line != null ? s.big.line : null, price: s.big ? s.big.price : null, tier: r.tier, fade: r.fade, capped: r.capped, conf: r.confidence, vs: +s.vs || null, why: s.why || null, src: 'alert', at: now.toISOString() });
+  if (r.rec) tierRows.push({ date: ctDay(s.st), sport: s.sp, game: s.matchup, market: s.market, pick: s.pick, line: s.big && s.big.line != null ? s.big.line : null, price: s.big ? s.big.price : null, tier: r.tier, fade: r.fade, capped: r.capped, conf: r.confidence, vs: +s.vs || null, why: s.why || null, src: 'alert', start: s.st.toISOString(), at: now.toISOString() });
   rows.push({ st: s.st, sp: s.sp, eyebrow: s.matchup, time: ctTime(s.st) + ' CT', tag: r.tag, sources: pv.sources, bet: r.tier + ' - ' + r.bet, price: r.price,
     for: pv.for, against: pv.against, moneyBar: r.moneyBar, confidence: r.confidence, callout: r.callout, footerLabel: (s.why ? s.why + ' - ' : '') + (R.postedNote(POSTED, s.sp, s.matchup, s.pick, s.market) ? R.postedNote(POSTED, s.sp, s.matchup, s.pick, s.market) + ' - ' : '') + (pv.sources.length > 1 ? 'SHARP FLOW + POLYMARKET - ' : '') + growTxt + kickTxt(s.st) + (R.siteLockTxt(latest.plays, s.sp, s.matchup, grpOf(s.market)) ? ' - ' + R.siteLockTxt(latest.plays, s.sp, s.matchup, grpOf(s.market)) : '') });
 }

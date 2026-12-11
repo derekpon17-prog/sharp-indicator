@@ -399,4 +399,20 @@ function appendTierLog(file, entries, day) {
   for (const e of entries) { const k = [e.date, e.sport, e.game, e.market, e.pick].join('|'); if (!seen.has(k)) { seen.add(k); log.push(e); n++; } }
   if (n) fs.writeFileSync(file, JSON.stringify(log)); return n;
 }
-module.exports = { appendTierLog, sizeGate, isStrong, labBoth, siteRecFor, siteTier, setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };
+/* Flip tracking (Derek, Dec 11): the record counts the tier we POSTED (e.tier, at the posted price), because that is what gets bet. Until kickoff each run
+   re-evaluates the bet; if a posted PLAY drops below PLAY (money came in against it) the entry is tagged flipped with flip_to and flip_at, and e.final holds the
+   latest tier. evalFn(e) returns { tier, row }. Returns the entries that flipped on this run. Entries without a start time are left alone. */
+const TIER_RANK = { PLAY: 3, LEAN: 2 };
+function updateTierFlips(file, evalFn, now) {
+  const fs = require('fs'); let log = []; try { log = JSON.parse(fs.readFileSync(file, 'utf8')); } catch { return []; }
+  const flips = []; let dirty = false;
+  for (const e of log) {
+    if (!e.start || new Date(e.start) <= now) continue;
+    const ev = evalFn(e); if (!ev) continue;
+    if (e.final !== ev.tier) { e.final = ev.tier; dirty = true; }
+    if (!e.flipped && e.tier === 'PLAY' && (TIER_RANK[ev.tier] || 1) < TIER_RANK.PLAY) { e.flipped = true; e.flip_to = ev.tier; e.flip_at = now.toISOString(); dirty = true; flips.push({ e, ev }); }
+  }
+  if (dirty) fs.writeFileSync(file, JSON.stringify(log));
+  return flips;
+}
+module.exports = { updateTierFlips, appendTierLog, sizeGate, isStrong, labBoth, siteRecFor, siteTier, setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };
