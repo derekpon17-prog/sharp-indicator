@@ -166,11 +166,14 @@ function buildCards(sp, latest, flags, before, after) { // before: optional Date
   coldSides.sort((a, b) => b.dollars - a.dollars);
   if (!sides.length) return [];
   const grpOf = m => m === 'TOTAL' ? 'total' : 'team';
-  const gseen = {}, rows = [];
+  const gseen = {}, rows = [], tierBy = {};
   for (const s of sides) {
     const gk = s.matchup + '|' + grpOf(s.market); if (gseen[gk]) continue; gseen[gk] = 1;
     const tix = tickets.filter(t => t.matchup === s.matchup && grpOf(t.market) === grpOf(s.market));
     const r = R.matchupRow(sp, tix, grpOf(s.market)); if (!r) continue;
+    tierBy[s.matchup + '|' + grpOf(s.market)] = r.tier;
+    // Verdict-only (Derek, Dec 11 2026): the card carries PLAY and LEAN rows only, best first, max MAX_PLAYS. Every side's tier is still logged in data.
+    if (r.tier !== 'PLAY' && r.tier !== 'LEAN') continue;
     // Nov 30: only the side the headline backs can be starred (never a SPLIT, never the other team's tail).
     const onLean = x => grpOf(s.market) === 'total' ? x.pick.split(' ')[0] === r.lean : R.teamOf(x.pick) === r.lean;
     const star = !!r.lean && sides.some(x => x.matchup === s.matchup && grpOf(x.market) === grpOf(s.market) && x.tail && onLean(x));
@@ -180,14 +183,15 @@ function buildCards(sp, latest, flags, before, after) { // before: optional Date
     R.labBoth(sp, r);
     const siteLock = (a, b, c) => siteLockOf(latest, a, b, c);
     const pv = polyFor(sp, s.matchup, grpOf(s.market), r);
-    rows.push({ st: s.st, eyebrow: s.matchup, time: ctTime(s.st) + ' CT', tag: r.tag, sources: pv.sources, bet: (star ? '★ ' : '') + r.bet,
+    rows.push({ st: s.st, eyebrow: s.matchup, time: ctTime(s.st) + ' CT', tag: r.tag, sources: pv.sources, bet: r.tier + ' - ' + (star ? '★ ' : '') + r.bet,
       siteRec: R.siteRecFor(latest.siteRecord, sp, s.market), price: r.price, for: pv.for, against: pv.against, moneyBar: r.moneyBar, confidence: r.confidence, callout: r.callout,
       footerLabel: (pv.sources.length > 1 ? 'SHARP FLOW + POLYMARKET READ' : 'SHARP FLOW READ') + (siteLock(sp, s.matchup, grpOf(s.market)) ? ' - ' + siteLock(sp, s.matchup, grpOf(s.market)) : '') });
   }
   rows.sort((a, b) => b.confidence - a.confidence || a.st - b.st); // Derek, Nov 18: order by confidence, not kickoff time
+  const MAX_PLAYS = +(process.env.MAX_PLAYS || 5); rows.length = Math.min(rows.length, MAX_PLAYS);
   const data = sides.map(s => ({ game: s.matchup, market: s.market, pick: s.pick, start_utc: s.st.toISOString(), dollars: s.dollars, opp_dollars: s.oppD, wallets: s.wallets,
     max_vs_usual: +s.vs, all_sport_ratio: s.big.usualAll ? +(s.big.dollars / s.big.usualAll).toFixed(2) : null, price: s.big.price, line: s.big.line ?? null,
-    l30_rec: s.big.l30Rec || null, l30_roi: s.big.l30Roi ?? null, mkt_rec: s.big.mktRecord || null, mkt_roi: s.big.mktRoi ?? null, mkt_l30_rec: s.big.mktL30Rec || null, tail: s.tail }));
+    l30_rec: s.big.l30Rec || null, l30_roi: s.big.l30Roi ?? null, mkt_rec: s.big.mktRecord || null, mkt_roi: s.big.mktRoi ?? null, mkt_l30_rec: s.big.mktL30Rec || null, tail: s.tail, tier: tierBy[s.matchup + '|' + grpOf(s.market)] || null }));
   const cards = [];
   const snap = latest.scannedAt ? ctTime(new Date(latest.scannedAt)) : 'n/a';
   for (let i = 0; i < rows.length && cards.length < 3; i += 12) {
