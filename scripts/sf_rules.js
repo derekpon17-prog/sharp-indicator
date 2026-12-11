@@ -157,11 +157,16 @@ const setWalletSizes = o => { SIZES = o && typeof o === 'object' ? o : {}; };
 const GATE_MIN_N = +(process.env.GATE_MIN_N || 10), GATE_MIN_PCT = +(process.env.GATE_MIN_PCT || 55);
 const bucketOf = vs => vs < 0.5 ? 'under05' : vs < 1 ? 'half' : vs < 1.5 ? 'one' : 'press';
 const wl = r => { const m = String(r || '').match(/^(\d+)-(\d+)/); return m ? { w: +m[1], l: +m[2], n: +m[1] + +m[2] } : null; };
+/* Break-even win % for an American price: -213 -> 68, +104 -> 49. No price = 0 (the 55% floor applies). */
+const breakEven = pr => { const n = parseFloat(String(pr || '').replace('+', '')); if (!n) return 0; return Math.ceil(100 * (n < 0 ? -n / (-n + 100) : 100 / (n + 100))); };
+/* Dec 11 fix (Derek): a bet under 0.5x usual is never a recommendation, whatever the bucket record says. At 0.5x and up the wallet's
+   record at this size must beat both GATE_MIN_PCT and the price's break-even. */
 function sizeGate(t) {
   const sp = String(t.sport || '').toUpperCase(), e = SIZES[t.wid] && SIZES[t.wid][sp], vs = +t.vsUsual || 0, b = bucketOf(vs);
-  const rec = e && ((e.buckets && e.buckets[b]) || (b === 'press' && e.press)) || null, x = rec && wl(rec.record);
-  if (x && x.n >= GATE_MIN_N) { const pct = Math.round(100 * x.w / x.n); return { ok: pct >= GATE_MIN_PCT, known: true, b, rec: rec.record, pct, n: x.n }; }
-  return { ok: vs >= 0.5, known: false, b, rec: x ? rec.record : null, n: x ? x.n : 0 };
+  const rec = e && ((e.buckets && e.buckets[b]) || (b === 'press' && e.press)) || null, x = rec && wl(rec.record), be = breakEven(t.price), need = Math.max(GATE_MIN_PCT, be);
+  if (b === 'under05') return { ok: false, known: !!(x && x.n >= GATE_MIN_N), b, rec: x ? rec.record : null, pct: x && x.n ? Math.round(100 * x.w / x.n) : null, n: x ? x.n : 0, need, light: true };
+  if (x && x.n >= GATE_MIN_N) { const pct = Math.round(100 * x.w / x.n); return { ok: pct >= need, known: true, b, rec: rec.record, pct, n: x.n, need }; }
+  return { ok: true, known: false, b, rec: x ? rec.record : null, n: x ? x.n : 0, need };
 }
 // Strong-record trigger (Derek, Dec 11): this wallet's record in the sport + bet type is very strong. Defaults, all configurable:
 // 15+ bets, +25% ROI or better, last-30 ROI positive.
@@ -179,7 +184,7 @@ const sizeLine = t => {
   const lines = [];
   if (e.sport && e.sport.record) lines.push({ label: sp + ' - ALL BETS', value: e.sport.record + (e.sport.roi != null ? ' (' + (e.sport.roi > 0 ? '+' : '') + Math.round(e.sport.roi) + '% ROI)' : '') });
   if (mkLine) lines.push(mkLine);
-  { const g = sizeGate(t); lines.push({ label: 'AT THIS SIZE (' + ({ under05: 'under 0.5x', half: '0.5x', one: '1x', press: '1.5x+' })[g.b] + ')', value: g.known ? g.rec + ' (' + g.pct + '%, ' + g.n + ' bets)' + (g.ok ? '' : ' - below ' + GATE_MIN_PCT + '%, not a recommendation') : 'size record unknown' + (g.ok ? '' : ' - light bet, not a recommendation') }); }
+  { const g = sizeGate(t); lines.push({ label: 'AT THIS SIZE (' + ({ under05: 'under 0.5x', half: '0.5x', one: '1x', press: '1.5x+' })[g.b] + ')', value: g.light ? 'light bet (under 0.5x usual) - not a recommendation' : g.known ? g.rec + ' (' + g.pct + '%, ' + g.n + ' bets)' + (g.ok ? '' : ' - needs ' + g.need + '% at this price, not a recommendation') : 'size record unknown' }); }
   if (e.press) {
     const n = +e.press.n || 0, l30 = e.pressL30 && +e.pressL30.n ? ' | last 30 days ' + e.pressL30.record + ' (' + e.pressL30.n + ')' : '';
     lines.push({ label: 'WHEN PRESSING (1.5x+ usual) IN ' + sp, value: n ? e.press.record + ' (' + n + (n < 10 ? ' bets, thin)' : ' bets)') + l30 : 'no press bets yet', tag: tonight });
