@@ -168,6 +168,7 @@ for path in sorted(glob.glob("outbox/*.json")):
         boards = boards or None
         embeds = embeds or None
         slate = card.get("slate") or None      # Sharp Slate plays card: tiering + render in tier.py / render_slate.py
+        record = card.get("record") or None  # Dec 11: tier record card (render_record.py)
         returns = card.get("returns") or None  # Sharp Slate returns card
         if boards is not None and (not isinstance(boards, list) or not 1 <= len(boards) <= 3):
             raise ValueError("boards must be a list of 1-3 board cards")
@@ -175,7 +176,7 @@ for path in sorted(glob.glob("outbox/*.json")):
             raise ValueError("summaries must be a list of 1-5 summary cards")
         if scorecards is not None and (not isinstance(scorecards, list) or not 1 <= len(scorecards) <= 20):
             raise ValueError("scorecards must be a list of 1-20 scorecards")
-        if embeds is not None or scorecards is not None or summaries is not None or boards is not None or slate is not None or returns is not None:
+        if embeds is not None or scorecards is not None or summaries is not None or boards is not None or slate is not None or returns is not None or record is not None:
             if embeds is not None and (not isinstance(embeds, list) or not 1 <= len(embeds) <= 30):
                 raise ValueError("embeds must be a list of 1-30 embeds")
             route = str(card.get("route", ""))
@@ -208,6 +209,12 @@ for path in sorted(glob.glob("outbox/*.json")):
                 first_content = None
                 time.sleep(1)
             print(f"posted {name} boards ({len(bpngs)} images)")
+        if record is not None:
+            from render_record import render_record
+            for pth in render_record(record, tempfile.mkdtemp(prefix="record_")):
+                post_files(hook, [pth], first_content)
+                first_content = None
+            print(f"posted {name} record")
         if slate is not None or returns is not None:
             sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
             from render_slate import render_slate, render_returns
