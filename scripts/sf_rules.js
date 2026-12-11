@@ -148,6 +148,25 @@ const setWalletSizes = o => { SIZES = o && typeof o === 'object' ? o : {}; };
 // Labeled record lines under each wallet row (Derek, Dec 4 2026): this wallet's record in the SPORT (all bets), and its record when it
 // PRESSES (1.5x or more of its usual bet) in the sport, with whether tonight's bet is a press. The bet-type record is the big figure on
 // the right of the row. SharpFlow does not split press records by bet type, so press is by sport only. Under 10 bets = thin.
+
+/* Own-size gate (Derek, Dec 11 2026): a wallet only counts as a recommendation when its OWN record at tonight's bet size is proven.
+   Bucket by tonight's size vs usual: under 0.5x, 0.5x, 1x, 1.5x+. Record comes from wallet_sizes.json (e.buckets[b] = {record, n}, the
+   sport's all-time size split; the 1.5x+ bucket falls back to e.press). 10+ bets and 55% or better passes, 10+ and under 55% fails.
+   Under 10 bets or no data: fails open at 0.5x and up (label "size record unknown"), but under 0.5x with no proof never recommends.
+   Pooled test of three wallets (n=1,767) showed no blanket size cutoff works, so the gate is per wallet. Constants are configurable. */
+const GATE_MIN_N = +(process.env.GATE_MIN_N || 10), GATE_MIN_PCT = +(process.env.GATE_MIN_PCT || 55);
+const bucketOf = vs => vs < 0.5 ? 'under05' : vs < 1 ? 'half' : vs < 1.5 ? 'one' : 'press';
+const wl = r => { const m = String(r || '').match(/^(\d+)-(\d+)/); return m ? { w: +m[1], l: +m[2], n: +m[1] + +m[2] } : null; };
+function sizeGate(t) {
+  const sp = String(t.sport || '').toUpperCase(), e = SIZES[t.wid] && SIZES[t.wid][sp], vs = +t.vsUsual || 0, b = bucketOf(vs);
+  const rec = e && ((e.buckets && e.buckets[b]) || (b === 'press' && e.press)) || null, x = rec && wl(rec.record);
+  if (x && x.n >= GATE_MIN_N) { const pct = Math.round(100 * x.w / x.n); return { ok: pct >= GATE_MIN_PCT, known: true, b, rec: rec.record, pct, n: x.n }; }
+  return { ok: vs >= 0.5, known: false, b, rec: x ? rec.record : null, n: x ? x.n : 0 };
+}
+// Strong-record trigger (Derek, Dec 11): this wallet's record in the sport + bet type is very strong. Defaults, all configurable:
+// 15+ bets, +25% ROI or better, last-30 ROI positive.
+const STRONG_N = +(process.env.STRONG_N || 15), STRONG_ROI = +(process.env.STRONG_ROI || 25);
+const isStrong = t => !cold(t) && betsOf(t.mktRecord) >= STRONG_N && t.mktRoi != null && t.mktRoi >= STRONG_ROI && (t.mktL30Roi == null ? true : t.mktL30Roi > 0);
 const sizeLine = t => {
   const sp = String(t.sport || '').toUpperCase(), e = SIZES[t.wid] && SIZES[t.wid][sp];
   // Bet-type record line (Derek, Dec 9 2026): this wallet's record in the SPORT + MARKET (e.g. CBB TOTALS), all time and last 30 days.
@@ -160,6 +179,7 @@ const sizeLine = t => {
   const lines = [];
   if (e.sport && e.sport.record) lines.push({ label: sp + ' - ALL BETS', value: e.sport.record + (e.sport.roi != null ? ' (' + (e.sport.roi > 0 ? '+' : '') + Math.round(e.sport.roi) + '% ROI)' : '') });
   if (mkLine) lines.push(mkLine);
+  { const g = sizeGate(t); lines.push({ label: 'AT THIS SIZE (' + ({ under05: 'under 0.5x', half: '0.5x', one: '1x', press: '1.5x+' })[g.b] + ')', value: g.known ? g.rec + ' (' + g.pct + '%, ' + g.n + ' bets)' + (g.ok ? '' : ' - below ' + GATE_MIN_PCT + '%, not a recommendation') : 'size record unknown' + (g.ok ? '' : ' - light bet, not a recommendation') }); }
   if (e.press) {
     const n = +e.press.n || 0, l30 = e.pressL30 && +e.pressL30.n ? ' | last 30 days ' + e.pressL30.record + ' (' + e.pressL30.n + ')' : '';
     lines.push({ label: 'WHEN PRESSING (1.5x+ usual) IN ' + sp, value: n ? e.press.record + ' (' + n + (n < 10 ? ' bets, thin)' : ' bets)') + l30 : 'no press bets yet', tag: tonight });
@@ -194,7 +214,7 @@ function matchupRow(sp, tix, grp) {
   if (keys.length > 1) for (const w of widsOf(bySide[keys[0]])) if (keys.slice(1).some(k2 => widsOf(bySide[k2]).has(w))) twoSided.add(w);
   const sides = Object.entries(bySide).map(([name, ts]) => {
     const good = ts.filter(t => !cold(t)).sort((a, b) => b.dollars - a.dollars), bad = ts.filter(cold).sort((a, b) => b.dollars - a.dollars);
-    const q = good.filter(t => isQuality(t) && !twoSided.has(t.wid));
+    const q = good.filter(t => isQuality(t) && sizeGate(t).ok && !twoSided.has(t.wid));
     return { name, good, bad, q, goodD: sumD(good), badD: sumD(bad), thinD: sumD(good.filter(t => betsOf(t.mktRecord) < 5)), top: q[0] || good[0] };
   }).sort((a, b) => b.goodD - a.goodD || b.badD - a.badD);
   const A = sides[0], B = sides[1];
@@ -346,4 +366,4 @@ function postedNote(posted, sport, matchup, pick, market) {
   return null;
 }
 
-module.exports = { labBoth, siteRecFor, siteTier, setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };
+module.exports = { sizeGate, isStrong, labBoth, siteRecFor, siteTier, setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };

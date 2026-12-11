@@ -87,6 +87,23 @@ for (const s of sides) {
   if (st.baselined && (isNew || grew)) fresh.push({ ...s, prev });
   st.sides[s.key] = { d: s.good, t: st.sides[s.key] ? st.sides[s.key].t : now.toISOString(), a: (st.baselined && (isNew || grew)) ? now.toISOString() : (st.sides[s.key] || {}).a };
 }
+/* Dec 11 2026 (Derek): two alert triggers that fire even if the pre-game card never posts, once per side and trigger.
+   PRESS: a wallet that passes the own-size gate bets PRESS_X or more of its usual and nothing counted is on the other side.
+   STRONG: a wallet whose sport + bet type record is very strong (R.isStrong: 15+ bets, +25% ROI, last-30 positive) and passes the gate. */
+const PRESS_X = +(process.env.PRESS_X || 2);
+st.trig = st.trig || {};
+const trigFresh = [];
+for (const s of sides) {
+  const why = [];
+  const press = s.ts.find(t => (+t.vsUsual || 0) >= PRESS_X && R.sizeGate(t).ok && !cold(t));
+  if (press && s.oppD === 0) why.push({ id: 'PRESS', txt: 'PRESS ' + (+press.vsUsual).toFixed(1) + 'x usual, nothing counted against' });
+  const strong = s.ts.find(t => R.isStrong(t) && R.sizeGate(t).ok);
+  if (strong && s.oppD < 0.25 * s.good) why.push({ id: 'STRONG', txt: 'STRONG ' + strong.sport + ' ' + (strong.market === 'ML' ? 'ML' : strong.market === 'SPREAD' ? 'SPREAD' : 'TOTALS') + ' record ' + strong.mktRecord + ' (' + (strong.mktRoi >= 0 ? '+' : '') + Math.round(strong.mktRoi) + '%)' });
+  const newWhy = why.filter(w => !st.trig[s.key + '|' + w.id]);
+  for (const w of newWhy) st.trig[s.key + '|' + w.id] = now.toISOString();
+  if (newWhy.length) trigFresh.push({ s, why: newWhy.map(w => w.txt).join(' + ') });
+}
+for (const { s, why } of trigFresh) { const f = fresh.find(x => x.key === s.key); if (f) f.why = why; else fresh.push({ ...s, prev: st.sides[s.key] && st.sides[s.key].a ? null : null, why, trigOnly: true }); }
 const firstRun = !st.baselined;
 st.baselined = true;
 st.sent = (st.sent || []).filter(t => now - new Date(t) < 3600000);
@@ -95,7 +112,8 @@ function finish(wrote) {
   fs.writeFileSync(OUT + '/alerts.json', JSON.stringify(st));
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `wrote=${wrote}\n`);
 }
-if (firstRun) { console.log('baseline recorded:', sides.length, 'sides, no alerts this run'); finish(0); return; }
+if (firstRun) { for (let i = fresh.length - 1; i >= 0; i--) if (!fresh[i].why) fresh.splice(i, 1); }
+if (firstRun && !fresh.length) { console.log('baseline recorded:', sides.length, 'sides, no alerts this run'); finish(0); return; }
 if (!fresh.length) { console.log('no new or grown sides'); finish(0); return; }
 
 fresh.sort((a, b) => a.st - b.st || b.good - a.good);
@@ -114,12 +132,15 @@ for (const s of send) {
   const gk = s.sp + '|' + s.matchup + '|' + grpOf(s.market); if (gseen[gk]) continue; gseen[gk] = 1;
   const tix = (latest.tickets || []).filter(t => t.sport === s.sp && t.matchup === s.matchup && grpOf(t.market) === grpOf(s.market));
   const r = R.matchupRow(s.sp, tix, grpOf(s.market)); if (!r) continue;
+  // Verdict-only (Derek, Dec 11): a plain new/grown side is sent only when the read is an EDGE; trigger alerts always go.
+  if (!s.why && !String((r.tag || {}).t || '').startsWith('EDGE')) { st.sides[s.key].d = s.prev == null ? st.sides[s.key].d : st.sides[s.key].d; continue; }
   const growTxt = s.prev != null ? `GREW ${k(s.prev)} to ${k(s.good)}` : `NEW ${k(s.good)} on ${s.pick}`;
   R.labBoth(s.sp, r);
   const pv = R.polyFor(POLY, s.sp, s.matchup, grpOf(s.market), r);
   rows.push({ st: s.st, sp: s.sp, eyebrow: s.matchup, time: ctTime(s.st) + ' CT', tag: r.tag, sources: pv.sources, bet: r.bet, price: r.price,
-    for: pv.for, against: pv.against, moneyBar: r.moneyBar, confidence: r.confidence, callout: r.callout, footerLabel: (R.postedNote(POSTED, s.sp, s.matchup, s.pick, s.market) ? R.postedNote(POSTED, s.sp, s.matchup, s.pick, s.market) + ' - ' : '') + (pv.sources.length > 1 ? 'SHARP FLOW + POLYMARKET - ' : '') + growTxt + kickTxt(s.st) + (R.siteLockTxt(latest.plays, s.sp, s.matchup, grpOf(s.market)) ? ' - ' + R.siteLockTxt(latest.plays, s.sp, s.matchup, grpOf(s.market)) : '') });
+    for: pv.for, against: pv.against, moneyBar: r.moneyBar, confidence: r.confidence, callout: r.callout, footerLabel: (s.why ? s.why + ' - ' : '') + (R.postedNote(POSTED, s.sp, s.matchup, s.pick, s.market) ? R.postedNote(POSTED, s.sp, s.matchup, s.pick, s.market) + ' - ' : '') + (pv.sources.length > 1 ? 'SHARP FLOW + POLYMARKET - ' : '') + growTxt + kickTxt(s.st) + (R.siteLockTxt(latest.plays, s.sp, s.matchup, grpOf(s.market)) ? ' - ' + R.siteLockTxt(latest.plays, s.sp, s.matchup, grpOf(s.market)) : '') });
 }
+if (!rows.length) { console.log('no EDGE or trigger rows - nothing posted'); for (let i = 0; i < send.length; i++) {} finish(0); return; }
 rows.sort((a, b) => b.confidence - a.confidence || a.st - b.st); // Derek, Nov 18: order by confidence, not kickoff time
 const secs = [];
 for (const r of rows) {
