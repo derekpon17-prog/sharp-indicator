@@ -1,1 +1,54 @@
-[{"date":"2026-12-11","sport":"NHL","game":"Islanders at Hurricanes","market":"ML","pick":"Hurricanes","line":null,"price":"-355","tier":"PLAY","fade":false,"capped":null,"vs":2.7,"src":"card","at":"2026-12-11T22:13:39Z","note":"backfilled from previews/2026-12-11-1613-nhl.json"},{"date":"2026-12-11","sport":"NHL","game":"Islanders at Hurricanes","market":"SPREAD","pick":"Hurricanes -1.5","line":-1.5,"price":"-144","tier":"PLAY","fade":false,"capped":null,"vs":0.5,"src":"card","at":"2026-12-11T22:13:39Z","note":"backfilled from previews/2026-12-11-1613-nhl.json","conf":8,"why":"STRONG"},{"date":"2026-12-11","sport":"CBB","game":"Tennessee Volunteers at Purdue Boilermakers","market":"TOTAL","pick":"Over 136.5","line":136.5,"price":"+104","tier":"PLAY","fade":false,"capped":null,"conf":7,"vs":6.1,"why":"PRESS","src":"alert","at":"2026-12-11T22:13:39Z","note":"backfilled from the posted alert card"},{"date":"2026-12-11","sport":"NHL","game":"Rangers at Red Wings","market":"SPREAD","pick":"Rangers +1.5","line":1.5,"price":"-213","tier":"PLAY","fade":false,"capped":false,"conf":8,"vs":0.2,"why":"STRONG NHL SPREAD record 19-10 (+38%)","src":"alert","at":"2026-12-11T23:16:39.697Z"}]
+[
+ {
+  "date": "2026-12-11",
+  "sport": "NHL",
+  "game": "Islanders at Hurricanes",
+  "market": "ML",
+  "pick": "Hurricanes",
+  "line": null,
+  "price": "-355",
+  "tier": "PLAY",
+  "fade": false,
+  "capped": null,
+  "vs": 2.7,
+  "src": "card",
+  "at": "2026-12-11T22:13:39Z",
+  "note": "backfilled from previews/2026-12-11-1613-nhl.json"
+ },
+ {
+  "date": "2026-12-11",
+  "sport": "NHL",
+  "game": "Islanders at Hurricanes",
+  "market": "SPREAD",
+  "pick": "Hurricanes -1.5",
+  "line": -1.5,
+  "price": "-144",
+  "tier": "PLAY",
+  "fade": false,
+  "capped": null,
+  "vs": 0.5,
+  "src": "card",
+  "at": "2026-12-11T22:13:39Z",
+  "note": "backfilled from previews/2026-12-11-1613-nhl.json",
+  "conf": 8,
+  "why": "STRONG"
+ },
+ {
+  "date": "2026-12-11",
+  "sport": "CBB",
+  "game": "Tennessee Volunteers at Purdue Boilermakers",
+  "market": "TOTAL",
+  "pick": "Over 136.5",
+  "line": 136.5,
+  "price": "+104",
+  "tier": "PLAY",
+  "fade": false,
+  "capped": null,
+  "conf": 7,
+  "vs": 6.1,
+  "why": "PRESS",
+  "src": "alert",
+  "at": "2026-12-11T22:13:39Z",
+  "note": "backfilled from the posted alert card"
+ }
+]
