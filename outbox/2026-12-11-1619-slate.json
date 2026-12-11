@@ -1,0 +1,702 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Signals \u00b7 FRIDAY SLATE \u00b7 Dec 11** \u00b7 games not yet started at 4:19pm CT (NBA, NHL, NCAAB)",
+ "slate": {
+  "title": "Friday slate, games from 6:00pm CT",
+  "stamp": "FRI DEC 11 - 4:19PM",
+  "sources": "Pinnacle 4:12pm CT (Betting Insider) - Vegas CBB read about 4:14pm CT (NBA, NHL not read) - SharpFlow 3:54pm CT",
+  "sf_current": true,
+  "footer": "Rows are Pinnacle Strong and Max game lines, Vegas CBB signals, and SharpFlow sides of $1,000 or more for Fri Dec 11 games. NFL Sunday sides are not in today's window. Spurs at Celtics has money on both sides. Rangers +1.5 and Under 213.5 are backed by cold wallets (negative last-30 or market ROI), not counted as sharp. Pinnacle first-seen times were not tracked; first_seen is the read time. Vegas rows for KU@CONN and MIA@TEX were skipped (no start time confirmed in today's window). SharpFlow specialist and wallet size lookups were skipped, so no wallet press records. Star is a rule-based screen, not a prediction. No returns block: ESPN finals could not be fetched this run (fetch permission not granted), so Dec 8, Dec 9 and Dec 10 are still ungraded.",
+  "rows": [
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "SCST@NKU",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 145.5,
+    "price": -110,
+    "bet": "Under 145.5",
+    "matchup": "NCAAB - SCST @ NKU - 6:00pm CT",
+    "start_ct": "18:00 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "16-9",
+     "units": "+10.6u",
+     "c": "green",
+     "tier": "B"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "UNCG@NCSU",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 148.5,
+    "price": -110,
+    "bet": "Under 148.5",
+    "matchup": "NCAAB - UNCG @ NCSU - 6:00pm CT",
+    "start_ct": "18:00 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "16-9",
+     "units": "+10.6u",
+     "c": "green",
+     "tier": "B"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "TNST@WIU",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 145.5,
+    "price": -113,
+    "bet": "Over 145.5",
+    "matchup": "NCAAB - TNST @ WIU - 6:00pm CT",
+    "start_ct": "18:00 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "16-9",
+     "units": "+10.6u",
+     "c": "green",
+     "tier": "B"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable"
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "TENN@PUR",
+    "market": "ML",
+    "side": "TENN",
+    "line": null,
+    "price": -162,
+    "bet": "TENN ML",
+    "matchup": "NCAAB - TENN @ PUR - 7:00pm CT",
+    "start_ct": "19:00 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "41-20",
+     "units": "+24.5u",
+     "c": "green",
+     "tier": "A"
+    },
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 76
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "LAM@ORST",
+    "market": "ML",
+    "side": "ORST",
+    "line": null,
+    "price": -1311,
+    "bet": "ORST ML",
+    "matchup": "NCAAB - LAM @ ORST - 8:30pm CT",
+    "start_ct": "20:30 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "41-20",
+     "units": "+24.5u",
+     "c": "green",
+     "tier": "A"
+    },
+    "vegas_strength": 69
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "PV@USD",
+    "market": "ML",
+    "side": "USD",
+    "line": null,
+    "price": -4127,
+    "bet": "USD ML",
+    "matchup": "NCAAB - PV @ USD - 8:30pm CT",
+    "start_ct": "20:30 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "41-20",
+     "units": "+24.5u",
+     "c": "green",
+     "tier": "A"
+    },
+    "vegas_strength": 50
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "MTST@SDSU",
+    "market": "SPREAD",
+    "side": "MTST",
+    "line": 13.5,
+    "price": -107,
+    "bet": "MTST +13.5",
+    "matchup": "NCAAB - MTST @ SDSU - 9:00pm CT",
+    "start_ct": "21:00 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "7-2",
+     "units": "+7.6u",
+     "c": "grey"
+    },
+    "vegas_strength": 45
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "SCST@NKU",
+    "market": "ML",
+    "side": "NKU",
+    "line": null,
+    "price": -444,
+    "bet": "NKU ML",
+    "matchup": "NCAAB - SCST @ NKU - 6:00pm CT",
+    "start_ct": "18:00 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "41-20",
+     "units": "+24.5u",
+     "c": "green",
+     "tier": "A"
+    },
+    "vegas_strength": 39
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "NCCU@DRKE",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 138.5,
+    "price": -109,
+    "bet": "Over 138.5",
+    "matchup": "NCAAB - NCCU @ DRKE - 6:30pm CT",
+    "start_ct": "18:30 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "16-9",
+     "units": "+10.6u",
+     "c": "green",
+     "tier": "B"
+    },
+    "vegas_strength": 29
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "WYO@CSU",
+    "market": "ML",
+    "side": "WYO",
+    "line": null,
+    "price": -113,
+    "bet": "WYO ML",
+    "matchup": "NCAAB - WYO @ CSU - 7:00pm CT",
+    "start_ct": "19:00 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "41-20",
+     "units": "+24.5u",
+     "c": "green",
+     "tier": "A"
+    },
+    "vegas_strength": 16
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "WYO@CSU",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 149.5,
+    "price": -109,
+    "bet": "Over 149.5",
+    "matchup": "NCAAB - WYO @ CSU - 7:00pm CT",
+    "start_ct": "19:00 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "16-9",
+     "units": "+10.6u",
+     "c": "green",
+     "tier": "B"
+    },
+    "vegas_strength": 8
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "MTST@SDSU",
+    "market": "ML",
+    "side": "MTST",
+    "line": null,
+    "price": 725,
+    "bet": "MTST ML",
+    "matchup": "NCAAB - MTST @ SDSU - 9:00pm CT",
+    "start_ct": "21:00 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "41-20",
+     "units": "+24.5u",
+     "c": "green",
+     "tier": "A"
+    },
+    "vegas_strength": 5
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "MTST@SDSU",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 146.5,
+    "price": -111,
+    "bet": "Over 146.5",
+    "matchup": "NCAAB - MTST @ SDSU - 9:00pm CT",
+    "start_ct": "21:00 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "16-9",
+     "units": "+10.6u",
+     "c": "green",
+     "tier": "B"
+    },
+    "vegas_strength": 3
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NBA",
+    "game": "SA@BOS",
+    "market": "ML",
+    "side": "SA",
+    "line": null,
+    "price": -117,
+    "bet": "SA ML",
+    "matchup": "NBA - SA @ BOS - 7:10pm CT",
+    "start_ct": "19:10 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "SF_SIDE",
+     "SF_POOLED"
+    ],
+    "sf_site_rec": {
+     "label": "NBA ML",
+     "record": "94-45",
+     "units": "+50.8u",
+     "c": "green",
+     "tier": "S"
+    },
+    "sf_dollars": 12913,
+    "sf_team": 14333,
+    "sf_opp": 2206,
+    "sf_wallets": 4,
+    "sf_max_vs_usual": 9.3,
+    "sf_mkt_rec": "227-171",
+    "sf_mkt_roi": 10.8,
+    "sf_l30_roi": 14.1,
+    "sf_first_price": -117,
+    "sf_snapshot": "15:54",
+    "sf_l30_rec": "296-199",
+    "sf_mkt_l30_roi": 13.6,
+    "sf_all_ratio": 2.1
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NBA",
+    "game": "SA@BOS",
+    "market": "ML",
+    "side": "BOS",
+    "line": null,
+    "price": 122,
+    "bet": "BOS ML",
+    "matchup": "NBA - SA @ BOS - 7:10pm CT",
+    "start_ct": "19:10 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "SF_SIDE",
+     "SF_CONTESTED"
+    ],
+    "sf_site_rec": {
+     "label": "NBA ML",
+     "record": "94-45",
+     "units": "+50.8u",
+     "c": "green",
+     "tier": "S"
+    },
+    "sf_dollars": 2206,
+    "sf_team": 2206,
+    "sf_opp": 14333,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 0.5,
+    "sf_mkt_rec": "94-65",
+    "sf_mkt_roi": 31.9,
+    "sf_l30_roi": 16.6,
+    "sf_first_price": 122,
+    "sf_snapshot": "15:54",
+    "sf_l30_rec": "44-18",
+    "sf_mkt_l30_roi": 16.3,
+    "sf_all_ratio": 0.3
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NBA",
+    "game": "SA@BOS",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 213.5,
+    "price": 113,
+    "bet": "Under 213.5",
+    "matchup": "NBA - SA @ BOS - 7:10pm CT",
+    "start_ct": "19:10 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "SF_SIDE"
+    ],
+    "sf_site_rec": {
+     "label": "NBA TOTALS",
+     "record": "14-20",
+     "units": "-18.8u",
+     "c": "red"
+    },
+    "sf_dollars": 2014,
+    "sf_team": 0,
+    "sf_opp": 0,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 0.6,
+    "sf_mkt_rec": "1-2",
+    "sf_mkt_roi": -52.9,
+    "sf_l30_roi": 11.4,
+    "sf_first_price": 113,
+    "sf_snapshot": "15:54",
+    "sf_l30_rec": "5-4",
+    "sf_mkt_l30_roi": -52.9,
+    "sf_all_ratio": 0.6
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NBA",
+    "game": "SA@BOS",
+    "market": "SPREAD",
+    "side": "SA",
+    "line": -2.5,
+    "price": 122,
+    "bet": "SA -2.5",
+    "matchup": "NBA - SA @ BOS - 7:10pm CT",
+    "start_ct": "19:10 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "SF_SIDE"
+    ],
+    "sf_site_rec": {
+     "label": "NBA SPREAD",
+     "record": "35-33",
+     "units": "-2.2u",
+     "c": "red"
+    },
+    "sf_dollars": 1420,
+    "sf_team": 14333,
+    "sf_opp": 2206,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 0.4,
+    "sf_mkt_rec": "2-1",
+    "sf_mkt_roi": 13.8,
+    "sf_l30_roi": 11.4,
+    "sf_first_price": 122,
+    "sf_snapshot": "15:54",
+    "sf_l30_rec": "5-4",
+    "sf_mkt_l30_roi": 13.8,
+    "sf_all_ratio": 0.4
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NHL",
+    "game": "NYI@CAR",
+    "market": "ML",
+    "side": "CAR",
+    "line": null,
+    "price": -355,
+    "bet": "CAR ML",
+    "matchup": "NHL - NYI @ CAR - 6:10pm CT",
+    "start_ct": "18:10 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "SF_SIDE",
+     "SF_POOLED"
+    ],
+    "sf_site_rec": {
+     "label": "NHL ML",
+     "record": "78-62",
+     "units": "+9.0u",
+     "c": "green",
+     "tier": "B"
+    },
+    "sf_dollars": 11409,
+    "sf_team": 13766,
+    "sf_opp": 0,
+    "sf_wallets": 4,
+    "sf_max_vs_usual": 1.3,
+    "sf_mkt_rec": "40-28",
+    "sf_mkt_roi": 8.8,
+    "sf_l30_roi": 21.1,
+    "sf_first_price": -355,
+    "sf_snapshot": "15:54",
+    "sf_l30_rec": "88-53",
+    "sf_mkt_l30_roi": 8.8,
+    "sf_all_ratio": 5.9,
+    "site_lock": "Hurricanes ML 1u"
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NHL",
+    "game": "CGY@PHI",
+    "market": "ML",
+    "side": "PHI",
+    "line": null,
+    "price": -186,
+    "bet": "PHI ML",
+    "matchup": "NHL - CGY @ PHI - 6:10pm CT",
+    "start_ct": "18:10 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "SF_SIDE",
+     "SF_POOLED"
+    ],
+    "sf_site_rec": {
+     "label": "NHL ML",
+     "record": "78-62",
+     "units": "+9.0u",
+     "c": "green",
+     "tier": "B"
+    },
+    "sf_dollars": 8202,
+    "sf_team": 6848,
+    "sf_opp": 0,
+    "sf_wallets": 2,
+    "sf_max_vs_usual": 1.1,
+    "sf_mkt_rec": "40-28",
+    "sf_mkt_roi": 8.8,
+    "sf_l30_roi": 21.1,
+    "sf_first_price": -186,
+    "sf_snapshot": "15:54",
+    "sf_l30_rec": "88-53",
+    "sf_mkt_l30_roi": 8.8,
+    "sf_all_ratio": 5.0,
+    "site_lock": "Flyers ML 3u"
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NHL",
+    "game": "NYR@DET",
+    "market": "SPREAD",
+    "side": "NYR",
+    "line": 1.5,
+    "price": -213,
+    "bet": "NYR +1.5",
+    "matchup": "NHL - NYR @ DET - 6:10pm CT",
+    "start_ct": "18:10 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "SF_SIDE",
+     "SF_POOLED"
+    ],
+    "sf_site_rec": {
+     "label": "NHL SPREAD",
+     "record": "10-12",
+     "units": "-11.2u",
+     "c": "red",
+     "tier": "D"
+    },
+    "sf_dollars": 4507,
+    "sf_team": 3827,
+    "sf_opp": 0,
+    "sf_wallets": 3,
+    "sf_max_vs_usual": 0.2,
+    "sf_mkt_rec": "22-12",
+    "sf_mkt_roi": 7.9,
+    "sf_l30_roi": -5.3,
+    "sf_first_price": -213,
+    "sf_snapshot": "15:54",
+    "sf_l30_rec": "39-30",
+    "sf_mkt_l30_roi": 3.0,
+    "sf_all_ratio": 0.9,
+    "site_lock": "Rangers +1.5 1u"
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NHL",
+    "game": "NYI@CAR",
+    "market": "SPREAD",
+    "side": "CAR",
+    "line": -1.5,
+    "price": -144,
+    "bet": "CAR -1.5",
+    "matchup": "NHL - NYI @ CAR - 6:10pm CT",
+    "start_ct": "18:10 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "SF_SIDE"
+    ],
+    "sf_site_rec": {
+     "label": "NHL SPREAD",
+     "record": "10-12",
+     "units": "-11.2u",
+     "c": "red",
+     "tier": "D"
+    },
+    "sf_dollars": 3003,
+    "sf_team": 13766,
+    "sf_opp": 0,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 0.5,
+    "sf_mkt_rec": "19-10",
+    "sf_mkt_roi": 37.5,
+    "sf_l30_roi": 21.1,
+    "sf_first_price": -144,
+    "sf_snapshot": "15:54",
+    "sf_l30_rec": "88-53",
+    "sf_mkt_l30_roi": 37.5,
+    "sf_all_ratio": 2.2
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NHL",
+    "game": "LA@SJ",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 4.5,
+    "price": -529,
+    "bet": "Over 4.5",
+    "matchup": "NHL - LA @ SJ - 9:10pm CT",
+    "start_ct": "21:10 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "SF_SIDE"
+    ],
+    "sf_site_rec": {
+     "label": "NHL TOTALS",
+     "record": "24-16",
+     "units": "+9.5u",
+     "c": "green",
+     "tier": "B"
+    },
+    "sf_dollars": 2164,
+    "sf_team": 2164,
+    "sf_opp": 0,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 0.3,
+    "sf_mkt_rec": "29-15",
+    "sf_mkt_roi": 40.7,
+    "sf_l30_roi": 21.1,
+    "sf_first_price": -529,
+    "sf_snapshot": "15:54",
+    "sf_l30_rec": "88-53",
+    "sf_mkt_l30_roi": 40.7,
+    "sf_all_ratio": 1.6
+   },
+   {
+    "date": "2026-12-11",
+    "sport": "NCAAB",
+    "game": "TENN@PUR",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 136.5,
+    "price": 104,
+    "bet": "Over 136.5",
+    "matchup": "NCAAB - TENN @ PUR - 7:00pm CT",
+    "start_ct": "19:00 CT",
+    "first_seen": "16:22",
+    "buckets": [
+     "SF_SIDE"
+    ],
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "16-9",
+     "units": "+10.6u",
+     "c": "green",
+     "tier": "B"
+    },
+    "sf_dollars": 3650,
+    "sf_team": 3650,
+    "sf_opp": 0,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 6.1,
+    "sf_mkt_rec": "29-22",
+    "sf_mkt_roi": 23.5,
+    "sf_l30_roi": 7.3,
+    "sf_first_price": 104,
+    "sf_snapshot": "15:54",
+    "sf_l30_rec": "66-31",
+    "sf_mkt_l30_roi": 16.7,
+    "sf_all_ratio": 8.3,
+    "site_lock": "Over 136.5 2u"
+   }
+  ]
+ }
+}
