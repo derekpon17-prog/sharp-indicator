@@ -192,6 +192,8 @@ function buildCards(sp, latest, flags, before, after) { // before: optional Date
   const data = sides.map(s => ({ game: s.matchup, market: s.market, pick: s.pick, start_utc: s.st.toISOString(), dollars: s.dollars, opp_dollars: s.oppD, wallets: s.wallets,
     max_vs_usual: +s.vs, all_sport_ratio: s.big.usualAll ? +(s.big.dollars / s.big.usualAll).toFixed(2) : null, price: s.big.price, line: s.big.line ?? null,
     l30_rec: s.big.l30Rec || null, l30_roi: s.big.l30Roi ?? null, mkt_rec: s.big.mktRecord || null, mkt_roi: s.big.mktRoi ?? null, mkt_l30_rec: s.big.mktL30Rec || null, tail: s.tail, tier: tierBy[s.matchup + '|' + grpOf(s.market)] || null }));
+  { const day = ctDay(now); const es = data.filter(d => d.tier === 'PLAY' || d.tier === 'LEAN').map(d => ({ date: ctDay(new Date(d.start_utc)), sport: sp, game: d.game, market: d.market, pick: d.pick, line: d.line, price: d.price, tier: d.tier, vs: d.max_vs_usual, src: 'card', at: now.toISOString() }));
+    const byDay = {}; for (const e of es) (byDay[e.date] ||= []).push(e); for (const [d, x] of Object.entries(byDay)) R.appendTierLog(OUT + '/tierlog.json', x, d); }
   const cards = [];
   const snap = latest.scannedAt ? ctTime(new Date(latest.scannedAt)) : 'n/a';
   for (let i = 0; i < rows.length && cards.length < 3; i += 12) {

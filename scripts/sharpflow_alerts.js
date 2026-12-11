@@ -127,7 +127,7 @@ const specOf = (sp, ts) => { const ids = new Set(ts.map(t => t.wid).filter(Boole
 const grpOf = m => m === 'TOTAL' ? 'total' : 'team';
 // Kickoff countdown (Derek, Nov 21): alerts can land minutes before the game, so say how long is left.
 const kickTxt = st => { const m = Math.round((st - now) / 60000); return m < 1 ? ' - KICKOFF NOW' : m <= 10 ? ' - LATE: kickoff in ' + m + ' min' : ' - kickoff in ' + (m >= 90 ? Math.floor(m / 60) + 'h ' + (m % 60) + 'm' : m + ' min'); };
-const gseen = {}, rows = [];
+const gseen = {}, rows = [], tierRows = [];
 for (const s of send) {
   const gk = s.sp + '|' + s.matchup + '|' + grpOf(s.market); if (gseen[gk]) continue; gseen[gk] = 1;
   const tix = (latest.tickets || []).filter(t => t.sport === s.sp && t.matchup === s.matchup && grpOf(t.market) === grpOf(s.market));
@@ -137,9 +137,11 @@ for (const s of send) {
   const growTxt = s.prev != null ? `GREW ${k(s.prev)} to ${k(s.good)}` : `NEW ${k(s.good)} on ${s.pick}`;
   R.labBoth(s.sp, r);
   const pv = R.polyFor(POLY, s.sp, s.matchup, grpOf(s.market), r);
+  if (r.rec) tierRows.push({ date: ctDay(s.st), sport: s.sp, game: s.matchup, market: s.market, pick: s.pick, line: s.big && s.big.line != null ? s.big.line : null, price: s.big ? s.big.price : null, tier: r.tier, conf: r.confidence, vs: +s.vs || null, why: s.why || null, src: 'alert', at: now.toISOString() });
   rows.push({ st: s.st, sp: s.sp, eyebrow: s.matchup, time: ctTime(s.st) + ' CT', tag: r.tag, sources: pv.sources, bet: r.tier + ' - ' + r.bet, price: r.price,
     for: pv.for, against: pv.against, moneyBar: r.moneyBar, confidence: r.confidence, callout: r.callout, footerLabel: (s.why ? s.why + ' - ' : '') + (R.postedNote(POSTED, s.sp, s.matchup, s.pick, s.market) ? R.postedNote(POSTED, s.sp, s.matchup, s.pick, s.market) + ' - ' : '') + (pv.sources.length > 1 ? 'SHARP FLOW + POLYMARKET - ' : '') + growTxt + kickTxt(s.st) + (R.siteLockTxt(latest.plays, s.sp, s.matchup, grpOf(s.market)) ? ' - ' + R.siteLockTxt(latest.plays, s.sp, s.matchup, grpOf(s.market)) : '') });
 }
+{ const byDay = {}; for (const e of tierRows) (byDay[e.date] ||= []).push(e); for (const [d, es] of Object.entries(byDay)) R.appendTierLog(OUT + '/tierlog.json', es, d); }
 if (!rows.length) { console.log('no EDGE or trigger rows - nothing posted'); for (let i = 0; i < send.length; i++) {} finish(0); return; }
 rows.sort((a, b) => b.confidence - a.confidence || a.st - b.st); // Derek, Nov 18: order by confidence, not kickoff time
 const secs = [];

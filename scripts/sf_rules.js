@@ -369,4 +369,14 @@ function postedNote(posted, sport, matchup, pick, market) {
   return null;
 }
 
-module.exports = { sizeGate, isStrong, labBoth, siteRecFor, siteTier, setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };
+/* Tier log (Derek, Dec 11 2026: "fresh record starting after today's plays"). Append-only tierlog.json on the sharpflow branch:
+   one entry per date|sport|game|market|pick, first sighting wins. Nothing dated before TIER_START is logged. The daily summary grades it. */
+const TIER_START = process.env.TIER_START || '2026-12-12';
+function appendTierLog(file, entries, day) {
+  if (!entries.length || day < TIER_START) return 0;
+  const fs = require('fs'); let log = []; try { log = JSON.parse(fs.readFileSync(file, 'utf8')); } catch {}
+  const seen = new Set(log.map(e => [e.date, e.sport, e.game, e.market, e.pick].join('|'))); let n = 0;
+  for (const e of entries) { const k = [e.date, e.sport, e.game, e.market, e.pick].join('|'); if (!seen.has(k)) { seen.add(k); log.push(e); n++; } }
+  if (n) fs.writeFileSync(file, JSON.stringify(log)); return n;
+}
+module.exports = { appendTierLog, sizeGate, isStrong, labBoth, siteRecFor, siteTier, setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };
