@@ -16,7 +16,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 2527,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Chargers at Raiders|SPREAD|Chargers +3.5": {
    "sport": "NFL",
@@ -32,7 +32,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 2172,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Broncos at Jets|ML|Jets": {
    "sport": "NFL",
@@ -48,7 +48,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 1283,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Flames at Flyers|ML|Flyers": {
    "sport": "NHL",
@@ -64,7 +64,7 @@
    "maxVsUsual": 5.2,
    "maxDollars": 1354,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Spurs at Celtics|ML|Spurs": {
    "sport": "NBA",
@@ -77,8 +77,41 @@
    "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 2.3,
-   "maxDollars": 3850,
+   "maxVsUsual": 8.9,
+   "maxDollars": 6628,
+   "opposedSeen": true,
+   "snapshots": 3
+  },
+  "Islanders at Hurricanes|ML|Hurricanes": {
+   "sport": "NHL",
+   "matchup": "Islanders at Hurricanes",
+   "market": "ML",
+   "pick": "Hurricanes",
+   "kickoffEt": "Fri, Dec 11, 7:10 PM",
+   "firstSeenAt": "2026-12-11T18:52:41.508Z",
+   "firstPrice": "-355",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.7,
+   "maxDollars": 1773,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Denver Pioneers at UTSA Roadrunners|TOTAL|Under 144.5": {
+   "sport": "CBB",
+   "matchup": "Denver Pioneers at UTSA Roadrunners",
+   "market": "TOTAL",
+   "pick": "Under 144.5",
+   "kickoffEt": "Fri, Dec 11, 12:00 PM",
+   "firstSeenAt": "2026-12-11T18:52:41.508Z",
+   "firstPrice": "+113",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 3.2,
+   "maxDollars": 1895,
    "opposedSeen": true,
    "snapshots": 1
   }

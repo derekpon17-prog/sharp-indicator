@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "scannedAt": "2026-12-11T15:35:57.651Z",
+ "scannedAt": "2026-12-11T18:26:46.925Z",
  "sports": {
   "NFL": [
    {
@@ -110,10 +110,10 @@
       "market": "ML",
       "pick": "Broncos",
       "line": null,
-      "price": "-167",
-      "dollars": 6830,
+      "price": "-166",
+      "dollars": 7212,
       "vsUsual": 1,
-      "vsUsualAll": 5.9
+      "vsUsualAll": 6.2
      },
      {
       "matchup": "Rams at 49ers",
@@ -193,6 +193,27 @@
     ]
    },
    {
+    "id": "a0cff6",
+    "gap": 3.4,
+    "overall": "1102-970",
+    "sport": "553-424",
+    "returnPct": 8.2,
+    "last10": "7-3",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Spurs at Celtics",
+      "market": "ML",
+      "pick": "Spurs",
+      "line": null,
+      "price": "-117",
+      "dollars": 6628,
+      "vsUsual": 8.9,
+      "vsUsualAll": 2
+     }
+    ]
+   },
+   {
     "id": "ead6ff",
     "gap": 0,
     "overall": "5-4",
@@ -210,6 +231,16 @@
       "dollars": 1420,
       "vsUsual": 0.4,
       "vsUsualAll": 0.4
+     },
+     {
+      "matchup": "Spurs at Celtics",
+      "market": "TOTAL",
+      "pick": "Under 213.5",
+      "line": 213.5,
+      "price": "+113",
+      "dollars": 2014,
+      "vsUsual": 0.6,
+      "vsUsualAll": 0.6
      }
     ]
    },
@@ -236,6 +267,27 @@
    }
   ],
   "NHL": [
+   {
+    "id": "3102d7",
+    "gap": 18.9,
+    "overall": "167-167",
+    "sport": "42-19",
+    "returnPct": 39.7,
+    "last10": "8-2",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Islanders at Hurricanes",
+      "market": "ML",
+      "pick": "Hurricanes",
+      "line": null,
+      "price": "-355",
+      "dollars": 1773,
+      "vsUsual": 2.7,
+      "vsUsualAll": 2.5
+     }
+    ]
+   },
    {
     "id": "487b8b",
     "gap": 1.7,
@@ -287,6 +339,16 @@
       "dollars": 996,
       "vsUsual": 1,
       "vsUsualAll": 1
+     },
+     {
+      "matchup": "Alabama State Hornets at Auburn Tigers",
+      "market": "ML",
+      "pick": "Auburn Tigers",
+      "line": null,
+      "price": "-2400",
+      "dollars": 539,
+      "vsUsual": 0.6,
+      "vsUsualAll": 0.6
      }
     ]
    },
@@ -308,6 +370,48 @@
       "dollars": 705,
       "vsUsual": 1,
       "vsUsualAll": 0.4
+     }
+    ]
+   },
+   {
+    "id": "aaedcd",
+    "gap": 6.9,
+    "overall": "270-195",
+    "sport": "76-41",
+    "returnPct": 10.8,
+    "last10": "8-2",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Denver Pioneers at UTSA Roadrunners",
+      "market": "TOTAL",
+      "pick": "Under 144.5",
+      "line": 144.5,
+      "price": "+113",
+      "dollars": 1895,
+      "vsUsual": 3.2,
+      "vsUsualAll": 4.3
+     }
+    ]
+   },
+   {
+    "id": "51176e",
+    "gap": 5.8,
+    "overall": "291-246",
+    "sport": "9-6",
+    "returnPct": 22.2,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Denver Pioneers at UTSA Roadrunners",
+      "market": "TOTAL",
+      "pick": "Over 144.5",
+      "line": 144.5,
+      "price": "-113",
+      "dollars": 3000,
+      "vsUsual": 1,
+      "vsUsualAll": 2.5
      }
     ]
    }
