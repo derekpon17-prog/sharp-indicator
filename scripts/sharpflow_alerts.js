@@ -164,6 +164,10 @@ for (const s of send) {
   const tix = (latest.tickets || []).filter(t => t.sport === s.sp && t.matchup === s.matchup && grpOf(t.market) === grpOf(s.market));
   const r = R.matchupRow(s.sp, tix, grpOf(s.market)); if (!r) continue;
   // Verdict-only (Derek, Dec 11): a plain new/grown side is sent only when the read is an EDGE; trigger alerts always go.
+  // Dec 12: only PLAY and LEAN ever post. A trigger on a WATCH or PASS read is dropped and its trigger flag cleared so it can fire later if the read upgrades.
+  if (r.tier !== 'PLAY' && r.tier !== 'LEAN') { for (const id of ['PRESS', 'STRONG']) delete st.trig[s.key + '|' + id]; continue; }
+  // Dec 12: one message per play - skip a bet the pre-game card already carried today.
+  if (R.sentBy(OUT + '/tierlog.json', ctDay(s.st), s.sp, s.matchup, r.bet, 'card')) { console.log('skip (already on card):', s.matchup, r.bet); continue; }
   if (!s.why && !String((r.tag || {}).t || '').startsWith('EDGE')) { st.sides[s.key].d = s.prev == null ? st.sides[s.key].d : st.sides[s.key].d; continue; }
   const growTxt = s.prev != null ? `GREW ${k(s.prev)} to ${k(s.good)}` : `NEW ${k(s.good)} on ${s.pick}`;
   R.labBoth(s.sp, r);

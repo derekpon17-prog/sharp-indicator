@@ -174,6 +174,8 @@ function buildCards(sp, latest, flags, before, after) { // before: optional Date
     tierBy[s.matchup + '|' + grpOf(s.market)] = r.tier; fadeBy[s.matchup + '|' + grpOf(s.market)] = !!r.fade; leanBy[s.matchup + '|' + grpOf(s.market)] = r.lean || null; betBy[s.matchup + '|' + grpOf(s.market)] = r.bet || '';
     // Verdict-only (Derek, Dec 11 2026): the card carries PLAY and LEAN rows only, best first, max MAX_PLAYS. Every side's tier is still logged in data.
     if (r.tier !== 'PLAY' && r.tier !== 'LEAN') continue;
+    // Dec 12: one message per play - a bet already posted as an alert today is not repeated on the card.
+    if (R.sentBy(OUT + '/tierlog.json', ctDay(s.st), sp, s.matchup, r.bet, 'alert')) { console.log('skip (already alerted):', s.matchup, r.bet); continue; }
     // Nov 30: only the side the headline backs can be starred (never a SPLIT, never the other team's tail).
     const onLean = x => grpOf(s.market) === 'total' ? x.pick.split(' ')[0] === r.lean : R.teamOf(x.pick) === r.lean;
     const star = !!r.lean && sides.some(x => x.matchup === s.matchup && grpOf(x.market) === grpOf(s.market) && x.tail && onLean(x));

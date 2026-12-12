@@ -415,4 +415,11 @@ function updateTierFlips(file, evalFn, now) {
   if (dirty) fs.writeFileSync(file, JSON.stringify(log));
   return flips;
 }
-module.exports = { updateTierFlips, appendTierLog, sizeGate, isStrong, labBoth, siteRecFor, siteTier, setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };
+/* One message per play (Derek, Dec 12): has this headline bet already been posted by the other channel today? Reads tierlog.json.
+   bet is the matchupRow headline text (pick + price), e.g. "Hurricanes -1.5 -149"; src is 'alert' or 'card'. */
+function sentBy(file, day, sport, game, bet, src) {
+  let log = []; try { log = JSON.parse(require('fs').readFileSync(file, 'utf8')); } catch { return false; }
+  const b = String(bet || '');
+  return log.some(e => e.date === day && e.sport === sport && e.game === game && e.src === src && (b === e.pick || b.startsWith(e.pick + ' ')));
+}
+module.exports = { sentBy, updateTierFlips, appendTierLog, sizeGate, isStrong, labBoth, siteRecFor, siteTier, setWalletSizes, countedVs, OPP_MAX, teamOf, tagWallets, postedNote, labRows, polyFor, siteLockTxt, formRoi, matchupRow, isOpposed, againstChips, status, simpleChips, cold, coldMkt, coldForm, coldWhy, hotWins, floorFor, sizeChip, segmentChips, recPlay, confFor, CONF_LEGEND };
