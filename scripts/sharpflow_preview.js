@@ -173,7 +173,7 @@ function buildCards(sp, latest, flags, before, after) { // before: optional Date
     const r = R.matchupRow(sp, tix, grpOf(s.market)); if (!r) continue;
     tierBy[s.matchup + '|' + grpOf(s.market)] = r.tier; fadeBy[s.matchup + '|' + grpOf(s.market)] = !!r.fade; leanBy[s.matchup + '|' + grpOf(s.market)] = r.lean || null; betBy[s.matchup + '|' + grpOf(s.market)] = r.bet || '';
     // Verdict-only (Derek, Dec 11 2026): the card carries PLAY and LEAN rows only, best first, max MAX_PLAYS. Every side's tier is still logged in data.
-    if (r.tier !== 'PLAY' && r.tier !== 'LEAN') continue;
+    if (r.tier !== 'PLAY') continue;   // Dec 12 (council, option B): the card pushes PLAY only; LEANs are logged below and shown on the morning board
     // Dec 12: one message per play - a bet already posted as an alert today is not repeated on the card.
     if (R.sentBy(OUT + '/tierlog.json', ctDay(s.st), sp, s.matchup, r.bet, 'alert')) { console.log('skip (already alerted):', s.matchup, r.bet); continue; }
     // Nov 30: only the side the headline backs can be starred (never a SPLIT, never the other team's tail).
@@ -196,7 +196,7 @@ function buildCards(sp, latest, flags, before, after) { // before: optional Date
   const data = sides.map(s => ({ game: s.matchup, market: s.market, pick: s.pick, start_utc: s.st.toISOString(), dollars: s.dollars, opp_dollars: s.oppD, wallets: s.wallets,
     max_vs_usual: +s.vs, all_sport_ratio: s.big.usualAll ? +(s.big.dollars / s.big.usualAll).toFixed(2) : null, price: s.big.price, line: s.big.line ?? null,
     l30_rec: s.big.l30Rec || null, l30_roi: s.big.l30Roi ?? null, mkt_rec: s.big.mktRecord || null, mkt_roi: s.big.mktRoi ?? null, mkt_l30_rec: s.big.mktL30Rec || null, tail: s.tail, tier: onPick(s) ? (tierBy[s.matchup + '|' + grpOf(s.market)] || null) : null, fade: onPick(s) ? (fadeBy[s.matchup + '|' + grpOf(s.market)] || false) : false }));
-  { const day = ctDay(now); const es = data.filter(d => d.tier === 'PLAY' || d.tier === 'LEAN').map(d => ({ date: ctDay(new Date(d.start_utc)), sport: sp, game: d.game, market: d.market, pick: d.pick, line: d.line, price: d.price, tier: d.tier, fade: !!d.fade, vs: d.max_vs_usual, src: 'card', start: d.start_utc, at: now.toISOString() }));
+  { const day = ctDay(now); const es = data.filter(d => d.tier === 'PLAY' || d.tier === 'LEAN').map(d => ({ date: ctDay(new Date(d.start_utc)), sport: sp, game: d.game, market: d.market, pick: d.pick, line: d.line, price: d.price, tier: d.tier, fade: !!d.fade, vs: d.max_vs_usual, src: d.tier === 'PLAY' ? 'card' : 'board', start: d.start_utc, at: now.toISOString() }));
     const byDay = {}; for (const e of es) (byDay[e.date] ||= []).push(e); for (const [d, x] of Object.entries(byDay)) R.appendTierLog(OUT + '/tierlog.json', x, d); }
   const cards = [];
   const snap = latest.scannedAt ? ctTime(new Date(latest.scannedAt)) : 'n/a';

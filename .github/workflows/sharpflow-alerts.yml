@@ -40,8 +40,12 @@ jobs:
       - name: Build alerts
         id: alerts
         run: node scripts/sharpflow_alerts.js
-      - name: Site lock gap alert (locks on the Sharp Flow site that no card of ours has)
+      - name: Morning board (council option B, Dec 12 2026) - one text message a day with PLAYs, LEANs and site locks
+        id: board
+        run: node scripts/sharpflow_board.js
+      - name: Site lock gap alert (retired Dec 12 2026 - locks now ride on the morning board)
         id: locks
+        if: false
         run: |
           git clone -q --depth 1 -b outbox "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ob_read || mkdir -p ob_read
           node scripts/site_lock_alert.js sf_branch ob_read cards || echo "locks_wrote=0" >> "$GITHUB_OUTPUT"
@@ -54,7 +58,7 @@ jobs:
           git commit -q -m "sharpflow alerts $(date -u +%F-%H%M)"
           git push -q origin sharpflow || { git pull -q --rebase origin sharpflow && git push -q origin sharpflow; }
       - name: Send alert card to Discord outbox
-        if: (steps.alerts.outputs.wrote != '' && steps.alerts.outputs.wrote != '0') || steps.locks.outputs.locks_wrote == '1'
+        if: (steps.alerts.outputs.wrote != '' && steps.alerts.outputs.wrote != '0') || steps.board.outputs.board_wrote == '1' || steps.locks.outputs.locks_wrote == '1'
         run: |
           git clone -q --depth 1 -b outbox "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" ob
           cp cards/*.json ob/outbox/

@@ -396,7 +396,13 @@ function appendTierLog(file, entries, day) {
   if (!entries.length || day < TIER_START) return 0;
   const fs = require('fs'); let log = []; try { log = JSON.parse(fs.readFileSync(file, 'utf8')); } catch {}
   const seen = new Set(log.map(e => [e.date, e.sport, e.game, e.market, e.pick].join('|'))); let n = 0;
-  for (const e of entries) { const k = [e.date, e.sport, e.game, e.market, e.pick].join('|'); if (!seen.has(k)) { seen.add(k); log.push(e); n++; } }
+  for (const e of entries) {
+    const k = [e.date, e.sport, e.game, e.market, e.pick].join('|');
+    if (!seen.has(k)) { seen.add(k); log.push(e); n++; continue; }
+    // Dec 12: a LEAN that was only logged for the board (src 'board', never pushed) is replaced when the same bet is posted as a PLAY, so the record holds the posted tier.
+    const i = log.findIndex(x => [x.date, x.sport, x.game, x.market, x.pick].join('|') === k);
+    if (i >= 0 && log[i].src === 'board' && e.tier === 'PLAY' && e.src !== 'board') { log[i] = e; n++; }
+  }
   if (n) fs.writeFileSync(file, JSON.stringify(log)); return n;
 }
 /* Flip tracking (Derek, Dec 11): the record counts the tier we POSTED (e.tier, at the posted price), because that is what gets bet. Until kickoff each run
