@@ -115,18 +115,23 @@ let flipCount = 0;
     return { tier: (r.tier === 'PLAY' || r.tier === 'LEAN') && same ? r.tier : 'WATCH', row: r };
   }, now) : [];
   if (flips.length) {
-    // Dec 12 (council, option B): a flip is one short text line, not a card.
-    const lines = [];
+    const frows = [];
     for (const { e, ev } of flips) {
-      const r = ev.row, st0 = new Date(e.start), mins = Math.max(0, Math.round((st0 - now) / 60000));
-      const co = r && r.callout ? String(typeof r.callout === 'object' ? (r.callout.t || r.callout.txt || '') : r.callout).replace(/\s+/g, ' ').trim() : '';
-      lines.push('FLIPPED - ' + e.pick + ' (posted PLAY at ' + e.price + ', ' + e.game + ') is now ' + ev.tier + (co ? '. ' + co : '') + '. Kickoff in ' + (mins >= 90 ? Math.floor(mins / 60) + 'h ' + (mins % 60) + 'm' : mins + ' min') + '. Still counts as a PLAY in the record. Cash out is your call.');
+      const r = ev.row; if (!r) continue;
+      R.labBoth(e.sport, r);
+      const pv = R.polyFor(POLY, e.sport, e.game, gOf(e.market), r), st0 = new Date(e.start), mins = Math.max(0, Math.round((st0 - now) / 60000));
+      frows.push({ eyebrow: e.game, time: ctTime(st0) + ' CT', tag: { t: 'FLIPPED: was PLAY, now ' + ev.tier, c: 'red' }, sources: pv.sources, bet: 'FLIPPED to ' + ev.tier + ' - ' + e.pick, price: r.price,
+        for: pv.for, against: pv.against, moneyBar: r.moneyBar, confidence: r.confidence, callout: r.callout,
+        footerLabel: 'POSTED PLAY ' + e.pick + ' ' + e.price + ' - cash out is your call - kickoff in ' + (mins >= 90 ? Math.floor(mins / 60) + 'h ' + (mins % 60) + 'm' : mins + ' min'), sp: e.sport, st: st0 });
     }
-    if (lines.length) {
+    if (frows.length) {
+      const secs = []; for (const r of frows) { const h = `${r.sp} - ${ctTime(r.st).toUpperCase()} CT`; let x = secs.find(y => y.heading === h); if (!x) secs.push(x = { heading: h, picks: [] }); const { st: _a, sp: _b, ...pk } = r; x.picks.push(pk); }
+      const fcard = { route: 'Sharp Signals', content: `**Sharp Flow flip** - ${frows.length} posted PLAY${frows.length === 1 ? '' : 's'} lost the tier`,
+        boards: [{ design: 'sharpflow', brand: 'SHARP FLOW FLIP', title: 'Posted PLAY flipped', subtitle: 'Money came in against a posted PLAY - the record still counts it as a PLAY at the posted price. Cash out is your call', sections: secs, legend: R.CONF_LEGEND, footer: 'Wallet money, not a pick. Leans, not guarantees' }] };
       fs.mkdirSync(CARD_DIR, { recursive: true });
       const hh = new Intl.DateTimeFormat('en-GB', { timeZone: 'America/Chicago', hour: '2-digit', minute: '2-digit', hour12: false }).format(now).replace(':', '');
-      fs.writeFileSync(`${CARD_DIR}/${today}-${hh}-sharpflow-flip.json`, JSON.stringify({ parts: ['Sharp Signals ' + lines.join('\n\n')] }, null, 1));
-      flipCount = lines.length; console.log('wrote flip message', lines.length);
+      fs.writeFileSync(`${CARD_DIR}/${today}-${hh}-sharpflow-flip.json`, JSON.stringify(fcard, null, 1));
+      flipCount = frows.length; console.log('wrote flip card', frows.length);
     }
   }
 }
