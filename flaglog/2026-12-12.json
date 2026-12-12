@@ -50,7 +50,7 @@
    "maxVsUsual": 1.4,
    "maxDollars": 5644,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 8
   },
   "Butler Bulldogs at Providence Friars|SPREAD|Providence Friars -8.5": {
    "sport": "CBB",
@@ -84,7 +84,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 2787,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 8
   },
   "Chargers at Raiders|SPREAD|Chargers +3.5": {
    "sport": "NFL",
@@ -100,7 +100,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 2172,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Broncos at Jets|ML|Jets": {
    "sport": "NFL",
@@ -116,7 +116,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 1283,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Canadiens at Blue Jackets|SPREAD|Blue Jackets +2.5": {
    "sport": "NHL",
@@ -148,7 +148,7 @@
    "maxVsUsual": 3.7,
    "maxDollars": 1353,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Cal State Fullerton Titans at BYU Cougars|ML|BYU Cougars": {
    "sport": "CBB",
@@ -194,10 +194,10 @@
    "tags": [
     "SIZED_UP"
    ],
-   "maxVsUsual": 1.3,
-   "maxDollars": 9440,
+   "maxVsUsual": 1.4,
+   "maxDollars": 9456,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Broncos at Jets|ML|Broncos": {
    "sport": "NFL",
@@ -211,9 +211,9 @@
     "SIZED_UP"
    ],
    "maxVsUsual": 1.1,
-   "maxDollars": 7430,
+   "maxDollars": 7467,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Capitals at Avalanche|ML|Avalanche": {
    "sport": "NHL",
@@ -230,7 +230,7 @@
    "maxVsUsual": 2.9,
    "maxDollars": 56303,
    "opposedSeen": true,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Old Dominion Monarchs at George Mason Patriots|SPREAD|Old Dominion Monarchs +11.5": {
    "sport": "CBB",
@@ -281,7 +281,7 @@
    "maxVsUsual": 1.8,
    "maxDollars": 2297,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Bruins at Hurricanes|ML|Hurricanes": {
    "sport": "NHL",
@@ -297,7 +297,7 @@
    "maxVsUsual": 3.4,
    "maxDollars": 1872,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Blues at Stars|SPREAD|Blues +1.5": {
    "sport": "NHL",
@@ -313,7 +313,7 @@
    "maxVsUsual": 3,
    "maxDollars": 1180,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Devils at Bruins|ML|Devils": {
    "sport": "NHL",
@@ -344,6 +344,120 @@
    ],
    "maxVsUsual": 1.2,
    "maxDollars": 2999,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Bears at Dolphins|SPREAD|Bears -16.5": {
+   "sport": "NFL",
+   "matchup": "Bears at Dolphins",
+   "market": "SPREAD",
+   "pick": "Bears -16.5",
+   "kickoffEt": "Sun, Dec 13, 1:00 PM",
+   "firstSeenAt": "2026-12-12T23:14:05.708Z",
+   "firstPrice": "-100",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.6,
+   "maxDollars": 8530,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Saint Mary's Gaels at New Mexico Lobos|TOTAL|Under 155.5": {
+   "sport": "CBB",
+   "matchup": "Saint Mary's Gaels at New Mexico Lobos",
+   "market": "TOTAL",
+   "pick": "Under 155.5",
+   "kickoffEt": "Sat, Dec 12, 6:30 PM",
+   "firstSeenAt": "2026-12-12T23:14:05.708Z",
+   "firstPrice": "-110",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 7.2,
+   "maxDollars": 4768,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Bucks at Grizzlies|SPREAD|Bucks": {
+   "sport": "NBA",
+   "matchup": "Bucks at Grizzlies",
+   "market": "SPREAD",
+   "pick": "Bucks",
+   "kickoffEt": "Sat, Dec 12, 5:10 PM",
+   "firstSeenAt": "2026-12-12T23:14:05.708Z",
+   "firstPrice": "+113",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 1.4,
+   "maxDollars": 3979,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "UAB Blazers at Western Kentucky Hilltoppers|SPREAD|Western Kentucky Hilltoppers -7.5": {
+   "sport": "CBB",
+   "matchup": "UAB Blazers at Western Kentucky Hilltoppers",
+   "market": "SPREAD",
+   "pick": "Western Kentucky Hilltoppers -7.5",
+   "kickoffEt": "Sat, Dec 12, 7:00 PM",
+   "firstSeenAt": "2026-12-12T23:14:05.708Z",
+   "firstPrice": "-100",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 1639,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Timberwolves at Suns|ML|Suns": {
+   "sport": "NBA",
+   "matchup": "Timberwolves at Suns",
+   "market": "ML",
+   "pick": "Suns",
+   "kickoffEt": "Sat, Dec 12, 9:10 PM",
+   "firstSeenAt": "2026-12-12T23:14:05.708Z",
+   "firstPrice": "+112",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 6.6,
+   "maxDollars": 4909,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Oilers at Senators|TOTAL|Under 5.5": {
+   "sport": "NHL",
+   "matchup": "Oilers at Senators",
+   "market": "TOTAL",
+   "pick": "Under 5.5",
+   "kickoffEt": "Sat, Dec 12, 7:10 PM",
+   "firstSeenAt": "2026-12-12T23:14:05.708Z",
+   "firstPrice": "+104",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.7,
+   "maxDollars": 5608,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Giants at Seahawks|TOTAL|Over": {
+   "sport": "NFL",
+   "matchup": "Giants at Seahawks",
+   "market": "TOTAL",
+   "pick": "Over",
+   "kickoffEt": "Sun, Dec 13, 4:25 PM",
+   "firstSeenAt": "2026-12-12T23:14:05.708Z",
+   "firstPrice": "+113",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 3053,
    "opposedSeen": false,
    "snapshots": 1
   }
