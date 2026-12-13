@@ -179,7 +179,7 @@
    "maxVsUsual": 1.4,
    "maxDollars": 9466,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Clippers at Spurs|SPREAD|Spurs -6.5": {
    "sport": "NBA",
@@ -195,7 +195,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 3000,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Broncos at Jets|ML|Broncos": {
    "sport": "NFL",
@@ -260,8 +260,8 @@
    ],
    "maxVsUsual": 2.3,
    "maxDollars": 1031,
-   "opposedSeen": false,
-   "snapshots": 2
+   "opposedSeen": true,
+   "snapshots": 3
   },
   "Broncos at Jets|SPREAD|Broncos -2.5": {
    "sport": "NFL",
@@ -406,10 +406,10 @@
    "tags": [
     "STRONG_VS_STRONG"
    ],
-   "maxVsUsual": 0.1,
+   "maxVsUsual": 0.8,
    "maxDollars": 6876,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Texans at Commanders|TOTAL|Over": {
    "sport": "NFL",
@@ -457,6 +457,152 @@
    ],
    "maxVsUsual": 1.1,
    "maxDollars": 242096,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Raptors at Thunder|SPREAD|Thunder -4.5": {
+   "sport": "NBA",
+   "matchup": "Raptors at Thunder",
+   "market": "SPREAD",
+   "pick": "Thunder -4.5",
+   "kickoffEt": "Sun, Dec 13, 3:42 PM",
+   "firstSeenAt": "2026-12-13T23:14:38.175Z",
+   "firstPrice": "+104",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.5,
+   "maxDollars": 57960,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Pistons at Pacers|ML|Pacers": {
+   "sport": "NBA",
+   "matchup": "Pistons at Pacers",
+   "market": "ML",
+   "pick": "Pacers",
+   "kickoffEt": "Sun, Dec 13, 5:10 PM",
+   "firstSeenAt": "2026-12-13T23:14:38.175Z",
+   "firstPrice": "+102",
+   "tags": [
+    "STRONG_VS_OTHER",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 3.7,
+   "maxDollars": 228912,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Chargers at Raiders|SPREAD|Chargers": {
+   "sport": "NFL",
+   "matchup": "Chargers at Raiders",
+   "market": "SPREAD",
+   "pick": "Chargers",
+   "kickoffEt": "Sun, Dec 13, 4:05 PM",
+   "firstSeenAt": "2026-12-13T23:14:38.175Z",
+   "firstPrice": "+104",
+   "tags": [
+    "STRONG_VS_STRONG"
+   ],
+   "maxVsUsual": 1,
+   "maxDollars": 2172,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Pistons at Pacers|SPREAD|Pacers -2.5": {
+   "sport": "NBA",
+   "matchup": "Pistons at Pacers",
+   "market": "SPREAD",
+   "pick": "Pacers -2.5",
+   "kickoffEt": "Sun, Dec 13, 5:10 PM",
+   "firstSeenAt": "2026-12-13T23:14:38.175Z",
+   "firstPrice": "+133",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.5,
+   "maxDollars": 1988,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Rockets at Bulls|ML|Rockets": {
+   "sport": "NBA",
+   "matchup": "Rockets at Bulls",
+   "market": "ML",
+   "pick": "Rockets",
+   "kickoffEt": "Sun, Dec 13, 6:10 PM",
+   "firstSeenAt": "2026-12-13T23:14:38.175Z",
+   "firstPrice": "-355",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.5,
+   "maxDollars": 139620,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Rams at 49ers|TOTAL|Under 46.5": {
+   "sport": "NFL",
+   "matchup": "Rams at 49ers",
+   "market": "TOTAL",
+   "pick": "Under 46.5",
+   "kickoffEt": "Sun, Dec 13, 4:26 PM",
+   "firstSeenAt": "2026-12-13T23:14:38.177Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2,
+   "maxDollars": 10170,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Chargers at Raiders|ML|Raiders": {
+   "sport": "NFL",
+   "matchup": "Chargers at Raiders",
+   "market": "ML",
+   "pick": "Raiders",
+   "kickoffEt": "Sun, Dec 13, 4:05 PM",
+   "firstSeenAt": "2026-12-13T23:14:38.177Z",
+   "firstPrice": "-156",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 2000,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Blue Jackets at Rangers|ML|Rangers": {
+   "sport": "NHL",
+   "matchup": "Blue Jackets at Rangers",
+   "market": "ML",
+   "pick": "Rangers",
+   "kickoffEt": "Sun, Dec 13, 6:10 PM",
+   "firstSeenAt": "2026-12-13T23:14:38.177Z",
+   "firstPrice": "-117",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 41040,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Youngstown State Penguins at Ole Miss Rebels|ML|Ole Miss Rebels": {
+   "sport": "CBB",
+   "matchup": "Youngstown State Penguins at Ole Miss Rebels",
+   "market": "ML",
+   "pick": "Ole Miss Rebels",
+   "kickoffEt": null,
+   "firstSeenAt": "2026-12-13T23:14:38.177Z",
+   "firstPrice": "-2757",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 1050,
    "opposedSeen": false,
    "snapshots": 1
   }
