@@ -321,11 +321,12 @@ function buildPolyCard(sp, latest, before, firstStart, outlier) {
     for (const d of Object.keys(fsj)) if (d < today) delete fsj[d];
     if (!process.env.NO_MARK) fs.writeFileSync(OUT + '/first_starts.json', JSON.stringify(fsj));
     const missed = Object.entries(day).filter(([sp, iso]) => new Date(iso) < now && !done.has(sp)).map(([sp]) => sp);
-    if (missed.length) console.log(`::warning::MISSED Sharp Flow card (first game started, no card): ${missed.join(', ')}`);
+    // Dec 12 (council option B): a card only posts for a new PLAY not already alerted, so a sport with no card is normal. Info line only, no warning.
+    if (missed.length) console.log(`info: no pre-game card for ${missed.join(', ')} (normal: PLAY-only cards, alerts cover new PLAYs)`);
     const hr = +new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', hour: 'numeric', hour12: false }).format(now);
     const ageMin = latest ? Math.round((now - new Date(latest.scannedAt)) / 60000) : null;
     const polyAge = POLYMETA.at ? Math.round((now - new Date(POLYMETA.at)) / 60000) : null;
-    console.log(`watchdog: SharpFlow snapshot ${ageMin ?? 'missing'} min old, Poly matches ${polyAge ?? 'missing'} min old, missed: ${missed.join(',') || 'none'}`);
+    console.log(`watchdog: SharpFlow snapshot ${ageMin ?? 'missing'} min old, Poly matches ${polyAge ?? 'missing'} min old, no card (normal): ${missed.join(',') || 'none'}`);
     const weekday = new Intl.DateTimeFormat('en-US', { timeZone: 'America/Chicago', weekday: 'short' }).format(now);
     const dueHr = weekday === 'Sat' ? 11 : weekday === 'Sun' ? 12 : 17;
     const pulledToday = !!(latest && latest.scannedAt) && ctDay(new Date(latest.scannedAt)) === today;
