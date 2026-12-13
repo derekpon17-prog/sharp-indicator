@@ -10,12 +10,13 @@
    "firstSeenAt": "2026-12-13T15:44:05.960Z",
    "firstPrice": "-100",
    "tags": [
-    "STRONG_VS_WEAK"
+    "STRONG_VS_WEAK",
+    "STRONG_UNOPPOSED"
    ],
    "maxVsUsual": 0.6,
    "maxDollars": 8530,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Falcons at Browns|ML|Browns": {
    "sport": "NFL",
@@ -32,7 +33,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 2787,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Chargers at Raiders|SPREAD|Chargers +3.5": {
    "sport": "NFL",
@@ -43,12 +44,13 @@
    "firstSeenAt": "2026-12-13T15:44:05.960Z",
    "firstPrice": "+104",
    "tags": [
-    "STRONG_UNOPPOSED"
+    "STRONG_UNOPPOSED",
+    "STRONG_VS_STRONG"
    ],
    "maxVsUsual": 0.3,
    "maxDollars": 2172,
-   "opposedSeen": false,
-   "snapshots": 2
+   "opposedSeen": true,
+   "snapshots": 3
   },
   "Broncos at Jets|ML|Jets": {
    "sport": "NFL",
@@ -96,7 +98,7 @@
    "maxVsUsual": 3.8,
    "maxDollars": 2872,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Bruins at Hurricanes|ML|Hurricanes": {
    "sport": "NHL",
@@ -109,10 +111,10 @@
    "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 3.3,
-   "maxDollars": 1872,
+   "maxVsUsual": 9,
+   "maxDollars": 80303,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 5
   },
   "Pistons at Pacers|ML|Pistons": {
    "sport": "NBA",
@@ -128,7 +130,7 @@
    "maxVsUsual": 3.2,
    "maxDollars": 2395,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Chiefs at Bengals|ML|Chiefs": {
    "sport": "NFL",
@@ -144,7 +146,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 14874,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Bears at Dolphins|ML|Bears": {
    "sport": "NFL",
@@ -155,12 +157,13 @@
    "firstSeenAt": "2026-12-13T15:44:05.960Z",
    "firstPrice": "-1150",
    "tags": [
-    "SIZED_15X"
+    "SIZED_15X",
+    "SIZED_2X"
    ],
-   "maxVsUsual": 1.5,
-   "maxDollars": 10391,
+   "maxVsUsual": 2.5,
+   "maxDollars": 93774,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Rams at 49ers|ML|49ers": {
    "sport": "NFL",
@@ -176,7 +179,7 @@
    "maxVsUsual": 1.4,
    "maxDollars": 9466,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Clippers at Spurs|SPREAD|Spurs -6.5": {
    "sport": "NBA",
@@ -192,7 +195,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 3000,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Broncos at Jets|ML|Broncos": {
    "sport": "NFL",
@@ -203,12 +206,13 @@
    "firstSeenAt": "2026-12-13T15:44:05.960Z",
    "firstPrice": "-164",
    "tags": [
-    "SIZED_UP"
+    "SIZED_UP",
+    "SIZED_15X"
    ],
-   "maxVsUsual": 1.1,
-   "maxDollars": 7963,
+   "maxVsUsual": 1.9,
+   "maxDollars": 354498,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 5
   },
   "Giants at Seahawks|TOTAL|Over": {
    "sport": "NFL",
@@ -224,7 +228,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 3054,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Colts at Eagles|TOTAL|Under": {
    "sport": "NFL",
@@ -257,7 +261,7 @@
    "maxVsUsual": 2.3,
    "maxDollars": 1031,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Broncos at Jets|SPREAD|Broncos -2.5": {
    "sport": "NFL",
@@ -289,7 +293,7 @@
    "maxVsUsual": 1.5,
    "maxDollars": 67777,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Titans at Lions|ML|Lions": {
    "sport": "NFL",
@@ -304,8 +308,8 @@
    ],
    "maxVsUsual": 1.5,
    "maxDollars": 10459,
-   "opposedSeen": false,
-   "snapshots": 1
+   "opposedSeen": true,
+   "snapshots": 2
   },
   "Texans at Commanders|TOTAL|Over 46.5": {
    "sport": "NFL",
@@ -320,6 +324,139 @@
    ],
    "maxVsUsual": 1.1,
    "maxDollars": 2937,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Colts at Eagles|TOTAL|Under 42.5": {
+   "sport": "NFL",
+   "matchup": "Colts at Eagles",
+   "market": "TOTAL",
+   "pick": "Under 42.5",
+   "kickoffEt": "Sun, Dec 13, 1:02 PM",
+   "firstSeenAt": "2026-12-13T18:51:06.709Z",
+   "firstPrice": null,
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X",
+    "SIZED_15X",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 2.2,
+   "maxDollars": 342073,
+   "opposedSeen": false,
+   "snapshots": 4
+  },
+  "Chiefs at Bengals|TOTAL|Over 48.5": {
+   "sport": "NFL",
+   "matchup": "Chiefs at Bengals",
+   "market": "TOTAL",
+   "pick": "Over 48.5",
+   "kickoffEt": "Sun, Dec 13, 1:02 PM",
+   "firstSeenAt": "2026-12-13T18:51:06.709Z",
+   "firstPrice": "-121",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 1,
+   "maxDollars": 37048,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Bears at Dolphins|TOTAL|Under": {
+   "sport": "NFL",
+   "matchup": "Bears at Dolphins",
+   "market": "TOTAL",
+   "pick": "Under",
+   "kickoffEt": "Sun, Dec 13, 1:02 PM",
+   "firstSeenAt": "2026-12-13T18:51:06.709Z",
+   "firstPrice": null,
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.5,
+   "maxDollars": 22172,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Broncos at Jets|TOTAL|Under": {
+   "sport": "NFL",
+   "matchup": "Broncos at Jets",
+   "market": "TOTAL",
+   "pick": "Under",
+   "kickoffEt": "Sun, Dec 13, 1:02 PM",
+   "firstSeenAt": "2026-12-13T18:51:06.709Z",
+   "firstPrice": "+113",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 18700,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Chargers at Raiders|SPREAD|Raiders": {
+   "sport": "NFL",
+   "matchup": "Chargers at Raiders",
+   "market": "SPREAD",
+   "pick": "Raiders",
+   "kickoffEt": "Sun, Dec 13, 4:05 PM",
+   "firstSeenAt": "2026-12-13T18:51:06.709Z",
+   "firstPrice": "-122",
+   "tags": [
+    "STRONG_VS_STRONG"
+   ],
+   "maxVsUsual": 0.1,
+   "maxDollars": 6876,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Texans at Commanders|TOTAL|Over": {
+   "sport": "NFL",
+   "matchup": "Texans at Commanders",
+   "market": "TOTAL",
+   "pick": "Over",
+   "kickoffEt": "Sun, Dec 13, 1:02 PM",
+   "firstSeenAt": "2026-12-13T18:51:06.709Z",
+   "firstPrice": "+104",
+   "tags": [
+    "SIZED_2X",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 4.2,
+   "maxDollars": 7350,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Texans at Commanders|ML|Texans": {
+   "sport": "NFL",
+   "matchup": "Texans at Commanders",
+   "market": "ML",
+   "pick": "Texans",
+   "kickoffEt": "Sun, Dec 13, 1:02 PM",
+   "firstSeenAt": "2026-12-13T18:51:06.709Z",
+   "firstPrice": "-154",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 9176,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Colts at Eagles|SPREAD|Colts +2.5": {
+   "sport": "NFL",
+   "matchup": "Colts at Eagles",
+   "market": "SPREAD",
+   "pick": "Colts +2.5",
+   "kickoffEt": "Sun, Dec 13, 1:02 PM",
+   "firstSeenAt": "2026-12-13T18:51:06.709Z",
+   "firstPrice": null,
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 242096,
    "opposedSeen": false,
    "snapshots": 1
   }
