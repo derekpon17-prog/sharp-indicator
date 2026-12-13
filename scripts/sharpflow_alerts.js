@@ -127,7 +127,7 @@ let flipCount = 0;
     if (frows.length) {
       const secs = []; for (const r of frows) { const h = `${r.sp} - ${ctTime(r.st).toUpperCase()} CT`; let x = secs.find(y => y.heading === h); if (!x) secs.push(x = { heading: h, picks: [] }); const { st: _a, sp: _b, ...pk } = r; x.picks.push(pk); }
       const fcard = { route: 'Sharp Signals', content: `**Sharp Flow flip** - ${frows.length} posted PLAY${frows.length === 1 ? '' : 's'} lost the tier`,
-        boards: [{ design: 'sharpflow', brand: 'SHARP FLOW FLIP', title: 'Posted PLAY flipped', subtitle: 'Money came in against a posted PLAY - the record still counts it as a PLAY at the posted price. Cash out is your call', sections: secs, legend: R.CONF_LEGEND, footer: 'Wallet money, not a pick. Leans, not guarantees' }] };
+        boards: [{ design: 'sharpflow2', brand: 'SHARP FLOW FLIP', title: 'Posted PLAY flipped', subtitle: 'Money came in against a posted PLAY - the record still counts it as a PLAY at the posted price. Cash out is your call', sections: secs, legend: R.CONF_LEGEND, footer: 'Wallet money, not a pick. Leans, not guarantees' }] };
       fs.mkdirSync(CARD_DIR, { recursive: true });
       const hh = new Intl.DateTimeFormat('en-GB', { timeZone: 'America/Chicago', hour: '2-digit', minute: '2-digit', hour12: false }).format(now).replace(':', '');
       fs.writeFileSync(`${CARD_DIR}/${today}-${hh}-sharpflow-flip.json`, JSON.stringify(fcard, null, 1));
@@ -189,7 +189,7 @@ for (const r of rows) {
 }
 const snap = ctTime(new Date(latest.scannedAt));
 const card = { route: 'Sharp Signals', content: `**Sharp Flow alert** - ${rows.length} new sharp-money side${rows.length === 1 ? '' : 's'}`,
-  boards: [{ design: 'sharpflow', brand: 'SHARP FLOW ALERT', title: 'New sharp money', subtitle: `Positive market ROI and last-30 ROI, $${MIN_DOLLARS}+ per side (more for NHL and spreads) - SharpFlow snapshot ${snap} CT`,
+  boards: [{ design: 'sharpflow2', brand: 'SHARP FLOW ALERT', title: 'New sharp money', subtitle: `Positive market ROI and last-30 ROI, $${MIN_DOLLARS}+ per side (more for NHL and spreads) - SharpFlow snapshot ${snap} CT`,
     sections: secs, legend: R.CONF_LEGEND, footer: 'Wallet money, not a pick. Leans, not guarantees' }] };
 fs.mkdirSync(CARD_DIR, { recursive: true });
 const hhmm = new Intl.DateTimeFormat('en-GB', { timeZone: 'America/Chicago', hour: '2-digit', minute: '2-digit', hour12: false }).format(now).replace(':', '');
