@@ -192,7 +192,14 @@ function buildCards(sp, latest, flags, before, after) { // before: optional Date
   rows.sort((a, b) => b.confidence - a.confidence || a.st - b.st); // Derek, Nov 18: order by confidence, not kickoff time
   const MAX_PLAYS = +(process.env.MAX_PLAYS || 5); rows.length = Math.min(rows.length, MAX_PLAYS);
   // Dec 11 fix: the tier belongs to the recommended side only, never the other team in the same market.
-  const onPick = x => { const gk = x.matchup + '|' + grpOf(x.market), ln = leanBy[gk]; if (!ln) return false; if (betBy[gk] && betBy[gk] !== x.pick + ' ' + (x.big ? x.big.price : x.price)) return false; return grpOf(x.market) === 'total' ? x.pick.split(' ')[0] === ln : R.teamOf(x.pick) === ln; };
+  // Dec 13 fix: the card's headline text is not always "<pick> <price>" (totals read "Under TOTAL", spreads can read just the team), so the old exact-string match
+  // never logged those PLAYs and the alert then posted the same play again. Priced headlines still match exactly; otherwise take the first side in the group on the recommended side.
+  const gkOf = x => x.matchup + '|' + grpOf(x.market), pxOf = x => (x.big ? x.big.price : x.price);
+  const rawPick = x => { const gk = gkOf(x), ln = leanBy[gk]; if (!ln) return false; if (!(grpOf(x.market) === 'total' ? x.pick.split(' ')[0] === ln : R.teamOf(x.pick) === ln)) return false;
+    const bb = betBy[gk] || ''; if (!bb) return true; if (/[+-]\d{3,}$/.test(bb)) return bb === x.pick + ' ' + pxOf(x); if (grpOf(x.market) === 'total') return true;
+    return sides.some(o => gkOf(o) === gk && o.pick === bb) ? x.pick === bb : true; };
+  const headOf = {}; for (const x of sides) { if (!headOf[gkOf(x)] && rawPick(x)) headOf[gkOf(x)] = x; }
+  const onPick = x => headOf[gkOf(x)] === x;
   const data = sides.map(s => ({ game: s.matchup, market: s.market, pick: s.pick, start_utc: s.st.toISOString(), dollars: s.dollars, opp_dollars: s.oppD, wallets: s.wallets,
     max_vs_usual: +s.vs, all_sport_ratio: s.big.usualAll ? +(s.big.dollars / s.big.usualAll).toFixed(2) : null, price: s.big.price, line: s.big.line ?? null,
     l30_rec: s.big.l30Rec || null, l30_roi: s.big.l30Roi ?? null, mkt_rec: s.big.mktRecord || null, mkt_roi: s.big.mktRoi ?? null, mkt_l30_rec: s.big.mktL30Rec || null, tail: s.tail, tier: onPick(s) ? (tierBy[s.matchup + '|' + grpOf(s.market)] || null) : null, fade: onPick(s) ? (fadeBy[s.matchup + '|' + grpOf(s.market)] || false) : false }));
