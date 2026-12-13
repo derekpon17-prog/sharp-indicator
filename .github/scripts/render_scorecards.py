@@ -502,15 +502,188 @@ def sharpflow_html(c):
     return head
 
 
+def sharpflow2_html(c):
+    """Sharp Flow play card, v2 (Dec 13 2026): dark navy card, team header, big hero stat, record rows, money bar,
+    confidence bar and a compact sharps list. Same card dict as sharpflow_html; only fields we really have are drawn,
+    anything missing is skipped (no placeholders). Falls back to the v1 renderer for old-shape picks."""
+    import re
+    GOLD, GREEN, RED, BG, TILE, MUT, LINE = "#F2B53A", "#2FBF71", "#E5534B", "#0E1226", "#181D38", "#8B92B0", "#232A4D"
+
+    def dtxt(d):
+        if isinstance(d, (int, float)):
+            return f"${d / 1000:.1f}K" if d >= 1000 else f"${d:.0f}"
+        return ""
+
+    def short(label):
+        t = (label or "").replace(" - ALL BETS", "").replace("ALL BETS", "").replace("WHEN PRESSING (1.5x+ usual) IN", "PRESSING IN").strip(" -")
+        return t[:34]
+
+    cards_html = ""
+    for sec in c.get("sections", []):
+        for p in sec.get("picks", []):
+            if "for" not in p:
+                return sharpflow_html(c)
+            forblk, agblk = p.get("for") or {}, p.get("against") or {}
+            frows, arows = list(forblk.get("rows") or []), list(agblk.get("rows") or [])
+            top = frows[0] if frows else {}
+            eyebrow = p.get("eyebrow") or ""
+            away, _, home = eyebrow.partition(" at ")
+            bet = p.get("bet") or ""
+            tier, _, headline = bet.partition(" - ")
+            if not headline:
+                tier, headline = "", bet
+            sport_line = (sec.get("heading") or "").split(" - ")[0].upper() + (" - " + (sec.get("date") or "") if sec.get("date") else "")
+            timepill = p.get("time") or ""
+            tag = p.get("tag") or {}
+            srcs = p.get("sources") or ["SHARP FLOW"]
+            # hero: the top sharp's size vs usual, else the top ticket in dollars
+            note = " ".join(str(x) for x in [top.get("note")] if x)
+            m = re.search(r"(\d+(?:\.\d+)?)x usual", note)
+            if m:
+                hero, hero_cap = m.group(1) + "x", "the top sharp's bet vs his usual size"
+            elif isinstance(top.get("dollars"), (int, float)):
+                hero, hero_cap = dtxt(top["dollars"]), "top sharp ticket on this side"
+            else:
+                hero, hero_cap = "", ""
+            l10 = re.search(r"L10 (\d+-\d+)", note)
+            tiles = []
+            if isinstance(top.get("dollars"), (int, float)):
+                tiles.append((dtxt(top["dollars"]), "TOP SHARP TICKET"))
+            if top.get("record"):
+                tiles.append((top["record"], short(top.get("recLabel") or "MARKET RECORD").upper()))
+            if l10:
+                tiles.append((l10.group(1), "LAST 10"))
+            tiles = tiles[:3]
+            tiles_html = "".join(f'<div class="t"><div class="tv">{e(v)}</div><div class="tl">{e(l)}</div></div>' for v, l in tiles)
+            recs_html = ""
+            for r_ in (top.get("recs") or [])[:4]:
+                tg = (r_.get("tag") or {}).get("t")
+                recs_html += ('<div class="rr"><span class="rl">' + e(short(r_.get("label")))
+                              + (('<br><span class="rtag">' + e(tg) + '</span>') if tg else '') + '</span><span class="rv">' + e(r_.get("value")) + '</span></div>')
+            # money bar
+            segs = [s_ for s_ in (p.get("moneyBar") or []) if s_ and (s_.get("pct") or 0) >= 1]
+            bar_html = ""
+            if segs:
+                tot = sum(s_.get("pct") or 0 for s_ in segs) or 1
+                for s_ in segs:
+                    w = (s_.get("pct") or 0) / tot * 100
+                    col = {"green": GREEN, "red": RED, "gold": GOLD, "orange": GOLD}.get(s_.get("c"), "#59607F")
+                    lab = e(s_.get("team")) + f' {s_.get("pct") or 0:.0f}%' + ((" - " + dtxt(s_.get("dollars"))) if w >= 28 and s_.get("dollars") else "")
+                    bar_html += f'<div class="seg" style="width:{w:.1f}%;background:{col}">{lab}</div>'
+                bar_html = '<div class="sh">WHERE THE SHARP MONEY WENT</div><div class="bar">' + bar_html + '</div>'
+            # callout / against
+            co = p.get("callout") or {}
+            co_txt = ((co.get("plain") or "") + (co.get("highlight") or "")).strip()
+            # confidence
+            conf = p.get("confidence")
+            conf_html = ""
+            if conf is not None:
+                pct = max(0, min(9, float(conf))) / 9 * 100
+                conf_html = ('<div class="cf"><span class="cfl">CONFIDENCE</span><span class="cfn">' + f'{conf:g}' + '/9</span></div>'
+                             '<div class="cft"><div class="cff" style="width:' + f'{pct:.0f}' + '%"></div></div>')
+            # sharps list: for rows then against rows
+            def srow(r_, good):
+                col = GREEN if good else RED
+                rec = r_.get("record") or ""
+                sub = " - ".join(x for x in [dtxt(r_.get("dollars")), (r_.get("note") or "").split(", L10")[0]] if x)
+                mk_ = r_.get("market") or ""
+                lab = (r_.get("team") or "") + ((" " + mk_) if mk_ and mk_.upper() != (r_.get("team") or "").upper() else "")
+                return ('<div class="sr"><div class="av" style="background:' + (GOLD if good else "#3A2030") + ';color:' + ("#2B1D00" if good else "#FFB4AE") + '">' + ("F" if good else "A") + '</div>'
+                        '<div class="sm"><div class="sn">' + e(lab.strip()) + '</div><div class="ss">' + e(sub) + '</div></div>'
+                        '<div class="sp" style="background:' + col + '">' + e(rec) + '</div></div>')
+            sharps_rows = "".join(srow(r_, True) for r_ in frows[:3]) + "".join(srow(r_, False) for r_ in arows[:3])
+            sharps_html = ('<div class="sh">THE SHARPS</div>' + sharps_rows) if sharps_rows else ""
+            against_line = ""
+            if arows:
+                against_line = '<div class="ag">Against it: ' + e(", ".join(f"{(r_.get('team') or '')} {dtxt(r_.get('dollars'))}".strip() for r_ in arows[:3])) + '</div>'
+            sr = p.get("siteRec") or {}
+            siterec = ""
+            if sr.get("label") and sr.get("record"):
+                siterec = ('<div class="rec"><span>SHARPFLOW RECORD  -  ' + e(sr.get("label")) + '</span><b>' + e(sr.get("record")) + ' - ' + e(sr.get("units")) + '</b></div>')
+            foot = p.get("footerLabel") or ""
+            if foot.strip().upper() == "SHARP FLOW READ":
+                foot = ""
+            cards_html += (
+                '<div class="gm">'
+                '<div class="top"><span>' + e(sport_line) + '</span>' + (('<span class="pill">' + e(timepill) + '</span>') if timepill else '') + '</div>'
+                '<div class="teams"><div class="tm">' + e((away or eyebrow).upper()) + '</div>' + (('<div class="at">AT</div><div class="tm">' + e(home.upper()) + '</div>') if home else '') + '</div>'
+                + (('<div class="tg">' + e(tag.get("t")) + '</div>') if tag.get("t") else '')
+                + '<div class="hl">' + e(headline) + '</div>'
+                + ('<div class="tr"><span class="tier">' + e(tier) + '</span>' + (('<span class="px">' + e(p.get("price")) + '</span>') if p.get("price") and str(p.get("price")) not in headline else '')
+                   + "".join('<span class="src">' + e(x) + '</span>' for x in srcs) + '</div>' if (tier or p.get("price")) else '')
+                + (('<div class="hero">' + e(hero) + '</div><div class="hcap">' + e(hero_cap) + '</div>') if hero else '')
+                + (('<div class="tiles">' + tiles_html + '</div>') if tiles_html else '')
+                + (('<div class="recs">' + recs_html + '</div>') if recs_html else '')
+                + bar_html
+                + (('<div class="co">' + e(co_txt) + '</div>') if co_txt else '')
+                + against_line + conf_html + sharps_html + siterec
+                + (('<div class="fl">' + e(foot) + '</div>') if foot else '')
+                + '</div>'
+            )
+    css = (
+        '*{box-sizing:border-box}body{margin:0;background:#0A0D1C;font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}'
+        '#card{width:560px;padding:14px;background:#0A0D1C}'
+        '.gm{background:' + BG + ';color:#F1F3FB;border-radius:18px;padding:22px 22px 18px;margin-bottom:14px}'
+        '.top{display:flex;justify-content:space-between;align-items:center;font-size:13px;letter-spacing:1.4px;color:' + MUT + '}'
+        '.pill{border:1px solid #2A3157;border-radius:999px;padding:5px 14px;color:#F1F3FB;font-weight:700}'
+        '.teams{display:flex;align-items:center;gap:12px;margin:20px 0 14px}'
+        '.tm{flex:1;height:76px;border-radius:12px;background:#17204A;display:flex;align-items:center;justify-content:center;font-size:24px;font-weight:800;letter-spacing:1px;text-align:center;padding:0 8px}'
+        '.at{font-size:14px;color:' + MUT + ';font-weight:700}'
+        '.tg{text-align:center;color:' + GOLD + ';font-weight:800;font-size:17px;letter-spacing:.5px}'
+        '.hl{text-align:center;font-size:34px;font-weight:800;line-height:1.1;margin:6px 0 10px}'
+        '.tr{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:10px}'
+        '.tier{border:1.5px solid ' + GOLD + ';color:' + GOLD + ';border-radius:999px;padding:5px 16px;font-size:13px;font-weight:800;letter-spacing:1.6px}'
+        '.px{background:#232A4D;border-radius:999px;padding:6px 14px;font-size:14px;font-weight:700}'
+        '.src{background:#1C2246;color:' + MUT + ';border-radius:999px;padding:6px 12px;font-size:11px;font-weight:700;letter-spacing:1.2px}'
+        '.hero{text-align:center;font-size:92px;font-weight:800;line-height:1;margin-top:14px;letter-spacing:-2px}'
+        '.hcap{text-align:center;color:' + MUT + ';font-size:15px;margin:8px 0 16px}'
+        '.tiles{display:flex;gap:10px;margin-bottom:14px}'
+        '.t{flex:1;background:' + TILE + ';border-radius:12px;padding:12px 6px;text-align:center}'
+        '.tv{font-size:24px;font-weight:800}.tl{font-size:11px;letter-spacing:1.1px;color:' + MUT + ';margin-top:3px}'
+        '.recs{background:' + TILE + ';border-radius:12px;padding:6px 14px;margin-bottom:14px}'
+        '.rr{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid ' + LINE + ';font-size:14px}.rr:last-child{border-bottom:0}'
+        '.rl{color:' + MUT + ';font-size:12px;letter-spacing:.6px;flex:0 0 38%}.rv{font-weight:800;text-align:right}'
+        '.rtag{display:inline-block;margin-top:5px;background:#3A2A0C;color:' + GOLD + ';border-radius:6px;padding:2px 8px;font-size:11px;font-weight:800;letter-spacing:.8px}'
+        '.sh{font-size:12px;letter-spacing:1.6px;color:' + MUT + ';text-align:center;margin:16px 0 10px;font-weight:700}'
+        '.bar{display:flex;border-radius:8px;overflow:hidden;height:34px}'
+        '.seg{display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;color:#07210F;white-space:nowrap;overflow:hidden}'
+        '.co{text-align:center;color:' + MUT + ';font-size:14px;margin:10px 0 4px}'
+        '.ag{text-align:center;color:' + RED + ';font-size:14px;font-weight:700;margin:10px 0 4px}'
+        '.cf{display:flex;justify-content:space-between;align-items:baseline;margin-top:16px;font-size:12px;letter-spacing:1.6px;color:' + MUT + ';font-weight:700}'
+        '.cfn{font-size:20px;color:#F1F3FB;letter-spacing:0}'
+        '.cft{height:10px;border-radius:5px;background:#232A4D;margin:6px 0 4px}.cff{height:10px;border-radius:5px;background:' + GOLD + '}'
+        '.sr{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid ' + LINE + '}'
+        '.av{width:32px;height:32px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:14px}'
+        '.sm{flex:1;min-width:0}.sn{font-size:16px;font-weight:700}.ss{font-size:13px;color:' + MUT + ';margin-top:2px}'
+        '.sp{color:#06210F;border-radius:9px;padding:7px 14px;font-size:15px;font-weight:800;white-space:nowrap}'
+        '.rec{display:flex;justify-content:space-between;gap:10px;align-items:center;border-top:1px solid ' + LINE + ';margin-top:8px;padding-top:12px;font-size:11px;letter-spacing:1px;color:' + MUT + '}'
+        '.rec b{font-size:14px;color:#F1F3FB;letter-spacing:0;white-space:nowrap}'
+        '.fl{text-align:center;color:#6C7394;font-size:12px;margin-top:14px;font-weight:600}'
+        '.ft{text-align:center;color:#6C7394;font-size:11px;padding:2px 10px}'
+    )
+    return ('<!doctype html><html><head><meta charset="utf-8"><style>' + css + '</style></head><body><div id="card">'
+            + cards_html + '<div class="ft">' + e(c.get("footer") or "Wallet money, not a pick. Not betting advice.") + '</div></div></body></html>')
+
+
 def render_boards(cards, out_dir):
     from playwright.sync_api import sync_playwright
     os.makedirs(out_dir, exist_ok=True)
     paths = []
+    # v2 cards: one image per play so each reads on a phone (a 5-play board would be a 6000px tall picture)
+    split = []
+    for c in cards:
+        if c.get("design") == "sharpflow2" and all("for" in p for sec in c.get("sections", []) for p in sec.get("picks", [])):
+            for sec in c.get("sections", []):
+                for p in sec.get("picks", []):
+                    split.append({**c, "sections": [{**sec, "picks": [p]}]})
+        else:
+            split.append(c)
+    cards = split
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
         page = browser.new_page(viewport={"width": 800, "height": 1400}, device_scale_factor=1.5)
         for i, c in enumerate(cards):
-            page.set_content((sharpflow_html(c) if c.get("design") == "sharpflow" else board_html(c)), wait_until="networkidle")
+            page.set_content((sharpflow2_html(c) if c.get("design") == "sharpflow2" else sharpflow_html(c) if c.get("design") == "sharpflow" else board_html(c)), wait_until="networkidle")
             path = os.path.join(out_dir, f"board_{i + 1}.png")
             page.locator("#card").screenshot(path=path)
             paths.append(path)
