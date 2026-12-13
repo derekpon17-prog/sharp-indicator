@@ -18,6 +18,10 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+      - name: Use the newest outbox (a queued run checks out the commit from when it was triggered, so it can still hold cards an earlier run already posted)
+        run: |
+          git fetch -q origin outbox
+          git reset -q --hard origin/outbox
       - name: Install card renderer (only when a card has scorecards or summaries)
         run: |
           if grep -lqE '"(scorecards|summaries|boards|slate|returns)"' outbox/*.json 2>/dev/null; then
