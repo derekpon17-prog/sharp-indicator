@@ -48,7 +48,7 @@
    "maxVsUsual": 7.8,
    "maxDollars": 12957,
    "opposedSeen": false,
-   "snapshots": 7
+   "snapshots": 10
   },
   "Gardner-Webb Runnin' Bulldogs at Wake Forest Demon Deacons|ML|Wake Forest Demon Deacons": {
    "sport": "CBB",
@@ -64,7 +64,7 @@
    "maxVsUsual": 6.6,
    "maxDollars": 4076,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Middle Tennessee Blue Raiders at Auburn Tigers|ML|Auburn Tigers": {
    "sport": "CBB",
@@ -80,7 +80,7 @@
    "maxVsUsual": 5,
    "maxDollars": 3083,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Youngstown State Penguins at Ole Miss Rebels|ML|Ole Miss Rebels": {
    "sport": "CBB",
@@ -97,7 +97,7 @@
    "maxVsUsual": 3.7,
    "maxDollars": 2286,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 8
   },
   "Mississippi Valley State Delta Devils at Mississippi State Bulldogs|ML|Mississippi State Bulldogs": {
    "sport": "CBB",
@@ -145,7 +145,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 1177,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Sabres at Senators|ML|Senators": {
    "sport": "NHL",
@@ -178,7 +178,7 @@
    "maxVsUsual": 3.2,
    "maxDollars": 13383,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Bucks at Mavericks|ML|Bucks": {
    "sport": "NBA",
@@ -195,7 +195,7 @@
    "maxVsUsual": 1.8,
    "maxDollars": 7457,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Knicks at Rockets|ML|Rockets": {
    "sport": "NBA",
@@ -211,7 +211,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 2318,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Canucks at Sharks|TOTAL|Over 7.5": {
    "sport": "NHL",
@@ -224,10 +224,10 @@
    "tags": [
     "STRONG_UNOPPOSED"
    ],
-   "maxVsUsual": 0.6,
-   "maxDollars": 1489,
+   "maxVsUsual": 0.8,
+   "maxDollars": 1778,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "76ers at Magic|ML|76ers": {
    "sport": "NBA",
@@ -243,7 +243,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1566,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Raptors at Hornets|TOTAL|Under 209.5": {
    "sport": "NBA",
@@ -259,7 +259,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 5081,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Raptors at Hornets|ML|Raptors": {
    "sport": "NBA",
@@ -274,6 +274,38 @@
    ],
    "maxVsUsual": 1.2,
    "maxDollars": 1535,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Oilers at Canadiens|ML|Canadiens": {
+   "sport": "NHL",
+   "matchup": "Oilers at Canadiens",
+   "market": "ML",
+   "pick": "Canadiens",
+   "kickoffEt": "Mon, Dec 14, 7:40 PM",
+   "firstSeenAt": "2026-12-14T23:13:02.622Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.3,
+   "maxDollars": 1045,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Panthers at Flyers|ML|Panthers": {
+   "sport": "NHL",
+   "matchup": "Panthers at Flyers",
+   "market": "ML",
+   "pick": "Panthers",
+   "kickoffEt": "Mon, Dec 14, 7:10 PM",
+   "firstSeenAt": "2026-12-14T23:13:02.622Z",
+   "firstPrice": "-113",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.5,
+   "maxDollars": 1500,
    "opposedSeen": false,
    "snapshots": 1
   }

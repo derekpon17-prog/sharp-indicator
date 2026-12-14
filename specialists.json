@@ -1,6 +1,6 @@
 {
  "date": "2026-12-14",
- "scannedAt": "2026-12-14T21:58:58.489Z",
+ "scannedAt": "2026-12-14T22:52:41.318Z",
  "sports": {
   "NFL": [
    {
@@ -36,16 +36,6 @@
     "bettingBig": true,
     "tonight": [
      {
-      "matchup": "Heat at Bulls",
-      "market": "TOTAL",
-      "pick": "Under 234.5",
-      "line": 234.5,
-      "price": "-112",
-      "dollars": 799,
-      "vsUsual": 2.7,
-      "vsUsualAll": 0.3
-     },
-     {
       "matchup": "76ers at Magic",
       "market": "ML",
       "pick": "Magic",
@@ -53,6 +43,16 @@
       "price": "+117",
       "dollars": 781,
       "vsUsual": 2.6,
+      "vsUsualAll": 0.3
+     },
+     {
+      "matchup": "Heat at Bulls",
+      "market": "TOTAL",
+      "pick": "Under 234.5",
+      "line": 234.5,
+      "price": "-112",
+      "dollars": 799,
+      "vsUsual": 2.7,
       "vsUsualAll": 0.3
      }
     ]
@@ -162,145 +162,7 @@
     ]
    }
   ],
-  "NHL": [
-   {
-    "id": "3102d7",
-    "gap": 19,
-    "overall": "180-179",
-    "sport": "47-21",
-    "returnPct": 38.3,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Panthers at Flyers",
-      "market": "SPREAD",
-      "pick": "Panthers +1.5",
-      "line": 1.5,
-      "price": "-285",
-      "dollars": 569,
-      "vsUsual": 0.9,
-      "vsUsualAll": 0.8
-     }
-    ]
-   },
-   {
-    "id": "bc44b0",
-    "gap": 10.1,
-    "overall": "384-310",
-    "sport": "17-9",
-    "returnPct": 21.8,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Rangers at Devils",
-      "market": "ML",
-      "pick": "Devils",
-      "line": null,
-      "price": "-194",
-      "dollars": 1177,
-      "vsUsual": 0.3,
-      "vsUsualAll": 0.6
-     }
-    ]
-   },
-   {
-    "id": "ef68ca",
-    "gap": 9.5,
-    "overall": "141-122",
-    "sport": "12-7",
-    "returnPct": 54.8,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Canucks at Sharks",
-      "market": "TOTAL",
-      "pick": "Over 7.5",
-      "line": 7.5,
-      "price": "+170",
-      "dollars": 1489,
-      "vsUsual": 0.6,
-      "vsUsualAll": 2.4
-     }
-    ]
-   },
-   {
-    "id": "85aa98",
-    "gap": 8.5,
-    "overall": "256-248",
-    "sport": "51-35",
-    "returnPct": 8.8,
-    "last10": "4-6",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Oilers at Canadiens",
-      "market": "ML",
-      "pick": "Canadiens",
-      "line": null,
-      "price": "-104",
-      "dollars": 1034,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.4
-     },
-     {
-      "matchup": "Canucks at Sharks",
-      "market": "SPREAD",
-      "pick": "Sharks -1.5",
-      "line": -1.5,
-      "price": "+127",
-      "dollars": 6265,
-      "vsUsual": 0.4,
-      "vsUsualAll": 2.5
-     }
-    ]
-   },
-   {
-    "id": "5c2194",
-    "gap": 6.1,
-    "overall": "100-96",
-    "sport": "44-33",
-    "returnPct": 15,
-    "last10": "3-7",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Oilers at Canadiens",
-      "market": "ML",
-      "pick": "Oilers",
-      "line": null,
-      "price": "+104",
-      "dollars": 735,
-      "vsUsual": 1,
-      "vsUsualAll": 0.5
-     }
-    ]
-   }
-  ],
   "CBB": [
-   {
-    "id": "8996d3",
-    "gap": 24.9,
-    "overall": "149-187",
-    "sport": "9-4",
-    "returnPct": 47.3,
-    "last10": "8-2",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "California Baptist Lancers at UC Davis Aggies",
-      "market": "SPREAD",
-      "pick": "UC Davis Aggies -2.5",
-      "line": -2.5,
-      "price": "-108",
-      "dollars": 2598,
-      "vsUsual": 0.8,
-      "vsUsualAll": 0.1
-     }
-    ]
-   },
    {
     "id": "9bc9a1",
     "gap": 23.5,
@@ -411,6 +273,113 @@
       "dollars": 736,
       "vsUsual": 1.1,
       "vsUsualAll": 0.4
+     }
+    ]
+   }
+  ],
+  "NHL": [
+   {
+    "id": "3102d7",
+    "gap": 19,
+    "overall": "180-179",
+    "sport": "47-21",
+    "returnPct": 38.3,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Panthers at Flyers",
+      "market": "SPREAD",
+      "pick": "Panthers +1.5",
+      "line": 1.5,
+      "price": "-285",
+      "dollars": 569,
+      "vsUsual": 0.9,
+      "vsUsualAll": 0.8
+     }
+    ]
+   },
+   {
+    "id": "7ef139",
+    "gap": 18.2,
+    "overall": "94-100",
+    "sport": "12-6",
+    "returnPct": 6.1,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Panthers at Flyers",
+      "market": "ML",
+      "pick": "Panthers",
+      "line": null,
+      "price": "-113",
+      "dollars": 1500,
+      "vsUsual": 0.4,
+      "vsUsualAll": 0.1
+     }
+    ]
+   },
+   {
+    "id": "bc44b0",
+    "gap": 10.1,
+    "overall": "384-310",
+    "sport": "17-9",
+    "returnPct": 21.8,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Rangers at Devils",
+      "market": "ML",
+      "pick": "Devils",
+      "line": null,
+      "price": "-194",
+      "dollars": 1177,
+      "vsUsual": 0.3,
+      "vsUsualAll": 0.6
+     }
+    ]
+   },
+   {
+    "id": "ef68ca",
+    "gap": 9.5,
+    "overall": "141-122",
+    "sport": "12-7",
+    "returnPct": 54.8,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Canucks at Sharks",
+      "market": "TOTAL",
+      "pick": "Over 7.5",
+      "line": 7.5,
+      "price": "+170",
+      "dollars": 1778,
+      "vsUsual": 0.8,
+      "vsUsualAll": 2.8
+     }
+    ]
+   },
+   {
+    "id": "70be3f",
+    "gap": 7.2,
+    "overall": "489-428",
+    "sport": "49-32",
+    "returnPct": 13.6,
+    "last10": "2-8",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Oilers at Canadiens",
+      "market": "ML",
+      "pick": "Canadiens",
+      "line": null,
+      "price": "-108",
+      "dollars": 1045,
+      "vsUsual": 2.3,
+      "vsUsualAll": 23.8
      }
     ]
    }
