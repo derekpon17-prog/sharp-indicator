@@ -12,10 +12,10 @@
    "tags": [
     "STRONG_UNOPPOSED"
    ],
-   "maxVsUsual": 0.4,
-   "maxDollars": 1328,
+   "maxVsUsual": 0.8,
+   "maxDollars": 2531,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Timberwolves at Jazz|ML|Timberwolves": {
    "sport": "NBA",
@@ -28,10 +28,10 @@
    "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 8.1,
+   "maxVsUsual": 8.4,
    "maxDollars": 3256,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Wizards at Celtics|ML|Celtics": {
    "sport": "NBA",
@@ -42,12 +42,13 @@
    "firstSeenAt": "2026-12-14T15:44:02.160Z",
    "firstPrice": "-369",
    "tags": [
-    "SIZED_2X"
+    "SIZED_2X",
+    "STRONG_UNOPPOSED"
    ],
    "maxVsUsual": 7.8,
-   "maxDollars": 5884,
+   "maxDollars": 12957,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 4
   },
   "Gardner-Webb Runnin' Bulldogs at Wake Forest Demon Deacons|ML|Wake Forest Demon Deacons": {
    "sport": "CBB",
@@ -63,7 +64,7 @@
    "maxVsUsual": 6.6,
    "maxDollars": 4076,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Middle Tennessee Blue Raiders at Auburn Tigers|ML|Auburn Tigers": {
    "sport": "CBB",
@@ -79,7 +80,7 @@
    "maxVsUsual": 5,
    "maxDollars": 3083,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Youngstown State Penguins at Ole Miss Rebels|ML|Ole Miss Rebels": {
    "sport": "CBB",
@@ -96,7 +97,7 @@
    "maxVsUsual": 3.7,
    "maxDollars": 2286,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Mississippi Valley State Delta Devils at Mississippi State Bulldogs|ML|Mississippi State Bulldogs": {
    "sport": "CBB",
@@ -128,6 +129,38 @@
    "maxVsUsual": 1.2,
    "maxDollars": 3000,
    "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Rangers at Devils|ML|Devils": {
+   "sport": "NHL",
+   "matchup": "Rangers at Devils",
+   "market": "ML",
+   "pick": "Devils",
+   "kickoffEt": "Tue, Dec 15, 7:10 PM",
+   "firstSeenAt": "2026-12-14T18:49:59.744Z",
+   "firstPrice": "-194",
+   "tags": [
+    "STRONG_VS_OTHER"
+   ],
+   "maxVsUsual": 0.3,
+   "maxDollars": 1177,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Sabres at Senators|ML|Senators": {
+   "sport": "NHL",
+   "matchup": "Sabres at Senators",
+   "market": "ML",
+   "pick": "Senators",
+   "kickoffEt": "Mon, Dec 14, 2:10 PM",
+   "firstSeenAt": "2026-12-14T18:49:59.744Z",
+   "firstPrice": "-138",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 4143,
+   "opposedSeen": true,
    "snapshots": 1
   }
  }
