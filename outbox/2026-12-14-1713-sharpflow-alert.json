@@ -1,0 +1,181 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow2",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 4:52pm CT",
+   "sections": [
+    {
+     "heading": "NHL - 6:40PM CT",
+     "picks": [
+      {
+       "eyebrow": "Oilers at Canadiens",
+       "time": "6:40pm CT",
+       "tag": {
+        "t": "EDGE - CANADIENS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "PLAY - Canadiens ML -108",
+       "price": "-108",
+       "for": {
+        "team": "CANADIENS",
+        "rows": [
+         {
+          "team": "Canadiens",
+          "wallet": "ferdinand2 #70be3f",
+          "wid": "70be3f",
+          "market": "ML -108",
+          "mk": "ML",
+          "record": "26-12",
+          "roi": 27.8,
+          "dollars": 1045,
+          "note": "2.3x usual, L10 2-8",
+          "recs": [
+           {
+            "label": "NHL - ALL BETS",
+            "value": "49-32 (+14% ROI)"
+           },
+           {
+            "label": "NHL MONEYLINES - ALL BETS",
+            "value": "26-12 (+28% ROI) | last 30 days 22-11 (+24%)"
+           },
+           {
+            "label": "AT THIS SIZE (1.5x+)",
+            "value": "13-6 (68%, 19 bets)"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN NHL",
+            "value": "13-6 (19 bets) | last 30 days 9-5 (14)",
+            "tag": {
+             "t": "PRESSING TONIGHT 2.3x",
+             "c": "orange"
+            }
+           }
+          ],
+          "status": {
+           "t": "COLD",
+           "c": "red"
+          },
+          "same": null,
+          "recLabel": "NHL ML · all-time record"
+         },
+         {
+          "team": "Canadiens",
+          "wallet": "sirluca888 #36b57a",
+          "wid": "36b57a",
+          "market": "ML -100",
+          "mk": "ML",
+          "record": "36-28",
+          "roi": 12.2,
+          "dollars": 500,
+          "note": "0.9x usual, L10 5-5",
+          "recs": [
+           {
+            "label": "NHL - ALL BETS",
+            "value": "36-28 (+12% ROI)"
+           },
+           {
+            "label": "NHL MONEYLINES - ALL BETS",
+            "value": "36-28 (+12% ROI) | last 30 days 30-20 (+16%)"
+           },
+           {
+            "label": "AT THIS SIZE (0.5x)",
+            "value": "18-13 (58%, 31 bets)"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN NHL",
+            "value": "7-5 (12 bets) | last 30 days 7-5 (12)",
+            "tag": {
+             "t": "not a press tonight (0.9x)",
+             "c": "grey"
+            }
+           }
+          ],
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NHL ML · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "OILERS",
+        "rows": [
+         {
+          "team": "Oilers",
+          "wallet": "banepir #5c2194",
+          "wid": "5c2194",
+          "market": "ML +104",
+          "mk": "ML",
+          "record": "26-24",
+          "roi": 5.7,
+          "dollars": 735,
+          "note": "1.0x usual, L10 3-7",
+          "recs": [
+           {
+            "label": "NHL - ALL BETS",
+            "value": "44-33 (+15% ROI)"
+           },
+           {
+            "label": "NHL MONEYLINES - ALL BETS",
+            "value": "26-24 (+6% ROI) | last 30 days 7-11 (-21%)"
+           },
+           {
+            "label": "AT THIS SIZE (1x)",
+            "value": "31-19 (62%, 50 bets)"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN NHL",
+            "value": "no press bets yet",
+            "tag": {
+             "t": "not a press tonight (1.0x)",
+             "c": "grey"
+            }
+           }
+          ],
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "same": null,
+          "recLabel": "NHL ML · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "CANADIENS",
+         "dollars": 1545,
+         "pct": 100,
+         "c": "green"
+        },
+        {
+         "team": "OILERS - $735 cold, not counted",
+         "dollars": 0,
+         "pct": 0,
+         "c": "grey"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "26-12 (+28%) wallet on Canadiens. ",
+        "highlight": "Nothing counted against it (cold money on Oilers)."
+       },
+       "footerLabel": "PRESS 2.3x usual, nothing counted against + STRONG NHL ML record 26-12 (+28%) - NEW $1.5K on Canadiens - kickoff in 86 min - SITE LOCK: Canadiens ML 3u (wallet money behind it)"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
