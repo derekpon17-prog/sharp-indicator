@@ -13,9 +13,9 @@
     "STRONG_UNOPPOSED"
    ],
    "maxVsUsual": 0.8,
-   "maxDollars": 2531,
+   "maxDollars": 2598,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Timberwolves at Jazz|ML|Timberwolves": {
    "sport": "NBA",
@@ -48,7 +48,7 @@
    "maxVsUsual": 7.8,
    "maxDollars": 12957,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 7
   },
   "Gardner-Webb Runnin' Bulldogs at Wake Forest Demon Deacons|ML|Wake Forest Demon Deacons": {
    "sport": "CBB",
@@ -64,7 +64,7 @@
    "maxVsUsual": 6.6,
    "maxDollars": 4076,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Middle Tennessee Blue Raiders at Auburn Tigers|ML|Auburn Tigers": {
    "sport": "CBB",
@@ -80,7 +80,7 @@
    "maxVsUsual": 5,
    "maxDollars": 3083,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Youngstown State Penguins at Ole Miss Rebels|ML|Ole Miss Rebels": {
    "sport": "CBB",
@@ -97,7 +97,7 @@
    "maxVsUsual": 3.7,
    "maxDollars": 2286,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Mississippi Valley State Delta Devils at Mississippi State Bulldogs|ML|Mississippi State Bulldogs": {
    "sport": "CBB",
@@ -145,7 +145,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 1177,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Sabres at Senators|ML|Senators": {
    "sport": "NHL",
@@ -161,6 +161,120 @@
    "maxVsUsual": 1.2,
    "maxDollars": 4143,
    "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Raptors at Hornets|SPREAD|Hornets -1.5": {
+   "sport": "NBA",
+   "matchup": "Raptors at Hornets",
+   "market": "SPREAD",
+   "pick": "Hornets -1.5",
+   "kickoffEt": "Mon, Dec 14, 7:10 PM",
+   "firstSeenAt": "2026-12-14T22:14:50.266Z",
+   "firstPrice": "+122",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 3.2,
+   "maxDollars": 13383,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Bucks at Mavericks|ML|Bucks": {
+   "sport": "NBA",
+   "matchup": "Bucks at Mavericks",
+   "market": "ML",
+   "pick": "Bucks",
+   "kickoffEt": "Mon, Dec 14, 8:10 PM",
+   "firstSeenAt": "2026-12-14T22:14:50.266Z",
+   "firstPrice": "+270",
+   "tags": [
+    "STRONG_VS_WEAK",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.8,
+   "maxDollars": 7457,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Knicks at Rockets|ML|Rockets": {
+   "sport": "NBA",
+   "matchup": "Knicks at Rockets",
+   "market": "ML",
+   "pick": "Rockets",
+   "kickoffEt": "Mon, Dec 14, 8:40 PM",
+   "firstSeenAt": "2026-12-14T22:14:50.266Z",
+   "firstPrice": "-133",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 2318,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Canucks at Sharks|TOTAL|Over 7.5": {
+   "sport": "NHL",
+   "matchup": "Canucks at Sharks",
+   "market": "TOTAL",
+   "pick": "Over 7.5",
+   "kickoffEt": "Mon, Dec 14, 10:10 PM",
+   "firstSeenAt": "2026-12-14T22:14:50.266Z",
+   "firstPrice": "+170",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.6,
+   "maxDollars": 1489,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "76ers at Magic|ML|76ers": {
+   "sport": "NBA",
+   "matchup": "76ers at Magic",
+   "market": "ML",
+   "pick": "76ers",
+   "kickoffEt": "Mon, Dec 14, 7:10 PM",
+   "firstSeenAt": "2026-12-14T22:14:50.266Z",
+   "firstPrice": "-117",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 1566,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Raptors at Hornets|TOTAL|Under 209.5": {
+   "sport": "NBA",
+   "matchup": "Raptors at Hornets",
+   "market": "TOTAL",
+   "pick": "Under 209.5",
+   "kickoffEt": "Mon, Dec 14, 7:10 PM",
+   "firstSeenAt": "2026-12-14T22:14:50.266Z",
+   "firstPrice": "+122",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 5081,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Raptors at Hornets|ML|Raptors": {
+   "sport": "NBA",
+   "matchup": "Raptors at Hornets",
+   "market": "ML",
+   "pick": "Raptors",
+   "kickoffEt": "Mon, Dec 14, 7:10 PM",
+   "firstSeenAt": "2026-12-14T22:14:50.266Z",
+   "firstPrice": "-105",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 1535,
+   "opposedSeen": false,
    "snapshots": 1
   }
  }
