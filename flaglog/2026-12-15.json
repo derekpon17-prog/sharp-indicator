@@ -15,7 +15,7 @@
    "maxVsUsual": 0.9,
    "maxDollars": 3939,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Siena Saints at Monmouth Hawks|SPREAD|Monmouth Hawks +6.5": {
    "sport": "CBB",
@@ -31,7 +31,7 @@
    "maxVsUsual": 0.9,
    "maxDollars": 2549,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Flames at Sabres|ML|Flames": {
    "sport": "NHL",
@@ -47,7 +47,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1416,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Rangers at Devils|ML|Devils": {
    "sport": "NHL",
@@ -63,7 +63,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 1177,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Milwaukee Panthers at Little Rock Trojans|ML|Milwaukee Panthers": {
    "sport": "CBB",
@@ -79,7 +79,7 @@
    "maxVsUsual": 0.4,
    "maxDollars": 1110,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Maple Leafs at Wild|SPREAD|Wild -1.5": {
    "sport": "NHL",
@@ -95,7 +95,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 1000,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Gardner-Webb Runnin' Bulldogs at Wake Forest Demon Deacons|ML|Wake Forest Demon Deacons": {
    "sport": "CBB",
@@ -111,7 +111,7 @@
    "maxVsUsual": 6.6,
    "maxDollars": 4076,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Middle Tennessee Blue Raiders at Auburn Tigers|ML|Auburn Tigers": {
    "sport": "CBB",
@@ -127,7 +127,7 @@
    "maxVsUsual": 5,
    "maxDollars": 3083,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "USC Upstate Spartans at Butler Bulldogs|ML|Butler Bulldogs": {
    "sport": "CBB",
@@ -143,7 +143,7 @@
    "maxVsUsual": 4.6,
    "maxDollars": 2854,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Youngstown State Penguins at Ole Miss Rebels|ML|Ole Miss Rebels": {
    "sport": "CBB",
@@ -160,7 +160,7 @@
    "maxVsUsual": 3.7,
    "maxDollars": 2286,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Kennesaw State at Tulsa|SPREAD|Tulsa -4.5": {
    "sport": "CFB",
@@ -208,7 +208,7 @@
    "maxVsUsual": 0.8,
    "maxDollars": 3999,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Rangers at Flyers|ML|Flyers": {
    "sport": "NHL",
@@ -224,7 +224,7 @@
    "maxVsUsual": 2.8,
    "maxDollars": 1583,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Islanders at Avalanche|ML|Avalanche": {
    "sport": "NHL",
@@ -240,7 +240,7 @@
    "maxVsUsual": 2.6,
    "maxDollars": 1465,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Spurs at Cavaliers|ML|Spurs": {
    "sport": "NBA",
@@ -251,12 +251,13 @@
    "firstSeenAt": "2026-12-15T18:51:43.074Z",
    "firstPrice": "-203",
    "tags": [
-    "SIZED_UP"
+    "SIZED_UP",
+    "SIZED_2X"
    ],
-   "maxVsUsual": 1.2,
-   "maxDollars": 1986,
+   "maxVsUsual": 2,
+   "maxDollars": 3350,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Kennesaw State at Tulsa|SPREAD|Kennesaw State": {
    "sport": "CFB",
@@ -270,8 +271,56 @@
     "SIZED_UP"
    ],
    "maxVsUsual": 1.1,
-   "maxDollars": 5785,
+   "maxDollars": 9110,
    "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Stony Brook Seawolves at Ohio State Buckeyes|ML|Ohio State Buckeyes": {
+   "sport": "CBB",
+   "matchup": "Stony Brook Seawolves at Ohio State Buckeyes",
+   "market": "ML",
+   "pick": "Ohio State Buckeyes",
+   "kickoffEt": "Tue, Dec 15, 6:00 PM",
+   "firstSeenAt": "2026-12-15T23:12:38.055Z",
+   "firstPrice": "-2173",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 9.1,
+   "maxDollars": 1092,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Kennesaw State at Tulsa|SPREAD|Tulsa -3.5": {
+   "sport": "CFB",
+   "matchup": "Kennesaw State at Tulsa",
+   "market": "SPREAD",
+   "pick": "Tulsa -3.5",
+   "kickoffEt": "Tue, Dec 15, 5:32 PM",
+   "firstSeenAt": "2026-12-15T23:12:38.055Z",
+   "firstPrice": "+108",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 5,
+   "maxDollars": 11569,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Clemson Tigers at South Carolina Gamecocks|SPREAD|Clemson Tigers +3.5": {
+   "sport": "CBB",
+   "matchup": "Clemson Tigers at South Carolina Gamecocks",
+   "market": "SPREAD",
+   "pick": "Clemson Tigers +3.5",
+   "kickoffEt": "Tue, Dec 15, 9:00 PM",
+   "firstSeenAt": "2026-12-15T23:12:38.055Z",
+   "firstPrice": "-111",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.2,
+   "maxDollars": 1042,
+   "opposedSeen": false,
    "snapshots": 1
   }
  }
