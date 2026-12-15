@@ -15,7 +15,7 @@
    "maxVsUsual": 0.9,
    "maxDollars": 3939,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Siena Saints at Monmouth Hawks|SPREAD|Monmouth Hawks +6.5": {
    "sport": "CBB",
@@ -31,7 +31,7 @@
    "maxVsUsual": 0.9,
    "maxDollars": 2549,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Flames at Sabres|ML|Flames": {
    "sport": "NHL",
@@ -47,7 +47,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1416,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Rangers at Devils|ML|Devils": {
    "sport": "NHL",
@@ -63,7 +63,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 1177,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Milwaukee Panthers at Little Rock Trojans|ML|Milwaukee Panthers": {
    "sport": "CBB",
@@ -79,7 +79,7 @@
    "maxVsUsual": 0.4,
    "maxDollars": 1110,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Maple Leafs at Wild|SPREAD|Wild -1.5": {
    "sport": "NHL",
@@ -95,7 +95,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 1000,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Gardner-Webb Runnin' Bulldogs at Wake Forest Demon Deacons|ML|Wake Forest Demon Deacons": {
    "sport": "CBB",
@@ -111,7 +111,7 @@
    "maxVsUsual": 6.6,
    "maxDollars": 4076,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Middle Tennessee Blue Raiders at Auburn Tigers|ML|Auburn Tigers": {
    "sport": "CBB",
@@ -127,7 +127,7 @@
    "maxVsUsual": 5,
    "maxDollars": 3083,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "USC Upstate Spartans at Butler Bulldogs|ML|Butler Bulldogs": {
    "sport": "CBB",
@@ -143,7 +143,7 @@
    "maxVsUsual": 4.6,
    "maxDollars": 2854,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Youngstown State Penguins at Ole Miss Rebels|ML|Ole Miss Rebels": {
    "sport": "CBB",
@@ -160,7 +160,7 @@
    "maxVsUsual": 3.7,
    "maxDollars": 2286,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Kennesaw State at Tulsa|SPREAD|Tulsa -4.5": {
    "sport": "CFB",
@@ -175,8 +175,8 @@
    ],
    "maxVsUsual": 1.9,
    "maxDollars": 1850,
-   "opposedSeen": false,
-   "snapshots": 1
+   "opposedSeen": true,
+   "snapshots": 2
   },
   "Mississippi Valley State Delta Devils at Mississippi State Bulldogs|ML|Mississippi State Bulldogs": {
    "sport": "CBB",
@@ -192,6 +192,86 @@
    "maxVsUsual": 1.7,
    "maxDollars": 1536,
    "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Spurs at Cavaliers|ML|Cavaliers": {
+   "sport": "NBA",
+   "matchup": "Spurs at Cavaliers",
+   "market": "ML",
+   "pick": "Cavaliers",
+   "kickoffEt": "Tue, Dec 15, 8:11 PM",
+   "firstSeenAt": "2026-12-15T18:51:43.074Z",
+   "firstPrice": "+194",
+   "tags": [
+    "STRONG_VS_OTHER"
+   ],
+   "maxVsUsual": 0.8,
+   "maxDollars": 3999,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Rangers at Flyers|ML|Flyers": {
+   "sport": "NHL",
+   "matchup": "Rangers at Flyers",
+   "market": "ML",
+   "pick": "Flyers",
+   "kickoffEt": "Wed, Dec 16, 7:40 PM",
+   "firstSeenAt": "2026-12-15T18:51:43.074Z",
+   "firstPrice": "-129",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.8,
+   "maxDollars": 1583,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Islanders at Avalanche|ML|Avalanche": {
+   "sport": "NHL",
+   "matchup": "Islanders at Avalanche",
+   "market": "ML",
+   "pick": "Avalanche",
+   "kickoffEt": "Wed, Dec 16, 9:10 PM",
+   "firstSeenAt": "2026-12-15T18:51:43.074Z",
+   "firstPrice": "-237",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.6,
+   "maxDollars": 1465,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Spurs at Cavaliers|ML|Spurs": {
+   "sport": "NBA",
+   "matchup": "Spurs at Cavaliers",
+   "market": "ML",
+   "pick": "Spurs",
+   "kickoffEt": "Tue, Dec 15, 8:11 PM",
+   "firstSeenAt": "2026-12-15T18:51:43.074Z",
+   "firstPrice": "-203",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 1986,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Kennesaw State at Tulsa|SPREAD|Kennesaw State": {
+   "sport": "CFB",
+   "matchup": "Kennesaw State at Tulsa",
+   "market": "SPREAD",
+   "pick": "Kennesaw State",
+   "kickoffEt": "Tue, Dec 15, 5:30 PM",
+   "firstSeenAt": "2026-12-15T18:51:43.074Z",
+   "firstPrice": null,
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 5785,
+   "opposedSeen": true,
    "snapshots": 1
   }
  }
