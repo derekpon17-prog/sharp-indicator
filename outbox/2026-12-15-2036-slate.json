@@ -1,0 +1,374 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Signals · TUESDAY SLATE · Dec 15** · late run, games not yet started at 8:33pm CT (NCAAB, NBA) · no Monday returns on this card",
+ "slate": {
+  "title": "Tuesday slate, games from 9:00pm CT",
+  "stamp": "TUE DEC 15 - 8:36PM",
+  "sources": "Pinnacle 8:33pm CT (Betting Insider) - Vegas CBB, NBA 8:33pm CT - SharpFlow 8:15pm CT",
+  "sf_current": true,
+  "footer": "Late run: games already started are left off, including WSH @ DAL (listed 8:30pm CT). Monday Dec 14 is not graded yet because final scores could not be pulled. Pinnacle first-seen times were not tracked; first_seen is the read time. Wallet money, not a pick.",
+  "rows": [
+   {
+    "date": "2026-12-15",
+    "sport": "NCAAB",
+    "game": "APSU@SEA",
+    "market": "ML",
+    "side": "SEA",
+    "line": null,
+    "price": -1484,
+    "bet": "SEA ML",
+    "matchup": "NCAAB - APSU @ SEA - 9:00pm CT",
+    "start_ct": "21:00 CT",
+    "first_seen": "20:33",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "vegas_strength": 52,
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "47-24",
+     "units": "+27.6u",
+     "c": "green",
+     "tier": "A"
+    }
+   },
+   {
+    "date": "2026-12-15",
+    "sport": "NCAAB",
+    "game": "APSU@SEA",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 147.5,
+    "price": -110,
+    "bet": "Over 147.5",
+    "matchup": "NCAAB - APSU @ SEA - 9:00pm CT",
+    "start_ct": "21:00 CT",
+    "first_seen": "20:33",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Flipped",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "21-11",
+     "units": "+17.0u",
+     "c": "green"
+    }
+   },
+   {
+    "date": "2026-12-15",
+    "sport": "NBA",
+    "game": "DEN@POR",
+    "market": "ML",
+    "side": "DEN",
+    "line": null,
+    "price": -141,
+    "bet": "DEN ML",
+    "matchup": "NBA - DEN @ POR - 10:00pm CT",
+    "start_ct": "22:00 CT",
+    "first_seen": "20:33",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "SF_SIDE",
+     "SF_POOLED",
+     "SF_PIN"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_dollars": 2242,
+    "sf_team": 2242,
+    "sf_opp": 0,
+    "sf_wallets": 2,
+    "sf_max_vs_usual": 0.7,
+    "sf_mkt_rec": "51-32",
+    "sf_mkt_roi": 3.7,
+    "sf_l30_roi": 16.7,
+    "sf_l30_rec": "25-11",
+    "sf_mkt_l30_roi": 16.7,
+    "sf_all_ratio": 1.0,
+    "sf_size": "0.5x",
+    "sf_snapshot": "20:15",
+    "sf_first_price": -117,
+    "sf_site_rec": {
+     "label": "NBA ML",
+     "record": "102-46",
+     "units": "+65.6u",
+     "c": "green",
+     "tier": "S"
+    }
+   },
+   {
+    "date": "2026-12-15",
+    "sport": "NBA",
+    "game": "DEN@POR",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 234.5,
+    "price": -112,
+    "bet": "Over 234.5",
+    "matchup": "NBA - DEN @ POR - 10:00pm CT",
+    "start_ct": "22:00 CT",
+    "first_seen": "20:33",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "NBA TOTALS",
+     "record": "15-21",
+     "units": "-19.0u",
+     "c": "red"
+    }
+   }
+  ]
+ },
+ "record": {
+  "title": "Tier record",
+  "subtitle": "Since Dec 11 2026 - flat 1u at posted price",
+  "tiers": [
+   {
+    "name": "PLAY",
+    "n_target": 200,
+    "w": 4,
+    "l": 8,
+    "units": -4.85
+   },
+   {
+    "name": "LEAN",
+    "n_target": 200,
+    "w": 0,
+    "l": 0,
+    "units": 0
+   },
+   {
+    "name": "ALL ALERTS",
+    "n_target": 200,
+    "w": 3,
+    "l": 5,
+    "units": -2.62
+   }
+  ],
+  "rows": [
+   {
+    "date": "Dec 13",
+    "game": "LAC @ SA",
+    "pick": "Spurs -6.5",
+    "price": "-117",
+    "tier": "PLAY",
+    "size": "1.2x",
+    "score": "LAC 106, SA 111",
+    "result": "L",
+    "u": -1.17
+   },
+   {
+    "date": "Dec 13",
+    "game": "BUF @ GB",
+    "pick": "Bills +2.5",
+    "price": "-135",
+    "tier": "PLAY",
+    "size": "6.1x",
+    "score": "BUF 40, GB 37",
+    "result": "W",
+    "u": 1.0,
+    "conf": 8
+   },
+   {
+    "date": "Dec 12",
+    "game": "BUT @ PROV",
+    "pick": "Providence Friars -8.5",
+    "price": "-104",
+    "tier": "PLAY",
+    "size": "2.6x",
+    "score": "BUT 67, PROV 97",
+    "result": "W",
+    "u": 1.0
+   },
+   {
+    "date": "Dec 12",
+    "game": "ELON @ RICH",
+    "pick": "Under 146.5",
+    "price": "-106",
+    "tier": "PLAY",
+    "size": "1x",
+    "score": "ELON 68, RICH 87",
+    "result": "L",
+    "u": -1.06
+   },
+   {
+    "date": "Dec 12",
+    "game": "VAN @ LA",
+    "pick": "Over 6.5",
+    "price": "+113",
+    "tier": "PLAY",
+    "conf": 8,
+    "size": "3.7x",
+    "score": "VAN 3, LA 2",
+    "result": "L",
+    "u": -1.0
+   },
+   {
+    "date": "Dec 12",
+    "game": "WSU @ UNLV",
+    "pick": "UNLV Runnin' Rebels -4.5",
+    "price": "-108",
+    "tier": "PLAY",
+    "conf": 9,
+    "size": "1.8x",
+    "score": "WSU 72, UNLV 66",
+    "result": "L",
+    "u": -1.08
+   },
+   {
+    "date": "Dec 12",
+    "game": "CHA @ WSH",
+    "pick": "Wizards",
+    "price": "-104",
+    "tier": "PLAY",
+    "conf": 8,
+    "size": "0.6x",
+    "score": "CHA 96, WSH 90",
+    "result": "L",
+    "u": -1.04
+   },
+   {
+    "date": "Dec 12",
+    "game": "SMC @ UNM",
+    "pick": "Under 155.5",
+    "price": "-110",
+    "tier": "PLAY",
+    "conf": 8,
+    "size": "7.2x",
+    "score": "SMC 91, UNM 92",
+    "result": "L",
+    "u": -1.1
+   },
+   {
+    "date": "Dec 12",
+    "game": "UAB @ WKU",
+    "pick": "Western Kentucky Hilltoppers -7.5",
+    "price": "-100",
+    "tier": "PLAY",
+    "conf": 9,
+    "size": "1.3x",
+    "score": "UAB 68, WKU 89",
+    "result": "W",
+    "u": 1.0
+   },
+   {
+    "date": "Dec 12",
+    "game": "NY @ MIA",
+    "pick": "Knicks +1.5",
+    "price": "+104",
+    "tier": "PLAY",
+    "size": "3.8x",
+    "score": "NY 98, MIA 104",
+    "result": "L",
+    "u": -1.0
+   },
+   {
+    "date": "Dec 11",
+    "game": "NYI @ CAR",
+    "pick": "Hurricanes -1.5",
+    "price": "-144",
+    "tier": "PLAY",
+    "conf": 8,
+    "size": "0.5x",
+    "score": "NYI 2, CAR 3",
+    "result": "L",
+    "u": -1.44
+   },
+   {
+    "date": "Dec 11",
+    "game": "TENN @ PUR",
+    "pick": "Over 136.5",
+    "price": "+104",
+    "tier": "PLAY",
+    "conf": 7,
+    "size": "6.1x",
+    "score": "TENN 63, PUR 90",
+    "result": "W",
+    "u": 1.04
+   }
+  ],
+  "cuts": [
+   {
+    "label": "NHL SPREAD",
+    "w": 0,
+    "l": 1,
+    "units": -1.44
+   },
+   {
+    "label": "CBB TOTAL",
+    "w": 1,
+    "l": 2,
+    "units": -1.12
+   },
+   {
+    "label": "CBB SPREAD",
+    "w": 2,
+    "l": 1,
+    "units": 0.92
+   },
+   {
+    "label": "NHL TOTAL",
+    "w": 0,
+    "l": 1,
+    "units": -1.0
+   },
+   {
+    "label": "NBA ML",
+    "w": 0,
+    "l": 1,
+    "units": -1.04
+   },
+   {
+    "label": "NBA SPREAD",
+    "w": 0,
+    "l": 2,
+    "units": -2.17
+   },
+   {
+    "label": "PRESS",
+    "w": 2,
+    "l": 2,
+    "units": -0.06
+   },
+   {
+    "label": "STRONG",
+    "w": 2,
+    "l": 5,
+    "units": -3.66
+   },
+   {
+    "label": "PLAY held",
+    "w": 4,
+    "l": 7,
+    "units": -3.85
+   },
+   {
+    "label": "PLAY flipped",
+    "w": 0,
+    "l": 1,
+    "units": -1.0
+   },
+   {
+    "label": "NFL SPREAD",
+    "w": 1,
+    "l": 0,
+    "units": 1.0
+   }
+  ],
+  "foot": [
+   "Every PLAY and LEAN is listed. WATCH and PASS are not counted here.",
+   "Flat 1u at the posted price.",
+   "Flipped PLAYs stay counted as PLAY.",
+   "Pinnacle STRONG and Sharp Flow sides keep their own records.",
+   "Added Dec 13 grades. Colts at Eagles Under not graded (no price logged). Dec 14 entries not graded yet."
+  ]
+ }
+}
