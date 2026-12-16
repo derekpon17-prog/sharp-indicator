@@ -1,7 +1,30 @@
 {
  "date": "2026-12-16",
- "scannedAt": "2026-12-16T21:57:41.796Z",
+ "scannedAt": "2026-12-16T22:50:27.330Z",
  "sports": {
+  "NFL": [
+   {
+    "id": "fb954a",
+    "gap": 1.4,
+    "overall": "34-24",
+    "sport": "9-6",
+    "returnPct": 10.4,
+    "last10": "5-5",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "49ers at Chargers",
+      "market": "SPREAD",
+      "pick": "Chargers +13.5",
+      "line": 13.5,
+      "price": "-113",
+      "dollars": 1451,
+      "vsUsual": 0.6,
+      "vsUsualAll": 0.7
+     }
+    ]
+   }
+  ],
   "NBA": [
    {
     "id": "a9769e",
@@ -224,6 +247,50 @@
     ]
    }
   ],
+  "CFB": [
+   {
+    "id": "858392",
+    "gap": 3.1,
+    "overall": "104-68",
+    "sport": "61-35",
+    "returnPct": 19.6,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "South Alabama at Fresno State",
+      "market": "SPREAD",
+      "pick": "Fresno State",
+      "line": null,
+      "price": null,
+      "dollars": 11042,
+      "vsUsual": 1.3,
+      "vsUsualAll": 1.8
+     }
+    ]
+   },
+   {
+    "id": "487b8b",
+    "gap": 1.1,
+    "overall": "760-633",
+    "sport": "94-75",
+    "returnPct": 4.1,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Indiana at BYU",
+      "market": "SPREAD",
+      "pick": "Indiana -2.5",
+      "line": -2.5,
+      "price": "+117",
+      "dollars": 920,
+      "vsUsual": 1.3,
+      "vsUsualAll": 1.9
+     }
+    ]
+   }
+  ],
   "CBB": [
    {
     "id": "8996d3",
@@ -240,7 +307,7 @@
       "pick": "Canisius Golden Griffins +33.5",
       "line": 33.5,
       "price": "-100",
-      "dollars": 2996,
+      "dollars": 3042,
       "vsUsual": 1.2,
       "vsUsualAll": 0.2
      }
@@ -336,73 +403,6 @@
       "dollars": 793,
       "vsUsual": 1.3,
       "vsUsualAll": 0.4
-     }
-    ]
-   }
-  ],
-  "CFB": [
-   {
-    "id": "858392",
-    "gap": 3.1,
-    "overall": "104-68",
-    "sport": "61-35",
-    "returnPct": 19.6,
-    "last10": "6-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "South Alabama at Fresno State",
-      "market": "SPREAD",
-      "pick": "Fresno State",
-      "line": null,
-      "price": null,
-      "dollars": 11042,
-      "vsUsual": 1.3,
-      "vsUsualAll": 1.8
-     }
-    ]
-   },
-   {
-    "id": "487b8b",
-    "gap": 1.1,
-    "overall": "760-633",
-    "sport": "94-75",
-    "returnPct": 4.1,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Indiana at BYU",
-      "market": "SPREAD",
-      "pick": "Indiana -2.5",
-      "line": -2.5,
-      "price": "+117",
-      "dollars": 920,
-      "vsUsual": 1.3,
-      "vsUsualAll": 1.9
-     }
-    ]
-   }
-  ],
-  "NFL": [
-   {
-    "id": "fb954a",
-    "gap": 1.4,
-    "overall": "34-24",
-    "sport": "9-6",
-    "returnPct": 10.4,
-    "last10": "5-5",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "49ers at Chargers",
-      "market": "SPREAD",
-      "pick": "Chargers +13.5",
-      "line": 13.5,
-      "price": "-113",
-      "dollars": 1451,
-      "vsUsual": 0.6,
-      "vsUsualAll": 0.7
      }
     ]
    }
