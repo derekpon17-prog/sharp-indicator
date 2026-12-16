@@ -16,7 +16,7 @@
    "maxVsUsual": 1.4,
    "maxDollars": 6918,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Cavaliers at Magic|SPREAD|Cavaliers +4.5": {
    "sport": "NBA",
@@ -32,7 +32,7 @@
    "maxVsUsual": 1,
    "maxDollars": 4923,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Spurs at Raptors|ML|Spurs": {
    "sport": "NBA",
@@ -44,12 +44,13 @@
    "firstPrice": "-104",
    "tags": [
     "SIZED_2X",
-    "SIZED_UP"
+    "SIZED_UP",
+    "STRONG_UNOPPOSED"
    ],
    "maxVsUsual": 4.8,
    "maxDollars": 2040,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 5
   },
   "USC Upstate Spartans at Butler Bulldogs|ML|Butler Bulldogs": {
    "sport": "CBB",
@@ -81,7 +82,7 @@
    "maxVsUsual": 2.8,
    "maxDollars": 1583,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Islanders at Avalanche|ML|Avalanche": {
    "sport": "NHL",
@@ -97,7 +98,7 @@
    "maxVsUsual": 2.6,
    "maxDollars": 1472,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Heat at Grizzlies|TOTAL|Under 229.5": {
    "sport": "NBA",
@@ -128,6 +129,104 @@
    ],
    "maxVsUsual": 1.1,
    "maxDollars": 4696,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Rangers at Flyers|TOTAL|Over 6.5": {
+   "sport": "NHL",
+   "matchup": "Rangers at Flyers",
+   "market": "TOTAL",
+   "pick": "Over 6.5",
+   "kickoffEt": "Wed, Dec 16, 7:40 PM",
+   "firstSeenAt": "2026-12-16T18:51:14.303Z",
+   "firstPrice": "+133",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 1994,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Heat at Grizzlies|ML|Heat": {
+   "sport": "NBA",
+   "matchup": "Heat at Grizzlies",
+   "market": "ML",
+   "pick": "Heat",
+   "kickoffEt": "Wed, Dec 16, 8:10 PM",
+   "firstSeenAt": "2026-12-16T18:51:14.303Z",
+   "firstPrice": "-108",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 4.7,
+   "maxDollars": 1560,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Spurs at Raptors|SPREAD|Spurs +1.5": {
+   "sport": "NBA",
+   "matchup": "Spurs at Raptors",
+   "market": "SPREAD",
+   "pick": "Spurs +1.5",
+   "kickoffEt": "Wed, Dec 16, 7:40 PM",
+   "firstSeenAt": "2026-12-16T18:51:14.303Z",
+   "firstPrice": "+124",
+   "tags": [
+    "STRONG_VS_OTHER"
+   ],
+   "maxVsUsual": 1,
+   "maxDollars": 1093,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Wizards at Celtics|ML|Celtics": {
+   "sport": "NBA",
+   "matchup": "Wizards at Celtics",
+   "market": "ML",
+   "pick": "Celtics",
+   "kickoffEt": "Wed, Dec 16, 7:10 PM",
+   "firstSeenAt": "2026-12-16T18:51:14.303Z",
+   "firstPrice": "-488",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 9.3,
+   "maxDollars": 6944,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Cincinnati at Alabama|ML|Cincinnati": {
+   "sport": "CFB",
+   "matchup": "Cincinnati at Alabama",
+   "market": "ML",
+   "pick": "Cincinnati",
+   "kickoffEt": "Fri, Dec 18, 2:30 PM",
+   "firstSeenAt": "2026-12-16T18:51:14.303Z",
+   "firstPrice": "+525",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.8,
+   "maxDollars": 4514,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "South Alabama at Fresno State|SPREAD|Fresno State -3.5": {
+   "sport": "CFB",
+   "matchup": "South Alabama at Fresno State",
+   "market": "SPREAD",
+   "pick": "Fresno State -3.5",
+   "kickoffEt": null,
+   "firstSeenAt": "2026-12-16T18:51:14.303Z",
+   "firstPrice": "+104",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 5827,
    "opposedSeen": false,
    "snapshots": 1
   }
