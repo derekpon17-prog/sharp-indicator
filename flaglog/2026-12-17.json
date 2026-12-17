@@ -31,7 +31,7 @@
    "maxVsUsual": 3.4,
    "maxDollars": 2521,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Cincinnati at Alabama|ML|Cincinnati": {
    "sport": "CFB",
@@ -47,7 +47,7 @@
    "maxVsUsual": 3.1,
    "maxDollars": 5000,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "UConn at Florida Atlantic|TOTAL|Over 67.5": {
    "sport": "CFB",
@@ -63,7 +63,7 @@
    "maxVsUsual": 0.8,
    "maxDollars": 3681,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Appalachian State at Middle Tennessee|SPREAD|Middle Tennessee +6.5": {
    "sport": "CFB",
@@ -79,7 +79,7 @@
    "maxVsUsual": 0.7,
    "maxDollars": 3139,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "UConn at Florida Atlantic|SPREAD|Florida Atlantic +2.5": {
    "sport": "CFB",
@@ -95,7 +95,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 2715,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Mavericks at 76ers|SPREAD|Mavericks +6.5": {
    "sport": "NBA",
@@ -111,7 +111,7 @@
    "maxVsUsual": 0.9,
    "maxDollars": 1020,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Iowa at Tennessee|TOTAL|Over 36.5": {
    "sport": "CFB",
@@ -127,7 +127,7 @@
    "maxVsUsual": 1.4,
    "maxDollars": 2298,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Texas Tech at Miami (FL)|ML|Miami (FL)": {
    "sport": "CFB",
@@ -143,7 +143,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 5642,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Iowa at Tennessee|SPREAD|Tennessee -3.5": {
    "sport": "CFB",
@@ -159,7 +159,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 2679,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Hawks at Nuggets|ML|Nuggets": {
    "sport": "NBA",
@@ -174,6 +174,39 @@
    ],
    "maxVsUsual": 1.1,
    "maxDollars": 1815,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Blues at Bruins|ML|Blues": {
+   "sport": "NHL",
+   "matchup": "Blues at Bruins",
+   "market": "ML",
+   "pick": "Blues",
+   "kickoffEt": "Thu, Dec 17, 7:10 PM",
+   "firstSeenAt": "2026-12-17T23:15:31.169Z",
+   "firstPrice": "+138",
+   "tags": [
+    "STRONG_VS_OTHER",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 2554,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Trail Blazers at Pacers|SPREAD|Pacers +3.5": {
+   "sport": "NBA",
+   "matchup": "Trail Blazers at Pacers",
+   "market": "SPREAD",
+   "pick": "Pacers +3.5",
+   "kickoffEt": "Thu, Dec 17, 7:10 PM",
+   "firstSeenAt": "2026-12-17T23:15:31.169Z",
+   "firstPrice": "-125",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.4,
+   "maxDollars": 1012,
    "opposedSeen": false,
    "snapshots": 1
   }
