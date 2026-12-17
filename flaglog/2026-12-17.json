@@ -31,7 +31,7 @@
    "maxVsUsual": 3.4,
    "maxDollars": 2521,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Cincinnati at Alabama|ML|Cincinnati": {
    "sport": "CFB",
@@ -47,7 +47,7 @@
    "maxVsUsual": 3.1,
    "maxDollars": 5000,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "UConn at Florida Atlantic|TOTAL|Over 67.5": {
    "sport": "CFB",
@@ -63,7 +63,7 @@
    "maxVsUsual": 0.8,
    "maxDollars": 3681,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Appalachian State at Middle Tennessee|SPREAD|Middle Tennessee +6.5": {
    "sport": "CFB",
@@ -79,7 +79,7 @@
    "maxVsUsual": 0.7,
    "maxDollars": 3139,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "UConn at Florida Atlantic|SPREAD|Florida Atlantic +2.5": {
    "sport": "CFB",
@@ -95,7 +95,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 2715,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Mavericks at 76ers|SPREAD|Mavericks +6.5": {
    "sport": "NBA",
@@ -111,7 +111,7 @@
    "maxVsUsual": 0.9,
    "maxDollars": 1020,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Iowa at Tennessee|TOTAL|Over 36.5": {
    "sport": "CFB",
@@ -126,6 +126,54 @@
    ],
    "maxVsUsual": 1.4,
    "maxDollars": 2298,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Texas Tech at Miami (FL)|ML|Miami (FL)": {
+   "sport": "CFB",
+   "matchup": "Texas Tech at Miami (FL)",
+   "market": "ML",
+   "pick": "Miami (FL)",
+   "kickoffEt": "Sat, Dec 19, 7:30 PM",
+   "firstSeenAt": "2026-12-17T22:09:20.714Z",
+   "firstPrice": "-270",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.6,
+   "maxDollars": 5642,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Iowa at Tennessee|SPREAD|Tennessee -3.5": {
+   "sport": "CFB",
+   "matchup": "Iowa at Tennessee",
+   "market": "SPREAD",
+   "pick": "Tennessee -3.5",
+   "kickoffEt": "Sat, Dec 19, 12:00 PM",
+   "firstSeenAt": "2026-12-17T22:09:20.714Z",
+   "firstPrice": "-109",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.6,
+   "maxDollars": 2679,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Hawks at Nuggets|ML|Nuggets": {
+   "sport": "NBA",
+   "matchup": "Hawks at Nuggets",
+   "market": "ML",
+   "pick": "Nuggets",
+   "kickoffEt": "Thu, Dec 17, 9:10 PM",
+   "firstSeenAt": "2026-12-17T22:09:20.714Z",
+   "firstPrice": "-153",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 1815,
    "opposedSeen": false,
    "snapshots": 1
   }
