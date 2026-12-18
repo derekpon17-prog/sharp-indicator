@@ -32,7 +32,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 5642,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Iowa at Tennessee|SPREAD|Tennessee -3.5": {
    "sport": "CFB",
@@ -48,7 +48,7 @@
    "maxVsUsual": 0.8,
    "maxDollars": 3468,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Appalachian State at Middle Tennessee|SPREAD|Middle Tennessee +6.5": {
    "sport": "CFB",
@@ -64,7 +64,7 @@
    "maxVsUsual": 0.7,
    "maxDollars": 3139,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "UConn at Florida Atlantic|SPREAD|Florida Atlantic +2.5": {
    "sport": "CFB",
@@ -96,7 +96,7 @@
    "maxVsUsual": 4.4,
    "maxDollars": 7399,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Cincinnati at Alabama|ML|Cincinnati": {
    "sport": "CFB",
@@ -128,7 +128,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 2793,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Islanders at Golden Knights|ML|Islanders": {
    "sport": "NHL",
@@ -142,9 +142,9 @@
     "SIZED_UP"
    ],
    "maxVsUsual": 1.4,
-   "maxDollars": 1067,
+   "maxDollars": 6477,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Indiana at BYU|ML|BYU": {
    "sport": "CFB",
@@ -159,8 +159,8 @@
    ],
    "maxVsUsual": 1.1,
    "maxDollars": 2350,
-   "opposedSeen": false,
-   "snapshots": 2
+   "opposedSeen": true,
+   "snapshots": 3
   },
   "Missouri Tigers at Indiana Hoosiers|TOTAL|Over": {
    "sport": "CBB",
@@ -175,9 +175,9 @@
     "SIZED_2X"
    ],
    "maxVsUsual": 2.2,
-   "maxDollars": 7081,
+   "maxDollars": 10700,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Georgia State Panthers at Pittsburgh Panthers|TOTAL|Under": {
    "sport": "CBB",
@@ -242,7 +242,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 2178,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Canadiens at Sabres|TOTAL|Under 6.5": {
    "sport": "NHL",
@@ -259,7 +259,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 2000,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 6
   },
   "Blackhawks at Senators|ML|Senators": {
    "sport": "NHL",
@@ -289,8 +289,237 @@
     "SIZED_15X"
    ],
    "maxVsUsual": 1.6,
-   "maxDollars": 4899,
+   "maxDollars": 5036,
    "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Georgia State Panthers at Pittsburgh Panthers|TOTAL|Under 149.5": {
+   "sport": "CBB",
+   "matchup": "Georgia State Panthers at Pittsburgh Panthers",
+   "market": "TOTAL",
+   "pick": "Under 149.5",
+   "kickoffEt": "Fri, Dec 18, 7:00 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": null,
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 7700,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Cincinnati at Alabama|SPREAD|Cincinnati +13.5": {
+   "sport": "CFB",
+   "matchup": "Cincinnati at Alabama",
+   "market": "SPREAD",
+   "pick": "Cincinnati +13.5",
+   "kickoffEt": "Fri, Dec 18, 2:33 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "+113",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.5,
+   "maxDollars": 4976,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Knicks at Wizards|SPREAD|Knicks -7.5": {
+   "sport": "NBA",
+   "matchup": "Knicks at Wizards",
+   "market": "SPREAD",
+   "pick": "Knicks -7.5",
+   "kickoffEt": "Fri, Dec 18, 7:10 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "+104",
+   "tags": [
+    "STRONG_VS_OTHER"
+   ],
+   "maxVsUsual": 1,
+   "maxDollars": 1960,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Jazz at Celtics|ML|Celtics": {
+   "sport": "NBA",
+   "matchup": "Jazz at Celtics",
+   "market": "ML",
+   "pick": "Celtics",
+   "kickoffEt": "Fri, Dec 18, 7:40 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "-488",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 84.3,
+   "maxDollars": 1496,
+   "opposedSeen": false,
+   "snapshots": 3
+  },
+  "Islanders at Golden Knights|ML|Golden Knights": {
+   "sport": "NHL",
+   "matchup": "Islanders at Golden Knights",
+   "market": "ML",
+   "pick": "Golden Knights",
+   "kickoffEt": "Fri, Dec 18, 10:10 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "-160",
+   "tags": [
+    "STRONG_VS_OTHER",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.8,
+   "maxDollars": 1094,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Predators at Rangers|ML|Rangers": {
+   "sport": "NHL",
+   "matchup": "Predators at Rangers",
+   "market": "ML",
+   "pick": "Rangers",
+   "kickoffEt": "Fri, Dec 18, 7:10 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "+113",
+   "tags": [
+    "STRONG_VS_OTHER",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 7661,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Thunder at Hornets|TOTAL|Over 212.5": {
+   "sport": "NBA",
+   "matchup": "Thunder at Hornets",
+   "market": "TOTAL",
+   "pick": "Over 212.5",
+   "kickoffEt": "Fri, Dec 18, 7:10 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "+113",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 3.5,
+   "maxDollars": 2656,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Indiana at BYU|ML|Indiana": {
+   "sport": "CFB",
+   "matchup": "Indiana at BYU",
+   "market": "ML",
+   "pick": "Indiana",
+   "kickoffEt": "Fri, Dec 18, 8:00 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.5,
+   "maxDollars": 8675,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Magic at Nets|TOTAL|Over 214.5": {
+   "sport": "NBA",
+   "matchup": "Magic at Nets",
+   "market": "TOTAL",
+   "pick": "Over 214.5",
+   "kickoffEt": "Fri, Dec 18, 7:40 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "+117",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2,
+   "maxDollars": 1516,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Predators at Rangers|ML|Predators": {
+   "sport": "NHL",
+   "matchup": "Predators at Rangers",
+   "market": "ML",
+   "pick": "Predators",
+   "kickoffEt": "Fri, Dec 18, 7:10 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "-113",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.8,
+   "maxDollars": 10888,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Hurricanes at Avalanche|ML|Avalanche": {
+   "sport": "NHL",
+   "matchup": "Hurricanes at Avalanche",
+   "market": "ML",
+   "pick": "Avalanche",
+   "kickoffEt": "Fri, Dec 18, 9:10 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "+108",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.7,
+   "maxDollars": 1000,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Rockets at Grizzlies|TOTAL|Over 222.5": {
+   "sport": "NBA",
+   "matchup": "Rockets at Grizzlies",
+   "market": "TOTAL",
+   "pick": "Over 222.5",
+   "kickoffEt": "Fri, Dec 18, 8:10 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 2999,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Magic at Nets|TOTAL|Under 213.5": {
+   "sport": "NBA",
+   "matchup": "Magic at Nets",
+   "market": "TOTAL",
+   "pick": "Under 213.5",
+   "kickoffEt": "Fri, Dec 18, 7:40 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 2999,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Grand Canyon Antelopes at Florida Gators|TOTAL|Under 149.5": {
+   "sport": "CBB",
+   "matchup": "Grand Canyon Antelopes at Florida Gators",
+   "market": "TOTAL",
+   "pick": "Under 149.5",
+   "kickoffEt": "Fri, Dec 18, 6:00 PM",
+   "firstSeenAt": "2026-12-18T23:19:14.170Z",
+   "firstPrice": "-107",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 2000,
+   "opposedSeen": false,
    "snapshots": 1
   }
  }
