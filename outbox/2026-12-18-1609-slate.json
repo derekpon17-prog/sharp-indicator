@@ -1,0 +1,728 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Signals \u00b7 FRIDAY SLATE \u00b7 Dec 18** \u00b7 games from 4:30pm CT (NCAAB, NBA, NHL) \u00b7 SF not current, no returns on this card, Dec 14-17 not graded",
+ "slate": {
+  "title": "Friday slate, games from 4:30pm CT",
+  "stamp": "FRI DEC 18 - 4:09PM",
+  "sources": "Pinnacle 4:09pm CT (Betting Insider) - Vegas CBB 4:12pm CT - SharpFlow not current",
+  "sf_current": false,
+  "footer": "SharpFlow: no fresh snapshot was pushed this run, so there are no wallet chips and no LEAN or PASS rows. Dec 14, 15, 16 and 17 are not graded (final scores are blocked from the shell and grading was not run), so there is no returns block. Full-game spread, ML and total only. Pinnacle first-seen times are not tracked, so first_seen is the read time. Vegas was read for college basketball only.",
+  "rows": [
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "UNM@UCI",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 149.5,
+    "price": -110,
+    "bet": "Under 149.5",
+    "matchup": "NCAAB - UNM @ UCI - 8:00pm CT",
+    "start_ct": "20:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "22-11",
+     "units": "+18.9u",
+     "c": "green",
+     "tier": "A"
+    },
+    "vegas_strength": 97
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "FDU@L-MD",
+    "market": "ML",
+    "side": "L-MD",
+    "line": null,
+    "price": 101,
+    "bet": "L-MD ML",
+    "matchup": "NCAAB - FDU @ L-MD - 5:00pm CT",
+    "start_ct": "17:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "49-24",
+     "units": "+30.4u",
+     "c": "green"
+    },
+    "vegas_strength": 91
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "FDU@L-MD",
+    "market": "SPREAD",
+    "side": "L-MD",
+    "line": 1.5,
+    "price": -111,
+    "bet": "L-MD +1.5",
+    "matchup": "NCAAB - FDU @ L-MD - 5:00pm CT",
+    "start_ct": "17:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "10-3",
+     "units": "+11.4u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "FDU@L-MD",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 141.5,
+    "price": -114,
+    "bet": "Over 141.5",
+    "matchup": "NCAAB - FDU @ L-MD - 5:00pm CT",
+    "start_ct": "17:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "22-11",
+     "units": "+18.9u",
+     "c": "green",
+     "tier": "A"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "W&M@RICH",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 164.5,
+    "price": -109,
+    "bet": "Over 164.5",
+    "matchup": "NCAAB - W&M @ RICH - 5:00pm CT",
+    "start_ct": "17:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "22-11",
+     "units": "+18.9u",
+     "c": "green",
+     "tier": "A"
+    },
+    "vegas_strength": 85
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "WEB@UCSB",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 148.5,
+    "price": -106,
+    "bet": "Under 148.5",
+    "matchup": "NCAAB - WEB @ UCSB - 7:00pm CT",
+    "start_ct": "19:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_MAX",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Max",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "22-11",
+     "units": "+18.9u",
+     "c": "green",
+     "tier": "A"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "UNCO@COFC",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 164.5,
+    "price": -111,
+    "bet": "Over 164.5",
+    "matchup": "NCAAB - UNCO @ COFC - 5:00pm CT",
+    "start_ct": "17:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "22-11",
+     "units": "+18.9u",
+     "c": "green",
+     "tier": "A"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "SIUE@VAL",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 138.5,
+    "price": -111,
+    "bet": "Over 138.5",
+    "matchup": "NCAAB - SIUE @ VAL - 5:00pm CT",
+    "start_ct": "17:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "22-11",
+     "units": "+18.9u",
+     "c": "green",
+     "tier": "A"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "LEM@SPU",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 133.5,
+    "price": -109,
+    "bet": "Over 133.5",
+    "matchup": "NCAAB - LEM @ SPU - 5:00pm CT",
+    "start_ct": "17:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "22-11",
+     "units": "+18.9u",
+     "c": "green",
+     "tier": "A"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "MVSU@TULN",
+    "market": "SPREAD",
+    "side": "MVSU",
+    "line": 12.5,
+    "price": -110,
+    "bet": "MVSU +12.5",
+    "matchup": "NCAAB - MVSU @ TULN - 5:30pm CT",
+    "start_ct": "17:30 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "10-3",
+     "units": "+11.4u",
+     "c": "green",
+     "tier": "B"
+    },
+    "vegas_strength": 67
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "SCST@WICH",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 146.5,
+    "price": -109,
+    "bet": "Under 146.5",
+    "matchup": "NCAAB - SCST @ WICH - 5:30pm CT",
+    "start_ct": "17:30 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "22-11",
+     "units": "+18.9u",
+     "c": "green",
+     "tier": "A"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "LR@KSU",
+    "market": "SPREAD",
+    "side": "LR",
+    "line": 13.5,
+    "price": -110,
+    "bet": "LR +13.5",
+    "matchup": "NCAAB - LR @ KSU - 6:00pm CT",
+    "start_ct": "18:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "10-3",
+     "units": "+11.4u",
+     "c": "green",
+     "tier": "B"
+    },
+    "vegas_strength": 37
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "ALST@AF",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 157.5,
+    "price": -110,
+    "bet": "Over 157.5",
+    "matchup": "NCAAB - ALST @ AF - 6:30pm CT",
+    "start_ct": "18:30 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "22-11",
+     "units": "+18.9u",
+     "c": "green",
+     "tier": "A"
+    },
+    "vegas_strength": 57
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "ISU@MOST",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 132.5,
+    "price": -108,
+    "bet": "Under 132.5",
+    "matchup": "NCAAB - ISU @ MOST - 7:30pm CT",
+    "start_ct": "19:30 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "22-11",
+     "units": "+18.9u",
+     "c": "green",
+     "tier": "A"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "IONA@SMC",
+    "market": "SPREAD",
+    "side": "IONA",
+    "line": 21.5,
+    "price": -113,
+    "bet": "IONA +21.5",
+    "matchup": "NCAAB - IONA @ SMC - 8:00pm CT",
+    "start_ct": "20:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Flipped",
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "10-3",
+     "units": "+11.4u",
+     "c": "green",
+     "tier": "B"
+    },
+    "vegas_strength": 75
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "UNI@SIU",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 155.5,
+    "price": -110,
+    "bet": "Over 155.5",
+    "matchup": "NCAAB - UNI @ SIU - 6:00pm CT",
+    "start_ct": "18:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_MAX",
+     "PIN_FLIPPED"
+    ],
+    "pin_tier": "Max",
+    "pin_status": "Flipped",
+    "sf_site_rec": {
+     "label": "CBB TOTALS",
+     "record": "22-11",
+     "units": "+18.9u",
+     "c": "green",
+     "tier": "A"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "BING@NIA",
+    "market": "SPREAD",
+    "side": "NIA",
+    "line": -3.5,
+    "price": -106,
+    "bet": "NIA -3.5",
+    "matchup": "NCAAB - BING @ NIA - 4:30pm CT",
+    "start_ct": "16:30 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB SPREAD",
+     "record": "10-3",
+     "units": "+11.4u",
+     "c": "green",
+     "tier": "B"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NCAAB",
+    "game": "BING@NIA",
+    "market": "ML",
+    "side": "NIA",
+    "line": null,
+    "price": -155,
+    "bet": "NIA ML",
+    "matchup": "NCAAB - BING @ NIA - 4:30pm CT",
+    "start_ct": "16:30 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "CBB ML",
+     "record": "49-24",
+     "units": "+30.4u",
+     "c": "green"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "game": "GS@TOR",
+    "market": "SPREAD",
+    "side": "GS",
+    "line": -2.5,
+    "price": -114,
+    "bet": "GS -2.5",
+    "matchup": "NBA - GS @ TOR - 5:00pm CT",
+    "start_ct": "17:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "NBA SPREAD",
+     "record": "35-34",
+     "units": "-3.2u",
+     "c": "red"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "game": "GS@TOR",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 225.5,
+    "price": -109,
+    "bet": "Over 225.5",
+    "matchup": "NBA - GS @ TOR - 5:00pm CT",
+    "start_ct": "17:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "NBA TOTALS",
+     "record": "16-23",
+     "units": "-21.1u",
+     "c": "red",
+     "tier": "F"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "game": "GS@TOR",
+    "market": "ML",
+    "side": "GS",
+    "line": null,
+    "price": -148,
+    "bet": "GS ML",
+    "matchup": "NBA - GS @ TOR - 5:00pm CT",
+    "start_ct": "17:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Flipped",
+    "sf_site_rec": {
+     "label": "NBA ML",
+     "record": "106-48",
+     "units": "+66.2u",
+     "c": "green",
+     "tier": "S"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "game": "HOU@MEM",
+    "market": "SPREAD",
+    "side": "HOU",
+    "line": -5,
+    "price": -110,
+    "bet": "HOU -5",
+    "matchup": "NBA - HOU @ MEM - 6:00pm CT",
+    "start_ct": "18:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "NBA SPREAD",
+     "record": "35-34",
+     "units": "-3.2u",
+     "c": "red"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "game": "HOU@MEM",
+    "market": "ML",
+    "side": "HOU",
+    "line": null,
+    "price": -211,
+    "bet": "HOU ML",
+    "matchup": "NBA - HOU @ MEM - 6:00pm CT",
+    "start_ct": "18:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "NBA ML",
+     "record": "106-48",
+     "units": "+66.2u",
+     "c": "green",
+     "tier": "S"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "game": "CHI@SA",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 223.5,
+    "price": -107,
+    "bet": "Under 223.5",
+    "matchup": "NBA - CHI @ SA - 6:00pm CT",
+    "start_ct": "18:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "NBA TOTALS",
+     "record": "16-23",
+     "units": "-21.1u",
+     "c": "red",
+     "tier": "F"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "game": "PHX@MIL",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 226.5,
+    "price": -109,
+    "bet": "Under 226.5",
+    "matchup": "NBA - PHX @ MIL - 6:00pm CT",
+    "start_ct": "18:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "sf_site_rec": {
+     "label": "NBA TOTALS",
+     "record": "16-23",
+     "units": "-21.1u",
+     "c": "red",
+     "tier": "F"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NBA",
+    "game": "LAC@MIA",
+    "market": "TOTAL",
+    "side": "Over",
+    "line": 230.5,
+    "price": -110,
+    "bet": "Over 230.5",
+    "matchup": "NBA - LAC @ MIA - 6:00pm CT",
+    "start_ct": "18:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Flipped",
+    "sf_site_rec": {
+     "label": "NBA TOTALS",
+     "record": "16-23",
+     "units": "-21.1u",
+     "c": "red",
+     "tier": "F"
+    }
+   },
+   {
+    "date": "2026-12-18",
+    "sport": "NHL",
+    "game": "DET@PHI",
+    "market": "ML",
+    "side": "DET",
+    "line": null,
+    "price": 127,
+    "bet": "DET ML",
+    "matchup": "NHL - DET @ PHI - 5:00pm CT",
+    "start_ct": "17:00 CT",
+    "first_seen": "16:07",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Flipped",
+    "sf_site_rec": {
+     "label": "NHL ML",
+     "record": "90-67",
+     "units": "+14.5u",
+     "c": "green"
+    }
+   }
+  ]
+ }
+}
