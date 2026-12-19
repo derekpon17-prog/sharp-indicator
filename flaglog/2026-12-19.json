@@ -16,7 +16,7 @@
    "maxVsUsual": 2.5,
    "maxDollars": 12420,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 8
   },
   "Appalachian State Mountaineers at Louisiana Tech Bulldogs|TOTAL|Under 130.5": {
    "sport": "CBB",
@@ -67,7 +67,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 12190,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 8
   },
   "Texas Tech at Miami (FL)|ML|Miami (FL)": {
    "sport": "CFB",
@@ -83,7 +83,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 5642,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Magic at Hawks|ML|Hawks": {
    "sport": "NBA",
@@ -99,7 +99,7 @@
    "maxVsUsual": 0.1,
    "maxDollars": 2210,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Lakers at Nuggets|ML|Lakers": {
    "sport": "NBA",
@@ -115,7 +115,7 @@
    "maxVsUsual": 0.1,
    "maxDollars": 1930,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Tampa Bay Lightning at Toronto Maple Leafs|ML|Tampa Bay Lightning": {
    "sport": "NHL",
@@ -133,7 +133,7 @@
    "maxVsUsual": 2.9,
    "maxDollars": 2094,
    "opposedSeen": false,
-   "snapshots": 9
+   "snapshots": 12
   },
   "Boise State at Texas|TOTAL|Under 49.5": {
    "sport": "CFB",
@@ -165,7 +165,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 5000,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Iowa at Tennessee|SPREAD|Tennessee -3.5": {
    "sport": "CFB",
@@ -198,7 +198,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 3000,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Magic at Hawks|TOTAL|Under 217.5": {
    "sport": "NBA",
@@ -214,7 +214,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 2999,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Dolphins at Packers|SPREAD|Dolphins +14.5": {
    "sport": "NFL",
@@ -231,7 +231,7 @@
    "maxVsUsual": 5.8,
    "maxDollars": 36545,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Trail Blazers at Hornets|SPREAD|Hornets +4.5": {
    "sport": "NBA",
@@ -248,7 +248,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1568,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Lakers at Nuggets|SPREAD|Lakers +5.5": {
    "sport": "NBA",
@@ -265,7 +265,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 1530,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Appalachian State Mountaineers at Louisiana Tech Bulldogs|SPREAD|Louisiana Tech Bulldogs -3.5": {
    "sport": "CBB",
@@ -298,7 +298,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 1012,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Boston Bruins at New Jersey Devils|ML|New Jersey Devils": {
    "sport": "NHL",
@@ -314,6 +314,153 @@
    "maxVsUsual": 1.3,
    "maxDollars": 4692,
    "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Seahawks at Eagles|TOTAL|Over": {
+   "sport": "NFL",
+   "matchup": "Seahawks at Eagles",
+   "market": "TOTAL",
+   "pick": "Over",
+   "kickoffEt": "Sat, Dec 19, 5:02 PM",
+   "firstSeenAt": "2026-12-19T23:17:13.154Z",
+   "firstPrice": null,
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.4,
+   "maxDollars": 17425,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Texas Tech at Miami (FL)|SPREAD|Texas Tech +7.5": {
+   "sport": "CFB",
+   "matchup": "Texas Tech at Miami (FL)",
+   "market": "SPREAD",
+   "pick": "Texas Tech +7.5",
+   "kickoffEt": "Sat, Dec 19, 7:30 PM",
+   "firstSeenAt": "2026-12-19T23:17:13.154Z",
+   "firstPrice": "+109",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 4.9,
+   "maxDollars": 5574,
+   "opposedSeen": false,
+   "snapshots": 3
+  },
+  "St. Louis Blues at Washington Capitals|ML|Washington Capitals": {
+   "sport": "NHL",
+   "matchup": "St. Louis Blues at Washington Capitals",
+   "market": "ML",
+   "pick": "Washington Capitals",
+   "kickoffEt": "Sat, Dec 19, 7:10 PM",
+   "firstSeenAt": "2026-12-19T23:17:13.154Z",
+   "firstPrice": "-170",
+   "tags": [
+    "STRONG_VS_STRONG",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.4,
+   "maxDollars": 8310,
+   "opposedSeen": true,
+   "snapshots": 3
+  },
+  "St. Louis Blues at Washington Capitals|ML|St. Louis Blues": {
+   "sport": "NHL",
+   "matchup": "St. Louis Blues at Washington Capitals",
+   "market": "ML",
+   "pick": "St. Louis Blues",
+   "kickoffEt": "Sat, Dec 19, 7:10 PM",
+   "firstSeenAt": "2026-12-19T23:17:13.154Z",
+   "firstPrice": "+170",
+   "tags": [
+    "STRONG_VS_STRONG"
+   ],
+   "maxVsUsual": 0.9,
+   "maxDollars": 2000,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Bears at Bills|SPREAD|Bears +3.5": {
+   "sport": "NFL",
+   "matchup": "Bears at Bills",
+   "market": "SPREAD",
+   "pick": "Bears +3.5",
+   "kickoffEt": "Sat, Dec 19, 8:20 PM",
+   "firstSeenAt": "2026-12-19T23:17:13.154Z",
+   "firstPrice": "-104",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.8,
+   "maxDollars": 9549,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Trail Blazers at Hornets|ML|Trail Blazers": {
+   "sport": "NBA",
+   "matchup": "Trail Blazers at Hornets",
+   "market": "ML",
+   "pick": "Trail Blazers",
+   "kickoffEt": "Sat, Dec 19, 6:10 PM",
+   "firstSeenAt": "2026-12-19T23:17:13.154Z",
+   "firstPrice": "-144",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.5,
+   "maxDollars": 10797,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Seahawks at Eagles|SPREAD|Eagles +13.5": {
+   "sport": "NFL",
+   "matchup": "Seahawks at Eagles",
+   "market": "SPREAD",
+   "pick": "Eagles +13.5",
+   "kickoffEt": "Sat, Dec 19, 5:02 PM",
+   "firstSeenAt": "2026-12-19T23:17:13.154Z",
+   "firstPrice": "-122",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.4,
+   "maxDollars": 24996,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Cowboys at Rams|SPREAD|Cowboys +3.5": {
+   "sport": "NFL",
+   "matchup": "Cowboys at Rams",
+   "market": "SPREAD",
+   "pick": "Cowboys +3.5",
+   "kickoffEt": "Sun, Dec 20, 4:25 PM",
+   "firstSeenAt": "2026-12-19T23:17:13.154Z",
+   "firstPrice": "-100",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 20403,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Seahawks at Eagles|ML|Eagles": {
+   "sport": "NFL",
+   "matchup": "Seahawks at Eagles",
+   "market": "ML",
+   "pick": "Eagles",
+   "kickoffEt": "Sat, Dec 19, 5:02 PM",
+   "firstSeenAt": "2026-12-19T23:17:13.154Z",
+   "firstPrice": "+525",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 200287,
+   "opposedSeen": false,
    "snapshots": 1
   }
  }
