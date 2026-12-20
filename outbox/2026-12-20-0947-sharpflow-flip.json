@@ -1,0 +1,255 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow flip** - 2 posted PLAYs lost the tier",
+ "boards": [
+  {
+   "design": "sharpflow2",
+   "brand": "SHARP FLOW FLIP",
+   "title": "Posted PLAY flipped",
+   "subtitle": "Money came in against a posted PLAY - the record still counts it as a PLAY at the posted price. Cash out is your call",
+   "sections": [
+    {
+     "heading": "CFB - 10:00AM CT",
+     "picks": [
+      {
+       "eyebrow": "Appalachian State at Middle Tennessee",
+       "time": "10:00am CT",
+       "tag": {
+        "t": "FLIPPED: was PLAY, now WATCH",
+        "c": "red"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "FLIPPED to WATCH - Middle Tennessee +6.5",
+       "price": null,
+       "for": {
+        "team": "MIDDLE TENNESSEE",
+        "rows": [
+         {
+          "team": "Middle Tennessee",
+          "wallet": "A #858392",
+          "wid": "858392",
+          "market": "SPREAD +6.5 -104",
+          "mk": "SPREAD",
+          "record": "41-24",
+          "roi": 10.7,
+          "dollars": 3139,
+          "note": "0.7x usual, L10 3-7",
+          "recs": [
+           {
+            "label": "CFB - ALL BETS",
+            "value": "62-40 (+12% ROI)"
+           },
+           {
+            "label": "CFB SPREADS - ALL BETS",
+            "value": "41-24 (+11% ROI) | last 30 days 12-10 (+1%)"
+           },
+           {
+            "label": "AT THIS SIZE (0.5x)",
+            "value": "21-13 (62%, 34 bets)"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN CFB",
+            "value": "11-9 (20 bets) | last 30 days 7-4 (11)",
+            "tag": {
+             "t": "not a press tonight (0.7x)",
+             "c": "grey"
+            }
+           }
+          ],
+          "status": {
+           "t": "COLD",
+           "c": "red"
+          },
+          "same": null,
+          "recLabel": "CFB SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "MIDDLE TENNESSEE",
+         "dollars": 3139,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "POSTED PLAY Middle Tennessee +6.5 -104 - cash out is your call - kickoff in 24h 12m"
+      }
+     ]
+    },
+    {
+     "heading": "NFL - 12:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Dolphins at Packers",
+       "time": "12:00pm CT",
+       "tag": {
+        "t": "FLIPPED: was PLAY, now LEAN",
+        "c": "red"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "FLIPPED to LEAN - Dolphins +14.5",
+       "price": "-113",
+       "for": {
+        "team": "DOLPHINS",
+        "rows": [
+         {
+          "team": "Dolphins",
+          "wallet": "ic4cream #bc44b0",
+          "wid": "bc44b0",
+          "market": "SPREAD +14.5 -113",
+          "mk": "SPREAD",
+          "record": "21-14",
+          "roi": 47,
+          "dollars": 36545,
+          "note": "5.8x usual, L10 6-4",
+          "recs": [
+           {
+            "label": "NFL - ALL BETS",
+            "value": "37-27 (+22% ROI)"
+           },
+           {
+            "label": "NFL SPREADS - ALL BETS",
+            "value": "21-14 (+47% ROI) | last 30 days 10-9 (+56%)"
+           },
+           {
+            "label": "AT THIS SIZE (1.5x+)",
+            "value": "8-3 (73%, 11 bets)"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN NFL",
+            "value": "8-3 (11 bets) | last 30 days 4-0 (4)",
+            "tag": {
+             "t": "PRESSING TONIGHT 5.8x",
+             "c": "orange"
+            }
+           }
+          ],
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NFL SPREAD · all-time record"
+         },
+         {
+          "team": "Dolphins",
+          "wallet": "kjuicy #b839b3",
+          "wid": "b839b3",
+          "market": "SPREAD +13.5 -104",
+          "mk": "SPREAD",
+          "record": "28-23",
+          "roi": 2.9,
+          "dollars": 1224,
+          "note": "1.5x usual, L10 6-4",
+          "recs": [
+           {
+            "label": "NFL - ALL BETS",
+            "value": "41-29 (+9% ROI)"
+           },
+           {
+            "label": "NFL SPREADS - ALL BETS",
+            "value": "28-23 (+3% ROI) | last 30 days 6-7 (-4%)"
+           },
+           {
+            "label": "AT THIS SIZE (1.5x+)",
+            "value": "size record unknown"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN NFL",
+            "value": "3-5 (8 bets, thin) | last 30 days 1-1 (2)",
+            "tag": {
+             "t": "PRESSING TONIGHT 1.5x",
+             "c": "orange"
+            }
+           }
+          ],
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "same": null,
+          "recLabel": "NFL SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "PACKERS",
+        "rows": [
+         {
+          "team": "Packers",
+          "wallet": "0x35860868db1705d7bf1523c9f17a59ff027ce881 #7ce881",
+          "wid": "7ce881",
+          "market": "ML -733",
+          "mk": "ML",
+          "record": "2-0",
+          "roi": 30.2,
+          "dollars": 6364,
+          "note": "1.7x usual, only 2 bets here",
+          "recs": [
+           {
+            "label": "NFL - ALL BETS",
+            "value": "5-2 (+24% ROI)"
+           },
+           {
+            "label": "NFL MONEYLINES - ALL BETS",
+            "value": "2-0 (+30% ROI) | last 30 days 2-0 (+30%)"
+           },
+           {
+            "label": "AT THIS SIZE (1.5x+)",
+            "value": "size record unknown"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN NFL",
+            "value": "1-0 (1 bets, thin) | last 30 days 1-0 (1)",
+            "tag": {
+             "t": "PRESSING TONIGHT 1.7x",
+             "c": "orange"
+            }
+           }
+          ],
+          "status": {
+           "t": "THIN - 2 bets here",
+           "c": "grey"
+          },
+          "same": null,
+          "recLabel": "NFL ML · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "DOLPHINS",
+         "dollars": 36545,
+         "pct": 85,
+         "c": "green"
+        },
+        {
+         "team": "PACKERS",
+         "dollars": 6364,
+         "pct": 15,
+         "c": "grey"
+        }
+       ],
+       "confidence": 8,
+       "callout": {
+        "plain": "21-14 (+47%) wallet on Dolphins. ",
+        "highlight": "$6.4K from one profitable wallet against."
+       },
+       "footerLabel": "POSTED PLAY Dolphins +14.5 -113 - cash out is your call - kickoff in 2h 12m"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
