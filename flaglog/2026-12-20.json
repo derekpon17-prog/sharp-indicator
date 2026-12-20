@@ -17,7 +17,7 @@
    "maxVsUsual": 5.8,
    "maxDollars": 36545,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 6
   },
   "Dolphins at Packers|TOTAL|Over 44.5": {
    "sport": "NFL",
@@ -33,7 +33,7 @@
    "maxVsUsual": 0.7,
    "maxDollars": 10048,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Colts at Titans|SPREAD|Titans -2.5": {
    "sport": "NFL",
@@ -49,7 +49,7 @@
    "maxVsUsual": 0.2,
    "maxDollars": 1379,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Seattle Kraken at Colorado Avalanche|ML|Colorado Avalanche": {
    "sport": "NHL",
@@ -66,7 +66,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 1012,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "UC Irvine Anteaters at Hawaii Rainbow Warriors|ML|UC Irvine Anteaters": {
    "sport": "CBB",
@@ -82,7 +82,7 @@
    "maxVsUsual": 3.2,
    "maxDollars": 1085,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Siena Saints at Colgate Raiders|TOTAL|Under 154.5": {
    "sport": "CBB",
@@ -98,7 +98,7 @@
    "maxVsUsual": 2.6,
    "maxDollars": 1360,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "UC Riverside Highlanders at UCLA Bruins|ML|UCLA Bruins": {
    "sport": "CBB",
@@ -114,7 +114,7 @@
    "maxVsUsual": 2.3,
    "maxDollars": 1952,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Patriots at Chiefs|SPREAD|Chiefs -9.5": {
    "sport": "NFL",
@@ -130,7 +130,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 5000,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Cowboys at Rams|SPREAD|Cowboys +3.5": {
    "sport": "NFL",
@@ -146,7 +146,7 @@
    "maxVsUsual": 2,
    "maxDollars": 30900,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Dolphins at Packers|ML|Packers": {
    "sport": "NFL",
@@ -157,12 +157,14 @@
    "firstSeenAt": "2026-12-20T15:47:01.531Z",
    "firstPrice": "-733",
    "tags": [
-    "SIZED_15X"
+    "SIZED_15X",
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
    ],
-   "maxVsUsual": 1.7,
-   "maxDollars": 6364,
+   "maxVsUsual": 4,
+   "maxDollars": 129390,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 4
   },
   "Falcons at Commanders|ML|Commanders": {
    "sport": "NFL",
@@ -178,7 +180,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 6339,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Browns at Giants|SPREAD|Browns +3.5": {
    "sport": "NFL",
@@ -194,7 +196,7 @@
    "maxVsUsual": 1.5,
    "maxDollars": 1218,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Thunder at Hawks|TOTAL|Over 224.5": {
    "sport": "NBA",
@@ -210,7 +212,72 @@
    "maxVsUsual": 1.2,
    "maxDollars": 2999,
    "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Ravens at Steelers|ML|Steelers": {
+   "sport": "NFL",
+   "matchup": "Ravens at Steelers",
+   "market": "ML",
+   "pick": "Steelers",
+   "kickoffEt": "Sun, Dec 20, 1:00 PM",
+   "firstSeenAt": "2026-12-20T16:59:30.571Z",
+   "firstPrice": "-138",
+   "tags": [
+    "STRONG_VS_OTHER"
+   ],
+   "maxVsUsual": 0.9,
+   "maxDollars": 28995,
+   "opposedSeen": true,
    "snapshots": 1
+  },
+  "Saints at Buccaneers|ML|Buccaneers": {
+   "sport": "NFL",
+   "matchup": "Saints at Buccaneers",
+   "market": "ML",
+   "pick": "Buccaneers",
+   "kickoffEt": "Sun, Dec 20, 1:00 PM",
+   "firstSeenAt": "2026-12-20T16:59:30.571Z",
+   "firstPrice": "-270",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.7,
+   "maxDollars": 24330,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Bengals at Panthers|TOTAL|Over 54.5": {
+   "sport": "NFL",
+   "matchup": "Bengals at Panthers",
+   "market": "TOTAL",
+   "pick": "Over 54.5",
+   "kickoffEt": "Sun, Dec 20, 1:00 PM",
+   "firstSeenAt": "2026-12-20T16:59:30.571Z",
+   "firstPrice": "-131",
+   "tags": [
+    "STRONG_VS_WEAK"
+   ],
+   "maxVsUsual": 0.3,
+   "maxDollars": 5668,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Philadelphia Flyers at Boston Bruins|ML|Philadelphia Flyers": {
+   "sport": "NHL",
+   "matchup": "Philadelphia Flyers at Boston Bruins",
+   "market": "ML",
+   "pick": "Philadelphia Flyers",
+   "kickoffEt": "Sun, Dec 20, 1:10 PM",
+   "firstSeenAt": "2026-12-20T16:59:30.571Z",
+   "firstPrice": "-100",
+   "tags": [
+    "STRONG_VS_WEAK",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.7,
+   "maxDollars": 1000,
+   "opposedSeen": true,
+   "snapshots": 2
   }
  }
 }
