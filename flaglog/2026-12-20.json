@@ -66,7 +66,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 1012,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 8
   },
   "UC Irvine Anteaters at Hawaii Rainbow Warriors|ML|UC Irvine Anteaters": {
    "sport": "CBB",
@@ -82,7 +82,7 @@
    "maxVsUsual": 3.2,
    "maxDollars": 1085,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Siena Saints at Colgate Raiders|TOTAL|Under 154.5": {
    "sport": "CBB",
@@ -114,7 +114,7 @@
    "maxVsUsual": 2.3,
    "maxDollars": 1952,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Patriots at Chiefs|SPREAD|Chiefs -9.5": {
    "sport": "NFL",
@@ -130,7 +130,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 5000,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Cowboys at Rams|SPREAD|Cowboys +3.5": {
    "sport": "NFL",
@@ -381,7 +381,7 @@
    "maxVsUsual": 2.8,
    "maxDollars": 1859,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Bengals at Panthers|SPREAD|Panthers +3.5": {
    "sport": "NFL",
@@ -396,6 +396,203 @@
    ],
    "maxVsUsual": 1.2,
    "maxDollars": 3400,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Jazz at Cavaliers|TOTAL|Under 238.5": {
+   "sport": "NBA",
+   "matchup": "Jazz at Cavaliers",
+   "market": "TOTAL",
+   "pick": "Under 238.5",
+   "kickoffEt": "Sun, Dec 20, 6:10 PM",
+   "firstSeenAt": "2026-12-20T23:18:10.195Z",
+   "firstPrice": "-104",
+   "tags": [
+    "STRONG_VS_WEAK",
+    "SIZED_15X",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.5,
+   "maxDollars": 36278,
+   "opposedSeen": true,
+   "snapshots": 8
+  },
+  "Rockets at Raptors|ML|Raptors": {
+   "sport": "NBA",
+   "matchup": "Rockets at Raptors",
+   "market": "ML",
+   "pick": "Raptors",
+   "kickoffEt": "Sun, Dec 20, 3:42 PM",
+   "firstSeenAt": "2026-12-20T23:18:10.195Z",
+   "firstPrice": "+317",
+   "tags": [
+    "STRONG_VS_OTHER"
+   ],
+   "maxVsUsual": 0.2,
+   "maxDollars": 15202,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Tampa Bay Lightning at Detroit Red Wings|ML|Tampa Bay Lightning": {
+   "sport": "NHL",
+   "matchup": "Tampa Bay Lightning at Detroit Red Wings",
+   "market": "ML",
+   "pick": "Tampa Bay Lightning",
+   "kickoffEt": "Sun, Dec 20, 5:08 PM",
+   "firstSeenAt": "2026-12-20T23:18:10.195Z",
+   "firstPrice": "-104",
+   "tags": [
+    "STRONG_VS_WEAK",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.8,
+   "maxDollars": 14046,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Dallas Stars at Winnipeg Jets|ML|Dallas Stars": {
+   "sport": "NHL",
+   "matchup": "Dallas Stars at Winnipeg Jets",
+   "market": "ML",
+   "pick": "Dallas Stars",
+   "kickoffEt": "Sun, Dec 20, 5:11 PM",
+   "firstSeenAt": "2026-12-20T23:18:10.195Z",
+   "firstPrice": "-108",
+   "tags": [
+    "STRONG_VS_WEAK",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 10239,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Cowboys at Rams|SPREAD|Cowboys": {
+   "sport": "NFL",
+   "matchup": "Cowboys at Rams",
+   "market": "SPREAD",
+   "pick": "Cowboys",
+   "kickoffEt": "Sun, Dec 20, 4:25 PM",
+   "firstSeenAt": "2026-12-20T23:18:10.195Z",
+   "firstPrice": "-245",
+   "tags": [
+    "STRONG_VS_WEAK",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.9,
+   "maxDollars": 45423,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Portland State Vikings at Oregon Ducks|ML|Oregon Ducks": {
+   "sport": "CBB",
+   "matchup": "Portland State Vikings at Oregon Ducks",
+   "market": "ML",
+   "pick": "Oregon Ducks",
+   "kickoffEt": "Sun, Dec 20, 4:32 PM",
+   "firstSeenAt": "2026-12-20T23:18:10.195Z",
+   "firstPrice": "-733",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 6.4,
+   "maxDollars": 3360,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Kings at Heat|ML|Heat": {
+   "sport": "NBA",
+   "matchup": "Kings at Heat",
+   "market": "ML",
+   "pick": "Heat",
+   "kickoffEt": "Sun, Dec 20, 6:10 PM",
+   "firstSeenAt": "2026-12-20T23:18:10.195Z",
+   "firstPrice": "-669",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 3.9,
+   "maxDollars": 4350,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Jazz at Cavaliers|TOTAL|Over 237.5": {
+   "sport": "NBA",
+   "matchup": "Jazz at Cavaliers",
+   "market": "TOTAL",
+   "pick": "Over 237.5",
+   "kickoffEt": "Sun, Dec 20, 6:10 PM",
+   "firstSeenAt": "2026-12-20T23:18:10.195Z",
+   "firstPrice": "+108",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.8,
+   "maxDollars": 2851,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Tampa Bay Lightning at Detroit Red Wings|ML|Detroit Red Wings": {
+   "sport": "NHL",
+   "matchup": "Tampa Bay Lightning at Detroit Red Wings",
+   "market": "ML",
+   "pick": "Detroit Red Wings",
+   "kickoffEt": "Sun, Dec 20, 5:08 PM",
+   "firstSeenAt": "2026-12-20T23:18:10.195Z",
+   "firstPrice": "-104",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.5,
+   "maxDollars": 7822,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Broncos at Raiders|ML|Broncos": {
+   "sport": "NFL",
+   "matchup": "Broncos at Raiders",
+   "market": "ML",
+   "pick": "Broncos",
+   "kickoffEt": "Sun, Dec 20, 4:25 PM",
+   "firstSeenAt": "2026-12-20T23:18:10.195Z",
+   "firstPrice": "-300",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.9,
+   "maxDollars": 7072,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Rockets at Raptors|ML|Rockets": {
+   "sport": "NBA",
+   "matchup": "Rockets at Raptors",
+   "market": "ML",
+   "pick": "Rockets",
+   "kickoffEt": "Sun, Dec 20, 3:42 PM",
+   "firstSeenAt": "2026-12-20T23:18:10.195Z",
+   "firstPrice": "-317",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 76946,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Los Angeles Kings at Buffalo Sabres|ML|Los Angeles Kings": {
+   "sport": "NHL",
+   "matchup": "Los Angeles Kings at Buffalo Sabres",
+   "market": "ML",
+   "pick": "Los Angeles Kings",
+   "kickoffEt": "Sun, Dec 20, 6:10 PM",
+   "firstSeenAt": "2026-12-20T23:18:10.195Z",
+   "firstPrice": "+139",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 6510,
    "opposedSeen": false,
    "snapshots": 1
   }
