@@ -17,7 +17,7 @@
    "maxVsUsual": 5.8,
    "maxDollars": 36545,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 9
   },
   "Dolphins at Packers|TOTAL|Over 44.5": {
    "sport": "NFL",
@@ -33,7 +33,7 @@
    "maxVsUsual": 0.7,
    "maxDollars": 10048,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Colts at Titans|SPREAD|Titans -2.5": {
    "sport": "NFL",
@@ -49,7 +49,7 @@
    "maxVsUsual": 0.2,
    "maxDollars": 1379,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Seattle Kraken at Colorado Avalanche|ML|Colorado Avalanche": {
    "sport": "NHL",
@@ -66,7 +66,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 1012,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 6
   },
   "UC Irvine Anteaters at Hawaii Rainbow Warriors|ML|UC Irvine Anteaters": {
    "sport": "CBB",
@@ -82,7 +82,7 @@
    "maxVsUsual": 3.2,
    "maxDollars": 1085,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Siena Saints at Colgate Raiders|TOTAL|Under 154.5": {
    "sport": "CBB",
@@ -114,7 +114,7 @@
    "maxVsUsual": 2.3,
    "maxDollars": 1952,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Patriots at Chiefs|SPREAD|Chiefs -9.5": {
    "sport": "NFL",
@@ -130,7 +130,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 5000,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Cowboys at Rams|SPREAD|Cowboys +3.5": {
    "sport": "NFL",
@@ -146,7 +146,7 @@
    "maxVsUsual": 2,
    "maxDollars": 30900,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Dolphins at Packers|ML|Packers": {
    "sport": "NFL",
@@ -164,7 +164,7 @@
    "maxVsUsual": 4,
    "maxDollars": 129390,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 7
   },
   "Falcons at Commanders|ML|Commanders": {
    "sport": "NFL",
@@ -180,7 +180,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 6339,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Browns at Giants|SPREAD|Browns +3.5": {
    "sport": "NFL",
@@ -196,7 +196,7 @@
    "maxVsUsual": 1.5,
    "maxDollars": 1218,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Thunder at Hawks|TOTAL|Over 224.5": {
    "sport": "NBA",
@@ -223,12 +223,13 @@
    "firstSeenAt": "2026-12-20T16:59:30.571Z",
    "firstPrice": "-138",
    "tags": [
-    "STRONG_VS_OTHER"
+    "STRONG_VS_OTHER",
+    "STRONG_VS_STRONG"
    ],
    "maxVsUsual": 0.9,
    "maxDollars": 28995,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Saints at Buccaneers|ML|Buccaneers": {
    "sport": "NFL",
@@ -244,7 +245,7 @@
    "maxVsUsual": 0.7,
    "maxDollars": 24330,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Bengals at Panthers|TOTAL|Over 54.5": {
    "sport": "NFL",
@@ -255,12 +256,14 @@
    "firstSeenAt": "2026-12-20T16:59:30.571Z",
    "firstPrice": "-131",
    "tags": [
-    "STRONG_VS_WEAK"
+    "STRONG_VS_WEAK",
+    "STRONG_VS_STRONG",
+    "SIZED_UP"
    ],
-   "maxVsUsual": 0.3,
-   "maxDollars": 5668,
+   "maxVsUsual": 1.3,
+   "maxDollars": 7168,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 3
   },
   "Philadelphia Flyers at Boston Bruins|ML|Philadelphia Flyers": {
    "sport": "NHL",
@@ -272,12 +275,129 @@
    "firstPrice": "-100",
    "tags": [
     "STRONG_VS_WEAK",
-    "SIZED_15X"
+    "SIZED_15X",
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
    ],
-   "maxVsUsual": 1.7,
-   "maxDollars": 1000,
+   "maxVsUsual": 2.7,
+   "maxDollars": 1590,
+   "opposedSeen": true,
+   "snapshots": 4
+  },
+  "Jaguars at Texans|TOTAL|Over": {
+   "sport": "NFL",
+   "matchup": "Jaguars at Texans",
+   "market": "TOTAL",
+   "pick": "Over",
+   "kickoffEt": "Sun, Dec 20, 1:02 PM",
+   "firstSeenAt": "2026-12-20T18:54:59.681Z",
+   "firstPrice": null,
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 4.4,
+   "maxDollars": 146438,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Ravens at Steelers|ML|Ravens": {
+   "sport": "NFL",
+   "matchup": "Ravens at Steelers",
+   "market": "ML",
+   "pick": "Ravens",
+   "kickoffEt": "Sun, Dec 20, 1:02 PM",
+   "firstSeenAt": "2026-12-20T18:54:59.681Z",
+   "firstPrice": "+133",
+   "tags": [
+    "STRONG_VS_STRONG",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 7.3,
+   "maxDollars": 99461,
    "opposedSeen": true,
    "snapshots": 2
+  },
+  "Bengals at Panthers|TOTAL|Under 56.5": {
+   "sport": "NFL",
+   "matchup": "Bengals at Panthers",
+   "market": "TOTAL",
+   "pick": "Under 56.5",
+   "kickoffEt": "Sun, Dec 20, 1:02 PM",
+   "firstSeenAt": "2026-12-20T18:54:59.681Z",
+   "firstPrice": null,
+   "tags": [
+    "STRONG_VS_STRONG",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.3,
+   "maxDollars": 77334,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Colts at Titans|TOTAL|Under": {
+   "sport": "NFL",
+   "matchup": "Colts at Titans",
+   "market": "TOTAL",
+   "pick": "Under",
+   "kickoffEt": "Sun, Dec 20, 1:02 PM",
+   "firstSeenAt": "2026-12-20T18:54:59.681Z",
+   "firstPrice": null,
+   "tags": [
+    "STRONG_VS_WEAK"
+   ],
+   "maxVsUsual": 0.3,
+   "maxDollars": 16184,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Browns at Giants|TOTAL|Under": {
+   "sport": "NFL",
+   "matchup": "Browns at Giants",
+   "market": "TOTAL",
+   "pick": "Under",
+   "kickoffEt": "Sun, Dec 20, 1:02 PM",
+   "firstSeenAt": "2026-12-20T18:54:59.681Z",
+   "firstPrice": null,
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0,
+   "maxDollars": 2314,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Warriors at Bucks|ML|Warriors": {
+   "sport": "NBA",
+   "matchup": "Warriors at Bucks",
+   "market": "ML",
+   "pick": "Warriors",
+   "kickoffEt": "Sun, Dec 20, 8:10 PM",
+   "firstSeenAt": "2026-12-20T18:54:59.681Z",
+   "firstPrice": "-163",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.8,
+   "maxDollars": 1859,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Bengals at Panthers|SPREAD|Panthers +3.5": {
+   "sport": "NFL",
+   "matchup": "Bengals at Panthers",
+   "market": "SPREAD",
+   "pick": "Panthers +3.5",
+   "kickoffEt": "Sun, Dec 20, 1:02 PM",
+   "firstSeenAt": "2026-12-20T18:54:59.681Z",
+   "firstPrice": "-213",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 3400,
+   "opposedSeen": false,
+   "snapshots": 1
   }
  }
 }
