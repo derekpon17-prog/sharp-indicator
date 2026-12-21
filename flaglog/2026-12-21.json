@@ -11,12 +11,13 @@
    "firstPrice": "+104",
    "tags": [
     "STRONG_VS_STRONG",
-    "SIZED_2X"
+    "SIZED_2X",
+    "SIZED_15X"
    ],
    "maxVsUsual": 2.7,
    "maxDollars": 31788,
    "opposedSeen": true,
-   "snapshots": 9
+   "snapshots": 13
   },
   "Patriots at Chiefs|SPREAD|Patriots": {
    "sport": "NFL",
@@ -27,12 +28,14 @@
    "firstSeenAt": "2026-12-21T15:44:54.625Z",
    "firstPrice": "-100",
    "tags": [
-    "STRONG_VS_STRONG"
+    "STRONG_VS_STRONG",
+    "SIZED_2X",
+    "SIZED_UP"
    ],
-   "maxVsUsual": 1.4,
-   "maxDollars": 30000,
+   "maxVsUsual": 2.1,
+   "maxDollars": 372363,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 6
   },
   "Appalachian State at Middle Tennessee|TOTAL|Under 50.5": {
    "sport": "CFB",
@@ -64,7 +67,7 @@
    "maxVsUsual": 2.3,
    "maxDollars": 1952,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Appalachian State Mountaineers at Grambling State Tigers|ML|Grambling State Tigers": {
    "sport": "CBB",
@@ -112,7 +115,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 3000,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "76ers at Hornets|ML|Hornets": {
    "sport": "NBA",
@@ -127,8 +130,8 @@
    ],
    "maxVsUsual": 1.2,
    "maxDollars": 2999,
-   "opposedSeen": false,
-   "snapshots": 3
+   "opposedSeen": true,
+   "snapshots": 4
   },
   "New Jersey Devils at New York Rangers|ML|New Jersey Devils": {
    "sport": "NHL",
@@ -144,7 +147,7 @@
    "maxVsUsual": 8.7,
    "maxDollars": 2572,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Washington Capitals at Toronto Maple Leafs|ML|Toronto Maple Leafs": {
    "sport": "NHL",
@@ -176,7 +179,7 @@
    "maxVsUsual": 1.6,
    "maxDollars": 1075,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Bucks at Spurs|SPREAD|Spurs -14.5": {
    "sport": "NBA",
@@ -208,7 +211,7 @@
    "maxVsUsual": 0.5,
    "maxDollars": 2193,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Milwaukee Panthers at Vanderbilt Commodores|SPREAD|Milwaukee Panthers +31.5": {
    "sport": "CBB",
@@ -222,10 +225,10 @@
     "STRONG_VS_OTHER",
     "SIZED_2X"
    ],
-   "maxVsUsual": 2.1,
-   "maxDollars": 1340,
+   "maxVsUsual": 7,
+   "maxDollars": 4423,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Bucks at Spurs|SPREAD|Spurs": {
    "sport": "NBA",
@@ -242,7 +245,7 @@
    "maxVsUsual": 3.1,
    "maxDollars": 2999,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "76ers at Hornets|SPREAD|76ers -1.5": {
    "sport": "NBA",
@@ -258,7 +261,7 @@
    "maxVsUsual": 2.3,
    "maxDollars": 13026,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Milwaukee Panthers at Vanderbilt Commodores|SPREAD|Vanderbilt Commodores -31.5": {
    "sport": "CBB",
@@ -271,10 +274,10 @@
    "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 2.3,
-   "maxDollars": 7710,
+   "maxVsUsual": 3.6,
+   "maxDollars": 12429,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "La Salle Explorers at BYU Cougars|ML|BYU Cougars": {
    "sport": "CBB",
@@ -290,7 +293,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 1781,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Western Michigan at Texas State|SPREAD|Western Michigan": {
    "sport": "CFB",
@@ -338,7 +341,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1005,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Western Michigan at Texas State|SPREAD|Texas State": {
    "sport": "CFB",
@@ -354,6 +357,73 @@
    "maxVsUsual": 1.2,
    "maxDollars": 6337,
    "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Patriots at Chiefs|TOTAL|Under 38.5": {
+   "sport": "NFL",
+   "matchup": "Patriots at Chiefs",
+   "market": "TOTAL",
+   "pick": "Under 38.5",
+   "kickoffEt": "Mon, Dec 21, 8:15 PM",
+   "firstSeenAt": "2026-12-21T23:17:16.156Z",
+   "firstPrice": "-144",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.4,
+   "maxDollars": 6663,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Trail Blazers at Nets|ML|Nets": {
+   "sport": "NBA",
+   "matchup": "Trail Blazers at Nets",
+   "market": "ML",
+   "pick": "Nets",
+   "kickoffEt": "Mon, Dec 21, 7:40 PM",
+   "firstSeenAt": "2026-12-21T23:17:16.156Z",
+   "firstPrice": "+300",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 1000,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Knicks at Cavaliers|ML|Knicks": {
+   "sport": "NBA",
+   "matchup": "Knicks at Cavaliers",
+   "market": "ML",
+   "pick": "Knicks",
+   "kickoffEt": "Mon, Dec 21, 7:10 PM",
+   "firstSeenAt": "2026-12-21T23:17:16.156Z",
+   "firstPrice": "+113",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 1000,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Kings at Magic|TOTAL|Over 216.5": {
+   "sport": "NBA",
+   "matchup": "Kings at Magic",
+   "market": "TOTAL",
+   "pick": "Over 216.5",
+   "kickoffEt": "Mon, Dec 21, 7:10 PM",
+   "firstSeenAt": "2026-12-21T23:17:16.156Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 3000,
+   "opposedSeen": false,
    "snapshots": 1
   }
  }
