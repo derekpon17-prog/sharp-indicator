@@ -1,0 +1,90 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow flip** - 1 posted PLAY lost the tier",
+ "boards": [
+  {
+   "design": "sharpflow2",
+   "brand": "SHARP FLOW FLIP",
+   "title": "Posted PLAY flipped",
+   "subtitle": "Money came in against a posted PLAY - the record still counts it as a PLAY at the posted price. Cash out is your call",
+   "sections": [
+    {
+     "heading": "NHL - 6:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Columbus Blue Jackets at Philadelphia Flyers",
+       "time": "6:10pm CT",
+       "tag": {
+        "t": "FLIPPED: was PLAY, now WATCH",
+        "c": "red"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "FLIPPED to WATCH - Philadelphia Flyers +1.5",
+       "price": null,
+       "for": {
+        "team": "PHILADELPHIA FLYERS",
+        "rows": [
+         {
+          "team": "Philadelphia Flyers",
+          "wallet": "C #3bdd7e",
+          "wid": "3bdd7e",
+          "market": "SPREAD +1.5 -233",
+          "mk": "SPREAD",
+          "record": "32-23",
+          "roi": 15.9,
+          "dollars": 2971,
+          "note": "0.5x usual, L10 5-5",
+          "recs": [
+           {
+            "label": "NHL - ALL BETS",
+            "value": "139-107 (+12% ROI)"
+           },
+           {
+            "label": "NHL SPREADS - ALL BETS",
+            "value": "32-23 (+16% ROI) | last 30 days 30-21 (+16%)"
+           },
+           {
+            "label": "AT THIS SIZE (0.5x)",
+            "value": "20-20 (50%, 40 bets) - needs 70% at this price, not a recommendation"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN NHL",
+            "value": "22-12 (34 bets) | last 30 days 7-2 (9)",
+            "tag": {
+             "t": "not a press tonight (0.5x)",
+             "c": "grey"
+            }
+           }
+          ],
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NHL SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "PHILADELPHIA FLYERS",
+         "dollars": 2971,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 3,
+       "callout": null,
+       "footerLabel": "POSTED PLAY Philadelphia Flyers +1.5 -233 - cash out is your call - kickoff in 52 min"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
