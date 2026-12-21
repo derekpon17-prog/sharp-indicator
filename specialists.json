@@ -1,6 +1,6 @@
 {
  "date": "2026-12-21",
- "scannedAt": "2026-12-21T15:38:39.426Z",
+ "scannedAt": "2026-12-21T18:39:11.514Z",
  "sports": {
   "NFL": [
    {
@@ -62,7 +62,17 @@
       "price": "-100",
       "dollars": 2968,
       "vsUsual": 1,
-      "vsUsualAll": 1.1
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "Patriots at Chiefs",
+      "market": "TOTAL",
+      "pick": "Under",
+      "line": null,
+      "price": null,
+      "dollars": 3190,
+      "vsUsual": 0.6,
+      "vsUsualAll": 1
      }
     ]
    },
@@ -90,6 +100,27 @@
   ],
   "NBA": [
    {
+    "id": "a0cff6",
+    "gap": 2.6,
+    "overall": "1183-1056",
+    "sport": "599-482",
+    "returnPct": 4.1,
+    "last10": "5-5",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Pacers at Lakers",
+      "market": "ML",
+      "pick": "Lakers",
+      "line": null,
+      "price": "-355",
+      "dollars": 725,
+      "vsUsual": 1,
+      "vsUsualAll": 0.2
+     }
+    ]
+   },
+   {
     "id": "51176e",
     "gap": 1.2,
     "overall": "305-255",
@@ -98,6 +129,16 @@
     "last10": "6-4",
     "bettingBig": false,
     "tonight": [
+     {
+      "matchup": "Bucks at Spurs",
+      "market": "SPREAD",
+      "pick": "Spurs -14.5",
+      "line": -14.5,
+      "price": "-108",
+      "dollars": 2999,
+      "vsUsual": 1.2,
+      "vsUsualAll": 2.4
+     },
      {
       "matchup": "76ers at Hornets",
       "market": "ML",
@@ -117,6 +158,27 @@
       "dollars": 3000,
       "vsUsual": 1.2,
       "vsUsualAll": 2.4
+     }
+    ]
+   },
+   {
+    "id": "e8357b",
+    "gap": -2.4,
+    "overall": "36-13",
+    "sport": "27-11",
+    "returnPct": 4.8,
+    "last10": "8-2",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Grizzlies at Pelicans",
+      "market": "ML",
+      "pick": "Grizzlies",
+      "line": null,
+      "price": "-167",
+      "dollars": 564,
+      "vsUsual": 0.8,
+      "vsUsualAll": 2.2
      }
     ]
    },
@@ -160,9 +222,103 @@
       "vsUsualAll": 0.2
      }
     ]
+   },
+   {
+    "id": "5713d9",
+    "gap": -6.7,
+    "overall": "12-6",
+    "sport": "6-4",
+    "returnPct": 17.3,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Trail Blazers at Nets",
+      "market": "ML",
+      "pick": "Nets",
+      "line": null,
+      "price": "+285",
+      "dollars": 970,
+      "vsUsual": 0.5,
+      "vsUsualAll": 0.1
+     }
+    ]
    }
   ],
   "NHL": [
+   {
+    "id": "7ef139",
+    "gap": 10.8,
+    "overall": "139-161",
+    "sport": "16-12",
+    "returnPct": 20.8,
+    "last10": "4-6",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Washington Capitals at Toronto Maple Leafs",
+      "market": "ML",
+      "pick": "Toronto Maple Leafs",
+      "line": null,
+      "price": "+138",
+      "dollars": 6299,
+      "vsUsual": 1.8,
+      "vsUsualAll": 0.5
+     }
+    ]
+   },
+   {
+    "id": "487b8b",
+    "gap": 2.7,
+    "overall": "804-689",
+    "sport": "52-40",
+    "returnPct": 9.5,
+    "last10": "6-4",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "New Jersey Devils at New York Rangers",
+      "market": "ML",
+      "pick": "New Jersey Devils",
+      "line": null,
+      "price": "-175",
+      "dollars": 2572,
+      "vsUsual": 8.7,
+      "vsUsualAll": 5.2
+     }
+    ]
+   },
+   {
+    "id": "36b57a",
+    "gap": 2.4,
+    "overall": "68-50",
+    "sport": "54-36",
+    "returnPct": 22.6,
+    "last10": "7-3",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "New Jersey Devils at New York Rangers",
+      "market": "ML",
+      "pick": "New York Rangers",
+      "line": null,
+      "price": "+179",
+      "dollars": 940,
+      "vsUsual": 1.6,
+      "vsUsualAll": 0.4
+     },
+     {
+      "matchup": "Toronto Maple Leafs at Detroit Red Wings",
+      "market": "ML",
+      "pick": "Detroit Red Wings",
+      "line": null,
+      "price": "-138",
+      "dollars": 936,
+      "vsUsual": 1.6,
+      "vsUsualAll": 0.4
+     }
+    ]
+   },
    {
     "id": "ab4b6e",
     "gap": 2,
@@ -178,9 +334,30 @@
       "pick": "Washington Capitals",
       "line": null,
       "price": "-138",
-      "dollars": 54355,
-      "vsUsual": 1.5,
-      "vsUsualAll": 1.6
+      "dollars": 60041,
+      "vsUsual": 1.7,
+      "vsUsualAll": 1.8
+     }
+    ]
+   },
+   {
+    "id": "3bdd7e",
+    "gap": 1.5,
+    "overall": "915-750",
+    "sport": "139-107",
+    "returnPct": 12.2,
+    "last10": "5-5",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "St. Louis Blues at Florida Panthers",
+      "market": "ML",
+      "pick": "Florida Panthers",
+      "line": null,
+      "price": "-178",
+      "dollars": 581,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.1
      }
     ]
    }
@@ -193,18 +370,8 @@
     "sport": "89-67",
     "returnPct": 15.2,
     "last10": "4-6",
-    "bettingBig": true,
+    "bettingBig": false,
     "tonight": [
-     {
-      "matchup": "Appalachian State at Middle Tennessee",
-      "market": "TOTAL",
-      "pick": "Under 50.5",
-      "line": 50.5,
-      "price": "+122",
-      "dollars": 4500,
-      "vsUsual": 4.5,
-      "vsUsualAll": 20
-     },
      {
       "matchup": "Western Michigan at Texas State",
       "market": "TOTAL",
@@ -213,49 +380,49 @@
       "price": "+117",
       "dollars": 591,
       "vsUsual": 0.6,
-      "vsUsualAll": 2.6
+      "vsUsualAll": 2.7
      }
     ]
    },
    {
-    "id": "aa738b",
-    "gap": 3.2,
-    "overall": "207-180",
-    "sport": "97-74",
-    "returnPct": 8.8,
+    "id": "ba8492",
+    "gap": 1.9,
+    "overall": "191-146",
+    "sport": "68-48",
+    "returnPct": 18.8,
     "last10": "6-4",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Appalachian State at Middle Tennessee",
+      "matchup": "Western Michigan at Texas State",
       "market": "SPREAD",
-      "pick": "Appalachian State -6.5",
-      "line": -6.5,
+      "pick": "Texas State -11.5",
+      "line": -11.5,
       "price": "-122",
-      "dollars": 550,
-      "vsUsual": 0.9,
-      "vsUsualAll": 0.2
+      "dollars": 923,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.1
      }
     ]
    },
    {
-    "id": "858392",
-    "gap": 1.2,
-    "overall": "112-76",
-    "sport": "62-40",
-    "returnPct": 12.1,
-    "last10": "3-7",
-    "bettingBig": false,
+    "id": "487b8b",
+    "gap": 1.7,
+    "overall": "804-689",
+    "sport": "95-76",
+    "returnPct": 3.4,
+    "last10": "6-4",
+    "bettingBig": true,
     "tonight": [
      {
-      "matchup": "Appalachian State at Middle Tennessee",
-      "market": "SPREAD",
-      "pick": "Middle Tennessee +6.5",
-      "line": 6.5,
-      "price": "-104",
-      "dollars": 3139,
-      "vsUsual": 0.7,
-      "vsUsualAll": 1
+      "matchup": "Illinois at North Carolina",
+      "market": "ML",
+      "pick": "North Carolina",
+      "line": null,
+      "price": "-170",
+      "dollars": 1075,
+      "vsUsual": 1.6,
+      "vsUsualAll": 2.2
      }
     ]
    }
@@ -294,8 +461,8 @@
    },
    {
     "id": "1d5a4f",
-    "gap": 21,
-    "overall": "23-16",
+    "gap": 19,
+    "overall": "25-16",
     "sport": "8-2",
     "returnPct": 72.9,
     "last10": "8-2",
@@ -351,7 +518,7 @@
       "price": "+163",
       "dollars": 1129,
       "vsUsual": 2.1,
-      "vsUsualAll": 5
+      "vsUsualAll": 5.1
      }
     ]
    }

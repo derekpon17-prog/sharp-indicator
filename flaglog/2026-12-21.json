@@ -16,7 +16,7 @@
    "maxVsUsual": 2.7,
    "maxDollars": 31788,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 6
   },
   "Patriots at Chiefs|SPREAD|Patriots": {
    "sport": "NFL",
@@ -32,7 +32,7 @@
    "maxVsUsual": 1.4,
    "maxDollars": 30000,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Appalachian State at Middle Tennessee|TOTAL|Under 50.5": {
    "sport": "CFB",
@@ -64,7 +64,7 @@
    "maxVsUsual": 2.3,
    "maxDollars": 1952,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Appalachian State Mountaineers at Grambling State Tigers|ML|Grambling State Tigers": {
    "sport": "CBB",
@@ -80,7 +80,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 1129,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Washington Capitals at Toronto Maple Leafs|ML|Washington Capitals": {
    "sport": "NHL",
@@ -93,10 +93,10 @@
    "tags": [
     "SIZED_15X"
    ],
-   "maxVsUsual": 1.5,
-   "maxDollars": 54355,
-   "opposedSeen": false,
-   "snapshots": 1
+   "maxVsUsual": 1.7,
+   "maxDollars": 60041,
+   "opposedSeen": true,
+   "snapshots": 2
   },
   "Suns at Timberwolves|SPREAD|Suns +9.5": {
    "sport": "NBA",
@@ -112,7 +112,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 3000,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "76ers at Hornets|ML|Hornets": {
    "sport": "NBA",
@@ -122,6 +122,70 @@
    "kickoffEt": "Mon, Dec 21, 7:10 PM",
    "firstSeenAt": "2026-12-21T15:44:54.626Z",
    "firstPrice": "+122",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 2999,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "New Jersey Devils at New York Rangers|ML|New Jersey Devils": {
+   "sport": "NHL",
+   "matchup": "New Jersey Devils at New York Rangers",
+   "market": "ML",
+   "pick": "New Jersey Devils",
+   "kickoffEt": "Tue, Dec 22, 7:07 PM",
+   "firstSeenAt": "2026-12-21T18:51:09.653Z",
+   "firstPrice": "-175",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 8.7,
+   "maxDollars": 2572,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Washington Capitals at Toronto Maple Leafs|ML|Toronto Maple Leafs": {
+   "sport": "NHL",
+   "matchup": "Washington Capitals at Toronto Maple Leafs",
+   "market": "ML",
+   "pick": "Toronto Maple Leafs",
+   "kickoffEt": "Mon, Dec 21, 2:10 PM",
+   "firstSeenAt": "2026-12-21T18:51:09.653Z",
+   "firstPrice": "+138",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.8,
+   "maxDollars": 6299,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Illinois at North Carolina|ML|North Carolina": {
+   "sport": "CFB",
+   "matchup": "Illinois at North Carolina",
+   "market": "ML",
+   "pick": "North Carolina",
+   "kickoffEt": "Sat, Dec 26, 3:30 PM",
+   "firstSeenAt": "2026-12-21T18:51:09.654Z",
+   "firstPrice": "-170",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.6,
+   "maxDollars": 1075,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Bucks at Spurs|SPREAD|Spurs -14.5": {
+   "sport": "NBA",
+   "matchup": "Bucks at Spurs",
+   "market": "SPREAD",
+   "pick": "Spurs -14.5",
+   "kickoffEt": "Mon, Dec 21, 8:10 PM",
+   "firstSeenAt": "2026-12-21T18:51:09.654Z",
+   "firstPrice": "-108",
    "tags": [
     "SIZED_UP"
    ],
