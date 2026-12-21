@@ -1,0 +1,93 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow2",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 3:45pm CT",
+   "sections": [
+    {
+     "heading": "NBA - 7:10PM CT",
+     "picks": [
+      {
+       "eyebrow": "Bucks at Spurs",
+       "time": "7:10pm CT",
+       "tag": {
+        "t": "EDGE - SPURS",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "PLAY - Spurs -14.5 -108",
+       "price": "-108",
+       "for": {
+        "team": "SPURS",
+        "rows": [
+         {
+          "team": "Spurs",
+          "wallet": "MAGATheeStallion #51176e",
+          "wid": "51176e",
+          "market": "SPREAD -14.5 -108",
+          "mk": "SPREAD",
+          "record": "29-19",
+          "roi": 17.7,
+          "dollars": 2999,
+          "note": "1.2x usual, L10 6-4",
+          "recs": [
+           {
+            "label": "NBA SPREADS - ALL BETS",
+            "value": "29-19 (+18% ROI) | last 30 days 5-3 (+21%)"
+           }
+          ],
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NBA SPREAD · all-time record"
+         },
+         {
+          "team": "Spurs",
+          "wallet": "mattmt1 #7b44b4",
+          "wid": "7b44b4",
+          "market": "SPREAD -9.5 -117",
+          "mk": "SPREAD",
+          "dollars": 2780,
+          "note": "3.1x usual, only 0 bets here",
+          "recs": null,
+          "status": {
+           "t": "THIN - 0 bets here",
+           "c": "grey"
+          },
+          "same": null,
+          "recLabel": "NBA SPREAD · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "SPURS",
+         "dollars": 5779,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "29-19 (+18%) wallet on Spurs. ",
+        "highlight": "Nothing against it."
+       },
+       "footerLabel": "PRESS 3.1x usual, nothing counted against - NEW $5.8K on Spurs - kickoff in 2h 52m"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
