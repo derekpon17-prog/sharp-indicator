@@ -15,7 +15,7 @@
    "maxVsUsual": 8.1,
    "maxDollars": 2572,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "La Salle Explorers at BYU Cougars|ML|BYU Cougars": {
    "sport": "CBB",
@@ -31,7 +31,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 1781,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Purdue Fort Wayne Mastodons at Wisconsin Badgers|ML|Wisconsin Badgers": {
    "sport": "CBB",
@@ -47,7 +47,7 @@
    "maxVsUsual": 1.9,
    "maxDollars": 1035,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Minnesota at UCF|SPREAD|Minnesota +3.5": {
    "sport": "CFB",
@@ -63,7 +63,7 @@
    "maxVsUsual": 1.6,
    "maxDollars": 1110,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Illinois at North Carolina|ML|North Carolina": {
    "sport": "CFB",
@@ -79,7 +79,7 @@
    "maxVsUsual": 1.6,
    "maxDollars": 1075,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Mavericks at Warriors|TOTAL|Under 228.5": {
    "sport": "NBA",
@@ -111,7 +111,7 @@
    "maxVsUsual": 1,
    "maxDollars": 3400,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Pistons at Thunder|ML|Pistons": {
    "sport": "NBA",
@@ -127,7 +127,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 1876,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Sacred Heart Pioneers at Kentucky Wildcats|TOTAL|Under 167.5": {
    "sport": "CBB",
@@ -191,7 +191,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 11150,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Delaware at Miami (OH)|TOTAL|Under": {
    "sport": "CFB",
@@ -236,9 +236,123 @@
    "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 2,
-   "maxDollars": 7492,
+   "maxVsUsual": 3.7,
+   "maxDollars": 13880,
    "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Boston Bruins at New York Islanders|ML|Boston Bruins": {
+   "sport": "NHL",
+   "matchup": "Boston Bruins at New York Islanders",
+   "market": "ML",
+   "pick": "Boston Bruins",
+   "kickoffEt": "Tue, Dec 22, 7:08 PM",
+   "firstSeenAt": "2026-12-22T23:17:16.290Z",
+   "firstPrice": "-104",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.1,
+   "maxDollars": 11728,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Toledo at Georgia Southern|ML|Georgia Southern": {
+   "sport": "CFB",
+   "matchup": "Toledo at Georgia Southern",
+   "market": "ML",
+   "pick": "Georgia Southern",
+   "kickoffEt": "Tue, Dec 22, 5:05 PM",
+   "firstSeenAt": "2026-12-22T23:17:16.290Z",
+   "firstPrice": "-426",
+   "tags": [
+    "SIZED_2X",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 9.1,
+   "maxDollars": 2000,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Boston Bruins at New York Islanders|SPREAD|Boston Bruins +1.5": {
+   "sport": "NHL",
+   "matchup": "Boston Bruins at New York Islanders",
+   "market": "SPREAD",
+   "pick": "Boston Bruins +1.5",
+   "kickoffEt": "Tue, Dec 22, 7:08 PM",
+   "firstSeenAt": "2026-12-22T23:17:16.290Z",
+   "firstPrice": "-245",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.9,
+   "maxDollars": 1420,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Samford Bulldogs at Chattanooga Mocs|TOTAL|Over 151.5": {
+   "sport": "CBB",
+   "matchup": "Samford Bulldogs at Chattanooga Mocs",
+   "market": "TOTAL",
+   "pick": "Over 151.5",
+   "kickoffEt": "Tue, Dec 22, 7:00 PM",
+   "firstSeenAt": "2026-12-22T23:17:16.290Z",
+   "firstPrice": "+122",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.6,
+   "maxDollars": 1403,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Mercer Bears at Tennessee Tech Golden Eagles|SPREAD|Tennessee Tech Golden Eagles -12.5": {
+   "sport": "CBB",
+   "matchup": "Mercer Bears at Tennessee Tech Golden Eagles",
+   "market": "SPREAD",
+   "pick": "Tennessee Tech Golden Eagles -12.5",
+   "kickoffEt": "Tue, Dec 22, 7:30 PM",
+   "firstSeenAt": "2026-12-22T23:17:16.290Z",
+   "firstPrice": "-113",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.6,
+   "maxDollars": 1050,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Buffalo Bulls at Rhode Island Rams|SPREAD|Rhode Island Rams -6.5": {
+   "sport": "CBB",
+   "matchup": "Buffalo Bulls at Rhode Island Rams",
+   "market": "SPREAD",
+   "pick": "Rhode Island Rams -6.5",
+   "kickoffEt": "Tue, Dec 22, 6:00 PM",
+   "firstSeenAt": "2026-12-22T23:17:16.290Z",
+   "firstPrice": "-113",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.5,
+   "maxDollars": 5865,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Mavericks at Warriors|ML|Mavericks": {
+   "sport": "NBA",
+   "matchup": "Mavericks at Warriors",
+   "market": "ML",
+   "pick": "Mavericks",
+   "kickoffEt": "Tue, Dec 22, 10:40 PM",
+   "firstSeenAt": "2026-12-22T23:17:16.290Z",
+   "firstPrice": "-117",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 1031,
+   "opposedSeen": true,
    "snapshots": 1
   }
  }
