@@ -1,0 +1,93 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow2",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 9:34am CT",
+   "sections": [
+    {
+     "heading": "CFB - 4:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Toledo at Georgia Southern",
+       "time": "4:00pm CT",
+       "tag": {
+        "t": "EDGE - Under",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "PLAY - Under 53.5 -122",
+       "price": "-122",
+       "for": {
+        "team": "Under",
+        "rows": [
+         {
+          "team": "Under",
+          "wallet": "ferdinand2 #70be3f",
+          "wid": "70be3f",
+          "market": "UNDER 53.5 -122",
+          "mk": "TOTAL",
+          "record": "13-11",
+          "roi": 30.2,
+          "dollars": 725,
+          "note": "0.8x usual, L10 7-3",
+          "recs": [
+           {
+            "label": "CFB - ALL BETS",
+            "value": "43-35 (+24% ROI)"
+           },
+           {
+            "label": "CFB TOTALS - ALL BETS",
+            "value": "13-11 (+30% ROI) | last 30 days 8-7 (+20%)"
+           },
+           {
+            "label": "AT THIS SIZE (0.5x)",
+            "value": "12-7 (63%, 19 bets)"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN CFB",
+            "value": "11-4 (15 bets) | last 30 days 4-1 (5)",
+            "tag": {
+             "t": "not a press tonight (0.8x)",
+             "c": "grey"
+            }
+           }
+          ],
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "Under",
+         "dollars": 725,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 8,
+       "callout": {
+        "plain": "13-11 (+30%) wallet on Under. ",
+        "highlight": "Nothing against it."
+       },
+       "footerLabel": "STRONG CFB TOTALS record 13-11 (+30%) - NEW $725 on Under 53.5 - kickoff in 6h 12m - SITE LOCK: Under 50.5 2u (wallet money behind it)"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
