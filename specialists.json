@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "scannedAt": "2026-12-23T15:34:49.695Z",
+ "scannedAt": "2026-12-23T18:38:18.278Z",
  "sports": {
   "NFL": [
    {
@@ -68,6 +68,27 @@
     ]
    },
    {
+    "id": "ad4d8b",
+    "gap": 11.7,
+    "overall": "40-37",
+    "sport": "7-4",
+    "returnPct": 52.1,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Hornets at Magic",
+      "market": "TOTAL",
+      "pick": "Under",
+      "line": 207.5,
+      "price": "-100",
+      "dollars": 962,
+      "vsUsual": 0.3,
+      "vsUsualAll": 0
+     }
+    ]
+   },
+   {
     "id": "bc44b0",
     "gap": 4.1,
     "overall": "435-350",
@@ -79,7 +100,7 @@
      {
       "matchup": "Hornets at Magic",
       "market": "TOTAL",
-      "pick": "Under 208.5",
+      "pick": "Under",
       "line": 208.5,
       "price": "-104",
       "dollars": 983,
@@ -97,6 +118,16 @@
     "last10": "7-3",
     "bettingBig": false,
     "tonight": [
+     {
+      "matchup": "Pistons at Hawks",
+      "market": "ML",
+      "pick": "Hawks",
+      "line": null,
+      "price": "-127",
+      "dollars": 1200,
+      "vsUsual": 0.4,
+      "vsUsualAll": 1
+     },
      {
       "matchup": "Nuggets at Lakers",
       "market": "SPREAD",
@@ -116,47 +147,16 @@
       "dollars": 500,
       "vsUsual": 0.1,
       "vsUsualAll": 0.4
-     },
-     {
-      "matchup": "Pistons at Hawks",
-      "market": "ML",
-      "pick": "Hawks",
-      "line": null,
-      "price": "-127",
-      "dollars": 1200,
-      "vsUsual": 0.4,
-      "vsUsualAll": 1
      }
     ]
    },
    {
-    "id": "a0cff6",
-    "gap": 2.4,
-    "overall": "1195-1071",
-    "sport": "607-494",
-    "returnPct": 3.9,
-    "last10": "4-6",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Warriors at Clippers",
-      "market": "ML",
-      "pick": "Warriors",
-      "line": null,
-      "price": "-168",
-      "dollars": 952,
-      "vsUsual": 1.3,
-      "vsUsualAll": 0.3
-     }
-    ]
-   },
-   {
-    "id": "51176e",
-    "gap": 1.9,
-    "overall": "311-256",
-    "sport": "88-67",
-    "returnPct": 13.2,
-    "last10": "8-2",
+    "id": "921288",
+    "gap": 3.5,
+    "overall": "82-74",
+    "sport": "37-29",
+    "returnPct": 5.1,
+    "last10": "7-3",
     "bettingBig": false,
     "tonight": [
      {
@@ -164,15 +164,36 @@
       "market": "TOTAL",
       "pick": "Over 207.5",
       "line": 207.5,
-      "price": "-104",
-      "dollars": 3000,
-      "vsUsual": 1.2,
-      "vsUsualAll": 2.4
+      "price": "+101",
+      "dollars": 528,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.1
      }
     ]
    }
   ],
   "CFB": [
+   {
+    "id": "aa738b",
+    "gap": 3.4,
+    "overall": "212-184",
+    "sport": "98-74",
+    "returnPct": 9.2,
+    "last10": "6-4",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Louisiana at Jacksonville State",
+      "market": "ML",
+      "pick": "Louisiana",
+      "line": null,
+      "price": "-178",
+      "dollars": 986,
+      "vsUsual": 1.6,
+      "vsUsualAll": 0.4
+     }
+    ]
+   },
    {
     "id": "70be3f",
     "gap": 3.3,
@@ -184,11 +205,21 @@
     "tonight": [
      {
       "matchup": "Liberty at New Mexico",
+      "market": "SPREAD",
+      "pick": "New Mexico +2.5",
+      "line": 2.5,
+      "price": "+127",
+      "dollars": 880,
+      "vsUsual": 1,
+      "vsUsualAll": 10.7
+     },
+     {
+      "matchup": "Liberty at New Mexico",
       "market": "TOTAL",
-      "pick": "Over 44.5",
-      "line": 44.5,
-      "price": "-108",
-      "dollars": 1049,
+      "pick": "Over",
+      "line": null,
+      "price": null,
+      "dollars": 1552,
       "vsUsual": 1.2,
       "vsUsualAll": 12.8
      }
