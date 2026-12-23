@@ -16,7 +16,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1200,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 8
   },
   "Jazz at Knicks|ML|Knicks": {
    "sport": "NBA",
@@ -27,12 +27,13 @@
    "firstSeenAt": "2026-12-23T15:45:20.707Z",
    "firstPrice": "-223",
    "tags": [
-    "STRONG_UNOPPOSED"
+    "STRONG_UNOPPOSED",
+    "STRONG_VS_STRONG"
    ],
-   "maxVsUsual": 0.5,
+   "maxVsUsual": 1.9,
    "maxDollars": 1085,
-   "opposedSeen": false,
-   "snapshots": 3
+   "opposedSeen": true,
+   "snapshots": 4
   },
   "Liberty at New Mexico|TOTAL|Over 44.5": {
    "sport": "CFB",
@@ -49,7 +50,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 1049,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Bills at Broncos|ML|Bills": {
    "sport": "NFL",
@@ -65,7 +66,7 @@
    "maxVsUsual": 3.3,
    "maxDollars": 2644,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Stanford at Oregon State|TOTAL|Under 63.5": {
    "sport": "CFB",
@@ -80,8 +81,8 @@
    ],
    "maxVsUsual": 1.7,
    "maxDollars": 1705,
-   "opposedSeen": false,
-   "snapshots": 3
+   "opposedSeen": true,
+   "snapshots": 4
   },
   "Minnesota at UCF|SPREAD|Minnesota +3.5": {
    "sport": "CFB",
@@ -97,7 +98,7 @@
    "maxVsUsual": 1.6,
    "maxDollars": 1110,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Illinois at North Carolina|ML|North Carolina": {
    "sport": "CFB",
@@ -113,7 +114,7 @@
    "maxVsUsual": 1.6,
    "maxDollars": 1075,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Jazz at Knicks|SPREAD|Jazz +8.5": {
    "sport": "NBA",
@@ -145,7 +146,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 3000,
    "opposedSeen": true,
-   "snapshots": 3
+   "snapshots": 4
   },
   "Liberty at New Mexico|TOTAL|Over": {
    "sport": "CFB",
@@ -194,7 +195,7 @@
    "maxVsUsual": 1.4,
    "maxDollars": 1071,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Warriors at Clippers|TOTAL|Under 229.5": {
    "sport": "NBA",
@@ -210,7 +211,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1029,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Rockets at 76ers|TOTAL|Under": {
    "sport": "NBA",
@@ -226,7 +227,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 2661,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Spurs at Nets|ML|Spurs": {
    "sport": "NBA",
@@ -242,7 +243,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 1543,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "UTSA at Air Force|ML|Air Force": {
    "sport": "CFB",
@@ -257,6 +258,71 @@
    ],
    "maxVsUsual": 1.5,
    "maxDollars": 1810,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Jazz at Knicks|ML|Jazz": {
+   "sport": "NBA",
+   "matchup": "Jazz at Knicks",
+   "market": "ML",
+   "pick": "Jazz",
+   "kickoffEt": "Wed, Dec 23, 7:40 PM",
+   "firstSeenAt": "2026-12-23T23:15:28.929Z",
+   "firstPrice": "+300",
+   "tags": [
+    "STRONG_VS_STRONG",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2,
+   "maxDollars": 6973,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "UTSA at Air Force|SPREAD|UTSA +9.5": {
+   "sport": "CFB",
+   "matchup": "UTSA at Air Force",
+   "market": "SPREAD",
+   "pick": "UTSA +9.5",
+   "kickoffEt": "Wed, Dec 23, 5:35 PM",
+   "firstSeenAt": "2026-12-23T23:15:28.929Z",
+   "firstPrice": "-103",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.2,
+   "maxDollars": 10273,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Bengals at Colts|SPREAD|Colts +5.5": {
+   "sport": "NFL",
+   "matchup": "Bengals at Colts",
+   "market": "SPREAD",
+   "pick": "Colts +5.5",
+   "kickoffEt": "Sat, Dec 26, 4:30 PM",
+   "firstSeenAt": "2026-12-23T23:15:28.929Z",
+   "firstPrice": "+138",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.4,
+   "maxDollars": 16489,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Jazz at Knicks|SPREAD|Jazz": {
+   "sport": "NBA",
+   "matchup": "Jazz at Knicks",
+   "market": "SPREAD",
+   "pick": "Jazz",
+   "kickoffEt": "Wed, Dec 23, 7:40 PM",
+   "firstSeenAt": "2026-12-23T23:15:28.929Z",
+   "firstPrice": "-112",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 1009,
    "opposedSeen": false,
    "snapshots": 1
   }

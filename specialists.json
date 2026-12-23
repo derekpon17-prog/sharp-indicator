@@ -1,8 +1,29 @@
 {
  "date": "2026-12-23",
- "scannedAt": "2026-12-23T21:56:57.829Z",
+ "scannedAt": "2026-12-23T23:00:11.557Z",
  "sports": {
   "NFL": [
+   {
+    "id": "ead6ff",
+    "gap": 10.8,
+    "overall": "60-56",
+    "sport": "10-6",
+    "returnPct": 9,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Bengals at Colts",
+      "market": "SPREAD",
+      "pick": "Colts +5.5",
+      "line": 5.5,
+      "price": "+138",
+      "dollars": 16489,
+      "vsUsual": 1.4,
+      "vsUsualAll": 11.3
+     }
+    ]
+   },
    {
     "id": "bc44b0",
     "gap": 2.2,
@@ -224,6 +245,16 @@
     "bettingBig": false,
     "tonight": [
      {
+      "matchup": "Stanford at Oregon State",
+      "market": "TOTAL",
+      "pick": "Over 65.5",
+      "line": 65.5,
+      "price": "+104",
+      "dollars": 843,
+      "vsUsual": 1,
+      "vsUsualAll": 10.3
+     },
+     {
       "matchup": "Liberty at New Mexico",
       "market": "SPREAD",
       "pick": "New Mexico +2.5",
@@ -236,10 +267,10 @@
      {
       "matchup": "Liberty at New Mexico",
       "market": "TOTAL",
-      "pick": "Over",
-      "line": null,
-      "price": null,
-      "dollars": 1552,
+      "pick": "Over 44.5",
+      "line": 44.5,
+      "price": "-108",
+      "dollars": 1049,
       "vsUsual": 1.2,
       "vsUsualAll": 12.8
      }
@@ -283,6 +314,27 @@
       "dollars": 699,
       "vsUsual": 1,
       "vsUsualAll": 1.4
+     }
+    ]
+   },
+   {
+    "id": "858392",
+    "gap": 1,
+    "overall": "114-81",
+    "sport": "63-43",
+    "returnPct": 10.4,
+    "last10": "2-8",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "UTSA at Air Force",
+      "market": "SPREAD",
+      "pick": "UTSA +9.5",
+      "line": 9.5,
+      "price": "-103",
+      "dollars": 10273,
+      "vsUsual": 2.2,
+      "vsUsualAll": 3.4
      }
     ]
    },
