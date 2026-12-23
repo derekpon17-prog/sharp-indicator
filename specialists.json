@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "scannedAt": "2026-12-23T18:38:18.278Z",
+ "scannedAt": "2026-12-23T21:56:57.829Z",
  "sports": {
   "NFL": [
    {
@@ -41,6 +41,16 @@
       "dollars": 757,
       "vsUsual": 0.1,
       "vsUsualAll": 0.4
+     },
+     {
+      "matchup": "Bengals at Colts",
+      "market": "ML",
+      "pick": "Bengals",
+      "line": null,
+      "price": "-300",
+      "dollars": 1308,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.7
      }
     ]
    }
@@ -85,6 +95,37 @@
       "dollars": 962,
       "vsUsual": 0.3,
       "vsUsualAll": 0
+     }
+    ]
+   },
+   {
+    "id": "89298f",
+    "gap": 8.8,
+    "overall": "11-8",
+    "sport": "8-4",
+    "returnPct": 3.3,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Thunder at Pelicans",
+      "market": "ML",
+      "pick": "Thunder",
+      "line": null,
+      "price": "-133",
+      "dollars": 1000,
+      "vsUsual": 0.4,
+      "vsUsualAll": 0.4
+     },
+     {
+      "matchup": "Rockets at 76ers",
+      "market": "ML",
+      "pick": "Rockets",
+      "line": null,
+      "price": "-194",
+      "dollars": 1000,
+      "vsUsual": 0.4,
+      "vsUsualAll": 0.4
      }
     ]
    },
@@ -149,55 +190,34 @@
       "vsUsualAll": 0.4
      }
     ]
-   },
-   {
-    "id": "921288",
-    "gap": 3.5,
-    "overall": "82-74",
-    "sport": "37-29",
-    "returnPct": 5.1,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Hornets at Magic",
-      "market": "TOTAL",
-      "pick": "Over 207.5",
-      "line": 207.5,
-      "price": "+101",
-      "dollars": 528,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.1
-     }
-    ]
    }
   ],
   "CFB": [
    {
-    "id": "aa738b",
-    "gap": 3.4,
-    "overall": "212-184",
-    "sport": "98-74",
-    "returnPct": 9.2,
-    "last10": "6-4",
+    "id": "4c8ed9",
+    "gap": 3.2,
+    "overall": "530-458",
+    "sport": "91-69",
+    "returnPct": 12.8,
+    "last10": "4-6",
     "bettingBig": true,
     "tonight": [
      {
-      "matchup": "Louisiana at Jacksonville State",
-      "market": "ML",
-      "pick": "Louisiana",
-      "line": null,
-      "price": "-178",
-      "dollars": 986,
-      "vsUsual": 1.6,
-      "vsUsualAll": 0.4
+      "matchup": "Stanford at Oregon State",
+      "market": "TOTAL",
+      "pick": "Under 63.5",
+      "line": 63.5,
+      "price": "+117",
+      "dollars": 1705,
+      "vsUsual": 1.7,
+      "vsUsualAll": 7.4
      }
     ]
    },
    {
     "id": "70be3f",
-    "gap": 3.3,
-    "overall": "746-621",
+    "gap": 3.2,
+    "overall": "748-622",
     "sport": "48-35",
     "returnPct": 25.5,
     "last10": "8-2",
@@ -226,30 +246,9 @@
     ]
    },
    {
-    "id": "4c8ed9",
-    "gap": 3.2,
-    "overall": "530-458",
-    "sport": "91-69",
-    "returnPct": 12.8,
-    "last10": "4-6",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Stanford at Oregon State",
-      "market": "TOTAL",
-      "pick": "Under 63.5",
-      "line": 63.5,
-      "price": "+117",
-      "dollars": 1705,
-      "vsUsual": 1.7,
-      "vsUsualAll": 7.4
-     }
-    ]
-   },
-   {
     "id": "487b8b",
     "gap": 1.6,
-    "overall": "817-705",
+    "overall": "818-707",
     "sport": "95-77",
     "returnPct": 3.2,
     "last10": "5-5",
@@ -273,7 +272,7 @@
       "price": "-125",
       "dollars": 1110,
       "vsUsual": 1.6,
-      "vsUsualAll": 2.2
+      "vsUsualAll": 2.3
      },
      {
       "matchup": "Virginia at Northwestern",
@@ -294,40 +293,17 @@
     "sport": "20-5",
     "returnPct": 27.2,
     "last10": "8-2",
-    "bettingBig": false,
+    "bettingBig": true,
     "tonight": [
      {
       "matchup": "UTSA at Air Force",
       "market": "ML",
       "pick": "Air Force",
       "line": null,
-      "price": "-300",
-      "dollars": 1135,
-      "vsUsual": 0.9,
-      "vsUsualAll": 0.5
-     }
-    ]
-   }
-  ],
-  "CBB": [
-   {
-    "id": "9bc9a1",
-    "gap": 20.1,
-    "overall": "66-25",
-    "sport": "50-4",
-    "returnPct": 6,
-    "last10": "10-0",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Georgetown Hoyas at Connecticut Huskies",
-      "market": "ML",
-      "pick": "Connecticut Huskies",
-      "line": null,
-      "price": "-843",
-      "dollars": 553,
-      "vsUsual": 0.6,
-      "vsUsualAll": 0.6
+      "price": "-307",
+      "dollars": 1810,
+      "vsUsual": 1.5,
+      "vsUsualAll": 0.8
      }
     ]
    }

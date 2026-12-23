@@ -16,7 +16,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1200,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Jazz at Knicks|ML|Knicks": {
    "sport": "NBA",
@@ -32,7 +32,7 @@
    "maxVsUsual": 0.5,
    "maxDollars": 1085,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Liberty at New Mexico|TOTAL|Over 44.5": {
    "sport": "CFB",
@@ -62,10 +62,10 @@
    "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 3.2,
-   "maxDollars": 2601,
+   "maxVsUsual": 3.3,
+   "maxDollars": 2644,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Stanford at Oregon State|TOTAL|Under 63.5": {
    "sport": "CFB",
@@ -81,7 +81,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 1705,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Minnesota at UCF|SPREAD|Minnesota +3.5": {
    "sport": "CFB",
@@ -97,7 +97,7 @@
    "maxVsUsual": 1.6,
    "maxDollars": 1110,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Illinois at North Carolina|ML|North Carolina": {
    "sport": "CFB",
@@ -113,7 +113,7 @@
    "maxVsUsual": 1.6,
    "maxDollars": 1075,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Jazz at Knicks|SPREAD|Jazz +8.5": {
    "sport": "NBA",
@@ -129,7 +129,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1009,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Hornets at Magic|TOTAL|Over 207.5": {
    "sport": "NBA",
@@ -145,7 +145,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 3000,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Liberty at New Mexico|TOTAL|Over": {
    "sport": "CFB",
@@ -162,7 +162,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 1552,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "NJIT Highlanders at Wagner Seahawks|ML|Wagner Seahawks": {
    "sport": "CBB",
@@ -194,7 +194,7 @@
    "maxVsUsual": 1.4,
    "maxDollars": 1071,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Warriors at Clippers|TOTAL|Under 229.5": {
    "sport": "NBA",
@@ -210,6 +210,54 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1029,
    "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Rockets at 76ers|TOTAL|Under": {
+   "sport": "NBA",
+   "matchup": "Rockets at 76ers",
+   "market": "TOTAL",
+   "pick": "Under",
+   "kickoffEt": "Wed, Dec 23, 7:40 PM",
+   "firstSeenAt": "2026-12-23T22:08:52.098Z",
+   "firstPrice": null,
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.3,
+   "maxDollars": 2661,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Spurs at Nets|ML|Spurs": {
+   "sport": "NBA",
+   "matchup": "Spurs at Nets",
+   "market": "ML",
+   "pick": "Spurs",
+   "kickoffEt": "Wed, Dec 23, 7:40 PM",
+   "firstSeenAt": "2026-12-23T22:08:52.098Z",
+   "firstPrice": "-456",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.1,
+   "maxDollars": 1543,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "UTSA at Air Force|ML|Air Force": {
+   "sport": "CFB",
+   "matchup": "UTSA at Air Force",
+   "market": "ML",
+   "pick": "Air Force",
+   "kickoffEt": "Wed, Dec 23, 5:30 PM",
+   "firstSeenAt": "2026-12-23T22:08:52.098Z",
+   "firstPrice": "-307",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.5,
+   "maxDollars": 1810,
+   "opposedSeen": false,
    "snapshots": 1
   }
  }
