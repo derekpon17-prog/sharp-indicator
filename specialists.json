@@ -1,12 +1,12 @@
 {
- "date": "2026-12-23",
- "scannedAt": "2026-12-23T23:00:11.557Z",
+ "date": "2026-12-24",
+ "scannedAt": "2026-12-24T15:26:35.641Z",
  "sports": {
   "NFL": [
    {
     "id": "ead6ff",
-    "gap": 10.8,
-    "overall": "60-56",
+    "gap": 10.5,
+    "overall": "64-59",
     "sport": "10-6",
     "returnPct": 9,
     "last10": "7-3",
@@ -27,7 +27,7 @@
    {
     "id": "bc44b0",
     "gap": 2.2,
-    "overall": "435-350",
+    "overall": "436-352",
     "sport": "38-28",
     "returnPct": 12,
     "last10": "6-4",
@@ -51,7 +51,7 @@
       "price": "-122",
       "dollars": 1822,
       "vsUsual": 0.3,
-      "vsUsualAll": 1
+      "vsUsualAll": 1.1
      },
      {
       "matchup": "Texans at Eagles",
@@ -71,291 +71,107 @@
       "price": "-300",
       "dollars": 1308,
       "vsUsual": 0.2,
-      "vsUsualAll": 0.7
+      "vsUsualAll": 0.8
+     }
+    ]
+   },
+   {
+    "id": "b7f4da",
+    "gap": -0.9,
+    "overall": "83-52",
+    "sport": "20-13",
+    "returnPct": 9,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Bills at Broncos",
+      "market": "ML",
+      "pick": "Bills",
+      "line": null,
+      "price": "-162",
+      "dollars": 1610,
+      "vsUsual": 0.5,
+      "vsUsualAll": 1
      }
     ]
    }
   ],
   "NBA": [
    {
-    "id": "7971bd",
-    "gap": 14,
-    "overall": "24-10",
-    "sport": "11-2",
-    "returnPct": 47,
-    "last10": "9-1",
+    "id": "bc44b0",
+    "gap": 4.1,
+    "overall": "436-352",
+    "sport": "79-54",
+    "returnPct": 3.6,
+    "last10": "4-6",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Jazz at Knicks",
-      "market": "ML",
-      "pick": "Knicks",
-      "line": null,
-      "price": "-223",
-      "dollars": 1085,
-      "vsUsual": 0.5,
+      "matchup": "Heat at Celtics",
+      "market": "SPREAD",
+      "pick": "Heat +4.5",
+      "line": 4.5,
+      "price": "+127",
+      "dollars": 563,
+      "vsUsual": 0.1,
       "vsUsualAll": 0.3
      }
     ]
-   },
+   }
+  ],
+  "NHL": [
    {
-    "id": "ad4d8b",
-    "gap": 11.7,
-    "overall": "40-37",
-    "sport": "7-4",
-    "returnPct": 52.1,
-    "last10": "6-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Hornets at Magic",
-      "market": "TOTAL",
-      "pick": "Under",
-      "line": 207.5,
-      "price": "-100",
-      "dollars": 962,
-      "vsUsual": 0.3,
-      "vsUsualAll": 0
-     }
-    ]
-   },
-   {
-    "id": "89298f",
-    "gap": 8.8,
-    "overall": "11-8",
-    "sport": "8-4",
-    "returnPct": 3.3,
+    "id": "36b57a",
+    "gap": 2.3,
+    "overall": "69-51",
+    "sport": "55-37",
+    "returnPct": 21.8,
     "last10": "7-3",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Thunder at Pelicans",
+      "matchup": "Winnipeg Jets at Minnesota Wild",
       "market": "ML",
-      "pick": "Thunder",
-      "line": null,
-      "price": "-133",
-      "dollars": 1000,
-      "vsUsual": 0.4,
-      "vsUsualAll": 0.4
-     },
-     {
-      "matchup": "Rockets at 76ers",
-      "market": "ML",
-      "pick": "Rockets",
+      "pick": "Minnesota Wild",
       "line": null,
       "price": "-194",
-      "dollars": 1000,
-      "vsUsual": 0.4,
-      "vsUsualAll": 0.4
-     }
-    ]
-   },
-   {
-    "id": "bc44b0",
-    "gap": 4.1,
-    "overall": "435-350",
-    "sport": "78-53",
-    "returnPct": 3.8,
-    "last10": "5-5",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Hornets at Magic",
-      "market": "TOTAL",
-      "pick": "Under",
-      "line": 208.5,
-      "price": "-104",
-      "dollars": 983,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.6
-     }
-    ]
-   },
-   {
-    "id": "10395c",
-    "gap": 3.7,
-    "overall": "71-66",
-    "sport": "60-48",
-    "returnPct": 13.3,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Pistons at Hawks",
-      "market": "ML",
-      "pick": "Hawks",
-      "line": null,
-      "price": "-127",
-      "dollars": 1200,
-      "vsUsual": 0.4,
-      "vsUsualAll": 1
-     },
-     {
-      "matchup": "Nuggets at Lakers",
-      "market": "SPREAD",
-      "pick": "Lakers -4.5",
-      "line": -4.5,
-      "price": "-104",
-      "dollars": 1000,
-      "vsUsual": 0.3,
-      "vsUsualAll": 0.8
-     },
-     {
-      "matchup": "Hornets at Magic",
-      "market": "ML",
-      "pick": "Magic",
-      "line": null,
-      "price": "-144",
-      "dollars": 500,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.4
+      "dollars": 573,
+      "vsUsual": 1,
+      "vsUsualAll": 0.3
      }
     ]
    }
   ],
   "CFB": [
    {
-    "id": "4c8ed9",
-    "gap": 3.2,
-    "overall": "530-458",
-    "sport": "91-69",
-    "returnPct": 12.8,
-    "last10": "4-6",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Stanford at Oregon State",
-      "market": "TOTAL",
-      "pick": "Under 63.5",
-      "line": 63.5,
-      "price": "+117",
-      "dollars": 1705,
-      "vsUsual": 1.7,
-      "vsUsualAll": 7.4
-     }
-    ]
-   },
-   {
-    "id": "70be3f",
-    "gap": 3.2,
-    "overall": "748-622",
-    "sport": "48-35",
-    "returnPct": 25.5,
-    "last10": "8-2",
+    "id": "858392",
+    "gap": 0.5,
+    "overall": "115-82",
+    "sport": "63-44",
+    "returnPct": 8.2,
+    "last10": "1-9",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Stanford at Oregon State",
-      "market": "TOTAL",
-      "pick": "Over 65.5",
-      "line": 65.5,
-      "price": "+104",
-      "dollars": 843,
-      "vsUsual": 1,
-      "vsUsualAll": 10.3
-     },
-     {
-      "matchup": "Liberty at New Mexico",
+      "matchup": "Wyoming at Tulane",
       "market": "SPREAD",
-      "pick": "New Mexico +2.5",
-      "line": 2.5,
-      "price": "+127",
-      "dollars": 880,
-      "vsUsual": 1,
-      "vsUsualAll": 10.7
-     },
-     {
-      "matchup": "Liberty at New Mexico",
-      "market": "TOTAL",
-      "pick": "Over 44.5",
-      "line": 44.5,
-      "price": "-108",
-      "dollars": 1049,
-      "vsUsual": 1.2,
-      "vsUsualAll": 12.8
-     }
-    ]
-   },
-   {
-    "id": "487b8b",
-    "gap": 1.6,
-    "overall": "818-707",
-    "sport": "95-77",
-    "returnPct": 3.2,
-    "last10": "5-5",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Illinois at North Carolina",
-      "market": "ML",
-      "pick": "North Carolina",
+      "pick": "Tulane",
       "line": null,
-      "price": "-170",
-      "dollars": 1075,
-      "vsUsual": 1.6,
-      "vsUsualAll": 2.2
+      "price": null,
+      "dollars": 9158,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.8
      },
      {
-      "matchup": "Minnesota at UCF",
+      "matchup": "San Diego State at UNLV",
       "market": "SPREAD",
-      "pick": "Minnesota +3.5",
-      "line": 3.5,
-      "price": "-125",
-      "dollars": 1110,
-      "vsUsual": 1.6,
-      "vsUsualAll": 2.3
-     },
-     {
-      "matchup": "Virginia at Northwestern",
-      "market": "SPREAD",
-      "pick": "Virginia +2.5",
-      "line": 2.5,
-      "price": "-105",
-      "dollars": 699,
-      "vsUsual": 1,
-      "vsUsualAll": 1.4
-     }
-    ]
-   },
-   {
-    "id": "858392",
-    "gap": 1,
-    "overall": "114-81",
-    "sport": "63-43",
-    "returnPct": 10.4,
-    "last10": "2-8",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "UTSA at Air Force",
-      "market": "SPREAD",
-      "pick": "UTSA +9.5",
-      "line": 9.5,
-      "price": "-103",
-      "dollars": 10273,
-      "vsUsual": 2.2,
-      "vsUsualAll": 3.4
-     }
-    ]
-   },
-   {
-    "id": "4ab0f8",
-    "gap": -1.5,
-    "overall": "53-12",
-    "sport": "20-5",
-    "returnPct": 27.2,
-    "last10": "8-2",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "UTSA at Air Force",
-      "market": "ML",
-      "pick": "Air Force",
-      "line": null,
-      "price": "-307",
-      "dollars": 1810,
-      "vsUsual": 1.5,
-      "vsUsualAll": 0.8
+      "pick": "UNLV -3.5",
+      "line": -3.5,
+      "price": "+109",
+      "dollars": 2766,
+      "vsUsual": 0.6,
+      "vsUsualAll": 0.9
      }
     ]
    }
