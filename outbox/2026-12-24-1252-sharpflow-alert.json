@@ -1,0 +1,132 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow2",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 12:43pm CT",
+   "sections": [
+    {
+     "heading": "CFB - 6:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "San Diego State at UNLV",
+       "time": "6:00pm CT",
+       "tag": {
+        "t": "EDGE - UNLV",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "PLAY - UNLV ML -156",
+       "price": "-156",
+       "for": {
+        "team": "UNLV",
+        "rows": [
+         {
+          "team": "UNLV",
+          "wallet": "lightotunnel35 #858392",
+          "wid": "858392",
+          "market": "SPREAD -3.5 -104",
+          "mk": "SPREAD",
+          "record": "42-28",
+          "roi": 5.1,
+          "dollars": 7373,
+          "note": "1.5x usual, L10 1-9",
+          "recs": [
+           {
+            "label": "CFB - ALL BETS",
+            "value": "63-44 (+8% ROI)"
+           },
+           {
+            "label": "CFB SPREADS - ALL BETS",
+            "value": "42-28 (+5% ROI) | last 30 days 9-13 (-28%)"
+           },
+           {
+            "label": "AT THIS SIZE (1.5x+)",
+            "value": "12-11 (52%, 23 bets) - needs 55% at this price, not a recommendation"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN CFB",
+            "value": "12-11 (23 bets) | last 30 days 4-6 (10)",
+            "tag": {
+             "t": "PRESSING TONIGHT 1.5x",
+             "c": "orange"
+            }
+           }
+          ],
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "same": null,
+          "recLabel": "CFB SPREAD · all-time record"
+         },
+         {
+          "team": "UNLV",
+          "wallet": "Mr.Kirk #aa738b",
+          "wid": "aa738b",
+          "market": "ML -156",
+          "mk": "ML",
+          "record": "19-10",
+          "roi": 19.9,
+          "dollars": 750,
+          "note": "1.2x usual, L10 6-4",
+          "recs": [
+           {
+            "label": "CFB - ALL BETS",
+            "value": "99-74 (+10% ROI)"
+           },
+           {
+            "label": "CFB MONEYLINES - ALL BETS",
+            "value": "19-10 (+20% ROI) | last 30 days 1-0 (+56%)"
+           },
+           {
+            "label": "AT THIS SIZE (1x)",
+            "value": "44-23 (66%, 67 bets)"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN CFB",
+            "value": "13-8 (21 bets) | last 30 days 1-1 (2)",
+            "tag": {
+             "t": "not a press tonight (1.2x)",
+             "c": "grey"
+            }
+           }
+          ],
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "CFB ML · all-time record"
+         }
+        ]
+       },
+       "against": null,
+       "moneyBar": [
+        {
+         "team": "UNLV",
+         "dollars": 750,
+         "pct": 100,
+         "c": "green"
+        }
+       ],
+       "confidence": 7,
+       "callout": {
+        "plain": "19-10 (+20%) wallet on UNLV. ",
+        "highlight": "Nothing against it."
+       },
+       "footerLabel": "NEW $750 on UNLV - kickoff in 5h 8m - SITE LOCK: UNLV -4.5 1u (wallet money behind it) | SITE LOCK: UNLV ML 4u (wallet money behind it)"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
