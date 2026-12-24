@@ -15,7 +15,7 @@
    "maxVsUsual": 3.3,
    "maxDollars": 2644,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Bengals at Colts|SPREAD|Colts +5.5": {
    "sport": "NFL",
@@ -31,7 +31,7 @@
    "maxVsUsual": 1.4,
    "maxDollars": 16489,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Wyoming at Tulane|SPREAD|Tulane": {
    "sport": "CFB",
@@ -63,7 +63,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 2035,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Spurs at Knicks|ML|Knicks": {
    "sport": "NBA",
@@ -95,7 +95,7 @@
    "maxVsUsual": 0.1,
    "maxDollars": 1045,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "76ers at Lakers|ML|Lakers": {
    "sport": "NBA",
@@ -143,7 +143,7 @@
    "maxVsUsual": 1.8,
    "maxDollars": 1951,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "San Diego State at UNLV|SPREAD|UNLV -3.5": {
    "sport": "CFB",
@@ -159,6 +159,88 @@
    "maxVsUsual": 1.5,
    "maxDollars": 7373,
    "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Patriots at Jets|SPREAD|Jets +3.5": {
+   "sport": "NFL",
+   "matchup": "Patriots at Jets",
+   "market": "SPREAD",
+   "pick": "Jets +3.5",
+   "kickoffEt": "Sun, Dec 27, 1:00 PM",
+   "firstSeenAt": "2026-12-24T23:14:20.237Z",
+   "firstPrice": "-223",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.6,
+   "maxDollars": 4609,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "San Diego State at UNLV|SPREAD|UNLV -4.5": {
+   "sport": "CFB",
+   "matchup": "San Diego State at UNLV",
+   "market": "SPREAD",
+   "pick": "UNLV -4.5",
+   "kickoffEt": "Thu, Dec 24, 7:00 PM",
+   "firstSeenAt": "2026-12-24T23:14:20.237Z",
+   "firstPrice": "-113",
+   "tags": [
+    "STRONG_VS_WEAK",
+    "SIZED_15X",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.5,
+   "maxDollars": 10451,
+   "opposedSeen": true,
+   "snapshots": 3
+  },
+  "San Diego State at UNLV|SPREAD|San Diego State +2.5": {
+   "sport": "CFB",
+   "matchup": "San Diego State at UNLV",
+   "market": "SPREAD",
+   "pick": "San Diego State +2.5",
+   "kickoffEt": "Thu, Dec 24, 7:00 PM",
+   "firstSeenAt": "2026-12-24T23:14:20.238Z",
+   "firstPrice": "+186",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 3.5,
+   "maxDollars": 3500,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Texans at Eagles|TOTAL|Under 36.5": {
+   "sport": "NFL",
+   "matchup": "Texans at Eagles",
+   "market": "TOTAL",
+   "pick": "Under 36.5",
+   "kickoffEt": "Thu, Dec 24, 8:15 PM",
+   "firstSeenAt": "2026-12-24T23:14:20.238Z",
+   "firstPrice": "-113",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.4,
+   "maxDollars": 2914,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Texans at Eagles|SPREAD|Eagles": {
+   "sport": "NFL",
+   "matchup": "Texans at Eagles",
+   "market": "SPREAD",
+   "pick": "Eagles",
+   "kickoffEt": "Thu, Dec 24, 8:15 PM",
+   "firstSeenAt": "2026-12-24T23:14:20.238Z",
+   "firstPrice": "-100",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.7,
+   "maxDollars": 5084,
+   "opposedSeen": true,
    "snapshots": 1
   }
  }
