@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "scannedAt": "2026-12-24T15:26:35.641Z",
+ "scannedAt": "2026-12-24T18:43:00.492Z",
  "sports": {
   "NFL": [
    {
@@ -13,6 +13,16 @@
     "bettingBig": false,
     "tonight": [
      {
+      "matchup": "Texans at Eagles",
+      "market": "TOTAL",
+      "pick": "Under",
+      "line": 38.5,
+      "price": "-144",
+      "dollars": 11811,
+      "vsUsual": 1,
+      "vsUsualAll": 8.1
+     },
+     {
       "matchup": "Bengals at Colts",
       "market": "SPREAD",
       "pick": "Colts +5.5",
@@ -21,6 +31,27 @@
       "dollars": 16489,
       "vsUsual": 1.4,
       "vsUsualAll": 11.3
+     }
+    ]
+   },
+   {
+    "id": "579e12",
+    "gap": 2.8,
+    "overall": "419-382",
+    "sport": "59-48",
+    "returnPct": 4.5,
+    "last10": "7-3",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Buccaneers at Falcons",
+      "market": "SPREAD",
+      "pick": "Buccaneers -2.5",
+      "line": -2.5,
+      "price": "-108",
+      "dollars": 1951,
+      "vsUsual": 1.8,
+      "vsUsualAll": 3.1
      }
     ]
    },
@@ -90,7 +121,7 @@
       "pick": "Bills",
       "line": null,
       "price": "-162",
-      "dollars": 1610,
+      "dollars": 1652,
       "vsUsual": 0.5,
       "vsUsualAll": 1
      }
@@ -116,6 +147,47 @@
       "dollars": 563,
       "vsUsual": 0.1,
       "vsUsualAll": 0.3
+     }
+    ]
+   },
+   {
+    "id": "10395c",
+    "gap": 3.5,
+    "overall": "72-68",
+    "sport": "61-50",
+    "returnPct": 13.1,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Spurs at Knicks",
+      "market": "ML",
+      "pick": "Knicks",
+      "line": null,
+      "price": "+178",
+      "dollars": 1799,
+      "vsUsual": 0.5,
+      "vsUsualAll": 1.5
+     },
+     {
+      "matchup": "76ers at Lakers",
+      "market": "ML",
+      "pick": "Lakers",
+      "line": null,
+      "price": "-156",
+      "dollars": 1000,
+      "vsUsual": 0.3,
+      "vsUsualAll": 0.8
+     },
+     {
+      "matchup": "Heat at Celtics",
+      "market": "ML",
+      "pick": "Heat",
+      "line": null,
+      "price": "+199",
+      "dollars": 800,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.7
      }
     ]
    }
@@ -145,13 +217,44 @@
   ],
   "CFB": [
    {
+    "id": "aa738b",
+    "gap": 3.8,
+    "overall": "216-188",
+    "sport": "99-74",
+    "returnPct": 9.6,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Wyoming at Tulane",
+      "market": "ML",
+      "pick": "Wyoming",
+      "line": null,
+      "price": "-104",
+      "dollars": 638,
+      "vsUsual": 1,
+      "vsUsualAll": 0.3
+     },
+     {
+      "matchup": "San Diego State at UNLV",
+      "market": "ML",
+      "pick": "UNLV",
+      "line": null,
+      "price": "-156",
+      "dollars": 750,
+      "vsUsual": 1.2,
+      "vsUsualAll": 0.3
+     }
+    ]
+   },
+   {
     "id": "858392",
     "gap": 0.5,
     "overall": "115-82",
     "sport": "63-44",
     "returnPct": 8.2,
     "last10": "1-9",
-    "bettingBig": false,
+    "bettingBig": true,
     "tonight": [
      {
       "matchup": "Wyoming at Tulane",
@@ -159,19 +262,19 @@
       "pick": "Tulane",
       "line": null,
       "price": null,
-      "dollars": 9158,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.8
+      "dollars": 12810,
+      "vsUsual": 1.3,
+      "vsUsualAll": 2.1
      },
      {
       "matchup": "San Diego State at UNLV",
       "market": "SPREAD",
       "pick": "UNLV -3.5",
       "line": -3.5,
-      "price": "+109",
-      "dollars": 2766,
-      "vsUsual": 0.6,
-      "vsUsualAll": 0.9
+      "price": "-104",
+      "dollars": 7373,
+      "vsUsual": 1.5,
+      "vsUsualAll": 2.4
      }
     ]
    }
