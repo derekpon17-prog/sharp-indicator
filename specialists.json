@@ -1,48 +1,17 @@
 {
- "date": "2026-12-24",
- "scannedAt": "2026-12-24T23:02:27.964Z",
+ "date": "2026-12-25",
+ "scannedAt": "2026-12-25T15:33:19.013Z",
  "sports": {
   "NFL": [
    {
-    "id": "45232f",
-    "gap": 23.1,
-    "overall": "67-40",
-    "sport": "12-2",
-    "returnPct": 43.1,
+    "id": "ead6ff",
+    "gap": 14.3,
+    "overall": "66-60",
+    "sport": "12-6",
+    "returnPct": 13.7,
     "last10": "8-2",
     "bettingBig": false,
     "tonight": [
-     {
-      "matchup": "Texans at Eagles",
-      "market": "TOTAL",
-      "pick": "Under 36.5",
-      "line": 36.5,
-      "price": "-117",
-      "dollars": 756,
-      "vsUsual": 0.6,
-      "vsUsualAll": 0.6
-     }
-    ]
-   },
-   {
-    "id": "ead6ff",
-    "gap": 10.5,
-    "overall": "64-59",
-    "sport": "10-6",
-    "returnPct": 9,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Texans at Eagles",
-      "market": "SPREAD",
-      "pick": "Texans +3.5",
-      "line": 3.5,
-      "price": "-488",
-      "dollars": 11509,
-      "vsUsual": 1,
-      "vsUsualAll": 7.5
-     },
      {
       "matchup": "Bengals at Colts",
       "market": "SPREAD",
@@ -50,36 +19,88 @@
       "line": 5.5,
       "price": "+138",
       "dollars": 16489,
-      "vsUsual": 1.4,
+      "vsUsual": 1.3,
       "vsUsualAll": 10.8
      }
     ]
    },
    {
+    "id": "06c80c",
+    "gap": 10.4,
+    "overall": "221-227",
+    "sport": "98-66",
+    "returnPct": 18.8,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Packers at Bears",
+      "market": "SPREAD",
+      "pick": "Packers +2.5",
+      "line": 2.5,
+      "price": "+144",
+      "dollars": 4625,
+      "vsUsual": 0,
+      "vsUsualAll": 0.1
+     },
+     {
+      "matchup": "Packers at Bears",
+      "market": "TOTAL",
+      "pick": "Under",
+      "line": 48.5,
+      "price": "-108",
+      "dollars": 20315,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.3
+     }
+    ]
+   },
+   {
     "id": "7f00bc",
-    "gap": 9,
-    "overall": "113-112",
-    "sport": "29-20",
-    "returnPct": 31.2,
+    "gap": 9.6,
+    "overall": "114-112",
+    "sport": "30-20",
+    "returnPct": 32.2,
     "last10": "4-6",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Texans at Eagles",
+      "matchup": "Packers at Bears",
       "market": "TOTAL",
-      "pick": "Under 36.5",
-      "line": null,
-      "price": null,
-      "dollars": 3535,
-      "vsUsual": 0.7,
-      "vsUsualAll": 1.3
+      "pick": "Under",
+      "line": 46.5,
+      "price": "+122",
+      "dollars": 2700,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.8
+     }
+    ]
+   },
+   {
+    "id": "9214c2",
+    "gap": 5,
+    "overall": "471-467",
+    "sport": "58-47",
+    "returnPct": 11,
+    "last10": "8-2",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Jaguars at Cowboys",
+      "market": "SPREAD",
+      "pick": "Cowboys +3.5",
+      "line": 3.5,
+      "price": "-100",
+      "dollars": 500,
+      "vsUsual": 2.3,
+      "vsUsualAll": 0.5
      }
     ]
    },
    {
     "id": "579e12",
-    "gap": 2.8,
-    "overall": "419-382",
+    "gap": 2.9,
+    "overall": "420-384",
     "sport": "59-48",
     "returnPct": 4.5,
     "last10": "7-3",
@@ -96,69 +117,101 @@
       "vsUsualAll": 3.1
      }
     ]
-   },
-   {
-    "id": "bc44b0",
-    "gap": 2.2,
-    "overall": "436-352",
-    "sport": "38-28",
-    "returnPct": 12,
-    "last10": "6-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Rams at Seahawks",
-      "market": "SPREAD",
-      "pick": "Rams +4.5",
-      "line": 4.5,
-      "price": "+108",
-      "dollars": 800,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.5
-     },
-     {
-      "matchup": "Texans at Eagles",
-      "market": "SPREAD",
-      "pick": "Eagles",
-      "line": 7.5,
-      "price": "-122",
-      "dollars": 1822,
-      "vsUsual": 0.3,
-      "vsUsualAll": 1.1
-     },
-     {
-      "matchup": "Texans at Eagles",
-      "market": "TOTAL",
-      "pick": "Over 36.5",
-      "line": 36.5,
-      "price": "+100",
-      "dollars": 757,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.4
-     },
-     {
-      "matchup": "Bengals at Colts",
-      "market": "ML",
-      "pick": "Bengals",
-      "line": null,
-      "price": "-300",
-      "dollars": 1308,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.8
-     }
-    ]
    }
   ],
   "NBA": [
    {
+    "id": "7971bd",
+    "gap": 10,
+    "overall": "24-11",
+    "sport": "11-3",
+    "returnPct": 41.9,
+    "last10": "8-2",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "76ers at Lakers",
+      "market": "ML",
+      "pick": "Lakers",
+      "line": null,
+      "price": "+104",
+      "dollars": 980,
+      "vsUsual": 0.4,
+      "vsUsualAll": 0.3
+     }
+    ]
+   },
+   {
+    "id": "89298f",
+    "gap": 9.5,
+    "overall": "13-8",
+    "sport": "10-4",
+    "returnPct": 7.2,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Spurs at Knicks",
+      "market": "ML",
+      "pick": "Spurs",
+      "line": null,
+      "price": "-186",
+      "dollars": 2527,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.1
+     }
+    ]
+   },
+   {
+    "id": "4340db",
+    "gap": 6.5,
+    "overall": "8-6",
+    "sport": "7-4",
+    "returnPct": 11.9,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Nuggets at Warriors",
+      "market": "ML",
+      "pick": "Warriors",
+      "line": null,
+      "price": "+150",
+      "dollars": 5000,
+      "vsUsual": 0.6,
+      "vsUsualAll": 1.1
+     },
+     {
+      "matchup": "Nuggets at Warriors",
+      "market": "SPREAD",
+      "pick": "Warriors +3.5",
+      "line": 3.5,
+      "price": "+104",
+      "dollars": 4900,
+      "vsUsual": 0.6,
+      "vsUsualAll": 1
+     }
+    ]
+   },
+   {
     "id": "bc44b0",
     "gap": 4.1,
-    "overall": "436-352",
+    "overall": "437-353",
     "sport": "79-54",
     "returnPct": 3.6,
     "last10": "4-6",
     "bettingBig": false,
     "tonight": [
+     {
+      "matchup": "Spurs at Knicks",
+      "market": "TOTAL",
+      "pick": "Under 213.5",
+      "line": 213.5,
+      "price": "-104",
+      "dollars": 5805,
+      "vsUsual": 1.3,
+      "vsUsualAll": 3.4
+     },
      {
       "matchup": "Heat at Celtics",
       "market": "SPREAD",
@@ -168,6 +221,27 @@
       "dollars": 563,
       "vsUsual": 0.1,
       "vsUsualAll": 0.3
+     }
+    ]
+   },
+   {
+    "id": "a0cff6",
+    "gap": 2.5,
+    "overall": "1211-1080",
+    "sport": "620-500",
+    "returnPct": 3.8,
+    "last10": "7-3",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Spurs at Knicks",
+      "market": "ML",
+      "pick": "Spurs",
+      "line": null,
+      "price": "-190",
+      "dollars": 3231,
+      "vsUsual": 4.5,
+      "vsUsualAll": 1.1
      }
     ]
    }
@@ -187,96 +261,10 @@
       "market": "ML",
       "pick": "Minnesota Wild",
       "line": null,
-      "price": "-194",
-      "dollars": 573,
+      "price": "-193",
+      "dollars": 587,
       "vsUsual": 1,
       "vsUsualAll": 0.3
-     }
-    ]
-   }
-  ],
-  "CFB": [
-   {
-    "id": "aa738b",
-    "gap": 3.8,
-    "overall": "216-188",
-    "sport": "99-74",
-    "returnPct": 9.6,
-    "last10": "6-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "San Diego State at UNLV",
-      "market": "ML",
-      "pick": "UNLV",
-      "line": null,
-      "price": "-156",
-      "dollars": 750,
-      "vsUsual": 1.2,
-      "vsUsualAll": 0.3
-     }
-    ]
-   },
-   {
-    "id": "70be3f",
-    "gap": 2.5,
-    "overall": "790-638",
-    "sport": "52-38",
-    "returnPct": 25.6,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "San Diego State at UNLV",
-      "market": "SPREAD",
-      "pick": "UNLV -4.5",
-      "line": -4.5,
-      "price": "-113",
-      "dollars": 1060,
-      "vsUsual": 1.2,
-      "vsUsualAll": 18.3
-     }
-    ]
-   },
-   {
-    "id": "4c8ed9",
-    "gap": 2.5,
-    "overall": "540-466",
-    "sport": "91-71",
-    "returnPct": 11.5,
-    "last10": "4-6",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "San Diego State at UNLV",
-      "market": "SPREAD",
-      "pick": "San Diego State +2.5",
-      "line": 2.5,
-      "price": "+186",
-      "dollars": 3500,
-      "vsUsual": 3.5,
-      "vsUsualAll": 15.8
-     }
-    ]
-   },
-   {
-    "id": "858392",
-    "gap": 0.5,
-    "overall": "115-82",
-    "sport": "63-44",
-    "returnPct": 8.2,
-    "last10": "1-9",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "San Diego State at UNLV",
-      "market": "SPREAD",
-      "pick": "UNLV -4.5",
-      "line": null,
-      "price": null,
-      "dollars": 10451,
-      "vsUsual": 1.5,
-      "vsUsualAll": 2.5
      }
     ]
    }
