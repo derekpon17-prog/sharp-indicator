@@ -11,12 +11,14 @@
    "firstPrice": "-108",
    "tags": [
     "STRONG_UNOPPOSED",
-    "SIZED_UP"
+    "SIZED_UP",
+    "STRONG_VS_STRONG",
+    "SIZED_2X"
    ],
-   "maxVsUsual": 1.1,
-   "maxDollars": 20315,
-   "opposedSeen": false,
-   "snapshots": 2
+   "maxVsUsual": 2.4,
+   "maxDollars": 175813,
+   "opposedSeen": true,
+   "snapshots": 5
   },
   "Packers at Bears|SPREAD|Packers +2.5": {
    "sport": "NFL",
@@ -48,7 +50,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 4609,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Spurs at Knicks|TOTAL|Over 213.5": {
    "sport": "NBA",
@@ -80,7 +82,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 2035,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "76ers at Lakers|ML|Lakers": {
    "sport": "NBA",
@@ -97,7 +99,7 @@
    "maxVsUsual": 1.5,
    "maxDollars": 1175,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Patriots at Jets|ML|Jets": {
    "sport": "NFL",
@@ -108,12 +110,13 @@
    "firstSeenAt": "2026-12-25T15:46:45.537Z",
    "firstPrice": "-144",
    "tags": [
-    "STRONG_UNOPPOSED"
+    "STRONG_UNOPPOSED",
+    "STRONG_VS_WEAK"
    ],
    "maxVsUsual": 0.1,
    "maxDollars": 1045,
-   "opposedSeen": false,
-   "snapshots": 1
+   "opposedSeen": true,
+   "snapshots": 2
   },
   "Spurs at Knicks|ML|Spurs": {
    "sport": "NBA",
@@ -130,7 +133,7 @@
    "maxVsUsual": 4.5,
    "maxDollars": 3231,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Bills at Broncos|ML|Bills": {
    "sport": "NFL",
@@ -142,12 +145,14 @@
    "firstPrice": "-163",
    "tags": [
     "SIZED_2X",
-    "SIZED_15X"
+    "SIZED_15X",
+    "STRONG_VS_OTHER",
+    "SIZED_UP"
    ],
    "maxVsUsual": 3.3,
-   "maxDollars": 6223,
-   "opposedSeen": false,
-   "snapshots": 2
+   "maxDollars": 24996,
+   "opposedSeen": true,
+   "snapshots": 7
   },
   "Buccaneers at Falcons|SPREAD|Buccaneers -2.5": {
    "sport": "NFL",
@@ -163,7 +168,7 @@
    "maxVsUsual": 1.8,
    "maxDollars": 1951,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Spurs at Knicks|TOTAL|Under 213.5": {
    "sport": "NBA",
@@ -196,6 +201,105 @@
    "maxVsUsual": 1.3,
    "maxDollars": 16489,
    "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Packers at Bears|SPREAD|Packers": {
+   "sport": "NFL",
+   "matchup": "Packers at Bears",
+   "market": "SPREAD",
+   "pick": "Packers",
+   "kickoffEt": "Fri, Dec 25, 1:03 PM",
+   "firstSeenAt": "2026-12-25T18:52:40.240Z",
+   "firstPrice": null,
+   "tags": [
+    "STRONG_VS_WEAK",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 34945,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Packers at Bears|TOTAL|Over 46.5": {
+   "sport": "NFL",
+   "matchup": "Packers at Bears",
+   "market": "TOTAL",
+   "pick": "Over 46.5",
+   "kickoffEt": "Fri, Dec 25, 1:03 PM",
+   "firstSeenAt": "2026-12-25T18:52:40.240Z",
+   "firstPrice": "-117",
+   "tags": [
+    "STRONG_VS_STRONG",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 19996,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Pacers at Jazz|ML|Jazz": {
+   "sport": "NBA",
+   "matchup": "Pacers at Jazz",
+   "market": "ML",
+   "pick": "Jazz",
+   "kickoffEt": null,
+   "firstSeenAt": "2026-12-25T18:52:40.240Z",
+   "firstPrice": "+144",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 1025,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Spurs at Knicks|SPREAD|Spurs -4.5": {
+   "sport": "NBA",
+   "matchup": "Spurs at Knicks",
+   "market": "SPREAD",
+   "pick": "Spurs -4.5",
+   "kickoffEt": "Fri, Dec 25, 12:11 PM",
+   "firstSeenAt": "2026-12-25T18:52:40.240Z",
+   "firstPrice": "-264",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.7,
+   "maxDollars": 14500,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Packers at Bears|ML|Bears": {
+   "sport": "NFL",
+   "matchup": "Packers at Bears",
+   "market": "ML",
+   "pick": "Bears",
+   "kickoffEt": "Fri, Dec 25, 1:03 PM",
+   "firstSeenAt": "2026-12-25T18:52:40.240Z",
+   "firstPrice": "-163",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 41333,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Packers at Bears|SPREAD|Bears": {
+   "sport": "NFL",
+   "matchup": "Packers at Bears",
+   "market": "SPREAD",
+   "pick": "Bears",
+   "kickoffEt": "Fri, Dec 25, 1:03 PM",
+   "firstSeenAt": "2026-12-25T18:52:40.240Z",
+   "firstPrice": "+138",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 5623,
+   "opposedSeen": true,
    "snapshots": 1
   }
  }

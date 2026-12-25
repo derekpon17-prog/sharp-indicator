@@ -1,8 +1,60 @@
 {
  "date": "2026-12-25",
- "scannedAt": "2026-12-25T15:33:19.013Z",
+ "scannedAt": "2026-12-25T18:35:24.968Z",
  "sports": {
   "NFL": [
+   {
+    "id": "45232f",
+    "gap": 23.7,
+    "overall": "68-40",
+    "sport": "13-2",
+    "returnPct": 44.9,
+    "last10": "8-2",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Packers at Bears",
+      "market": "SPREAD",
+      "pick": "Packers",
+      "line": 3.5,
+      "price": "-117",
+      "dollars": 1512,
+      "vsUsual": 1.3,
+      "vsUsualAll": 1.1
+     },
+     {
+      "matchup": "Bills at Broncos",
+      "market": "SPREAD",
+      "pick": "Broncos",
+      "line": 3.5,
+      "price": "-122",
+      "dollars": 770,
+      "vsUsual": 0.7,
+      "vsUsualAll": 0.6
+     }
+    ]
+   },
+   {
+    "id": "c9212e",
+    "gap": 17.8,
+    "overall": "17-21",
+    "sport": "5-3",
+    "returnPct": 25.1,
+    "last10": "5-3",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Packers at Bears",
+      "market": "TOTAL",
+      "pick": "Under",
+      "line": 48.5,
+      "price": "-122",
+      "dollars": 3437,
+      "vsUsual": 2.4,
+      "vsUsualAll": 2.3
+     }
+    ]
+   },
    {
     "id": "ead6ff",
     "gap": 14.3,
@@ -13,6 +65,16 @@
     "bettingBig": false,
     "tonight": [
      {
+      "matchup": "Packers at Bears",
+      "market": "SPREAD",
+      "pick": "Bears",
+      "line": 3.5,
+      "price": "-285",
+      "dollars": 7952,
+      "vsUsual": 0.6,
+      "vsUsualAll": 5.2
+     },
+     {
       "matchup": "Bengals at Colts",
       "market": "SPREAD",
       "pick": "Colts +5.5",
@@ -21,6 +83,37 @@
       "dollars": 16489,
       "vsUsual": 1.3,
       "vsUsualAll": 10.8
+     }
+    ]
+   },
+   {
+    "id": "67f462",
+    "gap": 10.5,
+    "overall": "110-97",
+    "sport": "7-4",
+    "returnPct": 23.7,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Packers at Bears",
+      "market": "ML",
+      "pick": "Packers",
+      "line": null,
+      "price": "+156",
+      "dollars": 19995,
+      "vsUsual": 0.9,
+      "vsUsualAll": 2.2
+     },
+     {
+      "matchup": "Bills at Broncos",
+      "market": "ML",
+      "pick": "Bills",
+      "line": null,
+      "price": "-163",
+      "dollars": 24996,
+      "vsUsual": 1.2,
+      "vsUsualAll": 2.7
      }
     ]
    },
@@ -36,85 +129,22 @@
      {
       "matchup": "Packers at Bears",
       "market": "SPREAD",
-      "pick": "Packers +2.5",
-      "line": 2.5,
-      "price": "+144",
-      "dollars": 4625,
-      "vsUsual": 0,
-      "vsUsualAll": 0.1
+      "pick": "Packers",
+      "line": null,
+      "price": null,
+      "dollars": 33433,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.5
      },
      {
       "matchup": "Packers at Bears",
       "market": "TOTAL",
       "pick": "Under",
-      "line": 48.5,
-      "price": "-108",
-      "dollars": 20315,
-      "vsUsual": 0.1,
-      "vsUsualAll": 0.3
-     }
-    ]
-   },
-   {
-    "id": "7f00bc",
-    "gap": 9.6,
-    "overall": "114-112",
-    "sport": "30-20",
-    "returnPct": 32.2,
-    "last10": "4-6",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Packers at Bears",
-      "market": "TOTAL",
-      "pick": "Under",
-      "line": 46.5,
-      "price": "+122",
-      "dollars": 2700,
-      "vsUsual": 1.1,
-      "vsUsualAll": 1.8
-     }
-    ]
-   },
-   {
-    "id": "9214c2",
-    "gap": 5,
-    "overall": "471-467",
-    "sport": "58-47",
-    "returnPct": 11,
-    "last10": "8-2",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Jaguars at Cowboys",
-      "market": "SPREAD",
-      "pick": "Cowboys +3.5",
-      "line": 3.5,
-      "price": "-100",
-      "dollars": 500,
-      "vsUsual": 2.3,
-      "vsUsualAll": 0.5
-     }
-    ]
-   },
-   {
-    "id": "579e12",
-    "gap": 2.9,
-    "overall": "420-384",
-    "sport": "59-48",
-    "returnPct": 4.5,
-    "last10": "7-3",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Buccaneers at Falcons",
-      "market": "SPREAD",
-      "pick": "Buccaneers -2.5",
-      "line": -2.5,
-      "price": "-108",
-      "dollars": 1951,
-      "vsUsual": 1.8,
-      "vsUsualAll": 3.1
+      "line": null,
+      "price": null,
+      "dollars": 172376,
+      "vsUsual": 0.5,
+      "vsUsualAll": 1.4
      }
     ]
    }
@@ -169,8 +199,18 @@
     "sport": "7-4",
     "returnPct": 11.9,
     "last10": "6-4",
-    "bettingBig": false,
+    "bettingBig": true,
     "tonight": [
+     {
+      "matchup": "Spurs at Knicks",
+      "market": "SPREAD",
+      "pick": "Spurs -4.5",
+      "line": -4.5,
+      "price": "-264",
+      "dollars": 14500,
+      "vsUsual": 1.7,
+      "vsUsualAll": 3.1
+     },
      {
       "matchup": "Nuggets at Warriors",
       "market": "ML",
@@ -203,45 +243,45 @@
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Spurs at Knicks",
-      "market": "TOTAL",
-      "pick": "Under 213.5",
-      "line": 213.5,
-      "price": "-104",
-      "dollars": 5805,
-      "vsUsual": 1.3,
-      "vsUsualAll": 3.4
-     },
-     {
       "matchup": "Heat at Celtics",
       "market": "SPREAD",
-      "pick": "Heat +4.5",
+      "pick": "Heat",
       "line": 4.5,
       "price": "+127",
       "dollars": 563,
       "vsUsual": 0.1,
       "vsUsualAll": 0.3
+     },
+     {
+      "matchup": "Thunder at Timberwolves",
+      "market": "TOTAL",
+      "pick": "Over 223.5",
+      "line": 223.5,
+      "price": "+104",
+      "dollars": 850,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.5
      }
     ]
    },
    {
-    "id": "a0cff6",
-    "gap": 2.5,
-    "overall": "1211-1080",
-    "sport": "620-500",
-    "returnPct": 3.8,
-    "last10": "7-3",
-    "bettingBig": true,
+    "id": "10395c",
+    "gap": 3.5,
+    "overall": "72-68",
+    "sport": "61-50",
+    "returnPct": 13.1,
+    "last10": "6-4",
+    "bettingBig": false,
     "tonight": [
      {
       "matchup": "Spurs at Knicks",
-      "market": "ML",
-      "pick": "Spurs",
-      "line": null,
-      "price": "-190",
-      "dollars": 3231,
-      "vsUsual": 4.5,
-      "vsUsualAll": 1.1
+      "market": "SPREAD",
+      "pick": "Spurs -4.5",
+      "line": -4.5,
+      "price": "-104",
+      "dollars": 1000,
+      "vsUsual": 0.3,
+      "vsUsualAll": 0.8
      }
     ]
    }
@@ -262,7 +302,7 @@
       "pick": "Minnesota Wild",
       "line": null,
       "price": "-193",
-      "dollars": 587,
+      "dollars": 595,
       "vsUsual": 1,
       "vsUsualAll": 0.3
      }
