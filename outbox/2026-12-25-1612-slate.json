@@ -1,0 +1,288 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Signals - Fri Dec 25 slate** - 3 games left (OKC@MIN, LAR@SEA, DEN@GS), Pinnacle Strong and sharp wallet sides",
+ "slate": {
+  "title": "Friday slate, games from 7:00pm CT",
+  "stamp": "FRI DEC 25 - 4:12PM",
+  "sources": "Pinnacle 4:08pm CT (Betting Insider) - Vegas 4:15pm CT (NFL, NBA) - SharpFlow 3:59pm CT",
+  "sf_current": true,
+  "footer": "Full-game spread, ML and total only. Games already started or finished (PHI@LAL 4:00pm CT, BUF@DEN, MIA@BOS, SA@NY, GB@CHI) are not carded. Betting Insider times matched Central (checked against SharpFlow kickoffs). No NHL, college or MLB games today. SharpFlow wallet size lookups were skipped this run (size gate fails open). Grading was not run (ESPN blocked by the network policy), so there is no returns or tier record block. SuperContest not read.",
+  "rows": [
+   {
+    "date": "2026-12-25",
+    "sport": "NFL",
+    "game": "LAR@SEA",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 38,
+    "price": -109,
+    "bet": "Under 38",
+    "matchup": "NFL - LAR @ SEA - 7:15pm CT",
+    "start_ct": "7:15pm CT",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_80",
+     "VEGAS_ALL",
+     "VEGAS_70"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 83,
+    "sf_site_rec": {
+     "label": "NFL TOTALS",
+     "record": "17-15",
+     "units": "+4.9u",
+     "c": "grey"
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "sport": "NFL",
+    "game": "LAR@SEA",
+    "market": "ML",
+    "side": "LAR",
+    "line": null,
+    "price": 171,
+    "bet": "LAR ML",
+    "matchup": "NFL - LAR @ SEA - 7:15pm CT",
+    "start_ct": "7:15pm CT",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_STABLE",
+     "VEGAS_ALL"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Stable",
+    "vegas_strength": 55,
+    "notes": "SharpFlow ticket Rams ML +186 $723 (one wallet, 12-1 NFL, last 10 10-0) is below the flags threshold, shown here as a note only. Wallets on SEA total $2,000 (spread), under the $5K mixed line.",
+    "sf_site_rec": {
+     "label": "NFL ML",
+     "record": "43-37",
+     "units": "-8.8u",
+     "c": "red",
+     "tier": "D"
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "sport": "NFL",
+    "game": "LAR@SEA",
+    "market": "SPREAD",
+    "side": "LAR",
+    "line": 4,
+    "price": -110,
+    "bet": "LAR +4",
+    "matchup": "NFL - LAR @ SEA - 7:15pm CT",
+    "start_ct": "7:15pm CT",
+    "first_seen": "16:10",
+    "buckets": [
+     "VEGAS_ALL",
+     "SF_CALLED"
+    ],
+    "vegas_strength": 16,
+    "sf_dollars": 6091,
+    "sf_team": 6814,
+    "sf_opp": 2000,
+    "sf_wallets": 2,
+    "sf_max_vs_usual": 1.8,
+    "sf_size": "1.5x and up",
+    "sf_mkt_rec": "5-4",
+    "sf_mkt_roi": 24.8,
+    "sf_l30_roi": 37,
+    "sf_first_price": 102,
+    "sf_snapshot": "15:59",
+    "notes": "Pinnacle has LAR +4 at Lean (not Strong). SharpFlow tickets are Rams +3.5 +102 ($5,291) and Rams +4.5 +108 ($800); Vegas strength is the Rams +4.0 row (16).",
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "22-22",
+     "units": "-3.4u",
+     "c": "red"
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "sport": "NFL",
+    "game": "LAR@SEA",
+    "market": "SPREAD",
+    "side": "SEA",
+    "line": -2.5,
+    "price": -144,
+    "bet": "SEA -2.5",
+    "matchup": "NFL - LAR @ SEA - 7:15pm CT",
+    "start_ct": "7:15pm CT",
+    "first_seen": "16:10",
+    "buckets": [
+     "SF_CALLED"
+    ],
+    "sf_dollars": 2000,
+    "sf_team": 2000,
+    "sf_opp": 6091,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 1.9,
+    "sf_size": "1.5x and up",
+    "sf_mkt_rec": "31-21",
+    "sf_mkt_roi": 4.9,
+    "sf_l30_roi": 8.3,
+    "sf_first_price": -144,
+    "sf_snapshot": "15:59",
+    "sf_site_rec": {
+     "label": "NFL SPREAD",
+     "record": "22-22",
+     "units": "-3.4u",
+     "c": "red"
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "sport": "NBA",
+    "game": "OKC@MIN",
+    "market": "SPREAD",
+    "side": "OKC",
+    "line": 4.5,
+    "price": -111,
+    "bet": "OKC +4.5",
+    "matchup": "NBA - OKC @ MIN - 7:00pm CT",
+    "start_ct": "7:00pm CT",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED",
+     "VEGAS_ALL"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Flipped",
+    "vegas_strength": 39,
+    "sf_site_rec": {
+     "label": "NBA SPREAD",
+     "record": "38-37",
+     "units": "-6.4u",
+     "c": "red"
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "sport": "NBA",
+    "game": "OKC@MIN",
+    "market": "ML",
+    "side": "OKC",
+    "line": null,
+    "price": 151,
+    "bet": "OKC ML",
+    "matchup": "NBA - OKC @ MIN - 7:00pm CT",
+    "start_ct": "7:00pm CT",
+    "first_seen": "16:10",
+    "buckets": [
+     "PIN_STRONG",
+     "PIN_FLIPPED",
+     "VEGAS_ALL"
+    ],
+    "pin_tier": "Strong",
+    "pin_status": "Flipped",
+    "vegas_strength": 61,
+    "sf_site_rec": {
+     "label": "NBA ML",
+     "record": "119-56",
+     "units": "+74.6u",
+     "c": "green",
+     "tier": "S"
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "sport": "NBA",
+    "game": "DEN@GS",
+    "market": "TOTAL",
+    "side": "Under",
+    "line": 236,
+    "price": -110,
+    "bet": "Under 236",
+    "matchup": "NBA - DEN @ GS - 9:30pm CT",
+    "start_ct": "9:30pm CT",
+    "first_seen": "16:10",
+    "buckets": [
+     "VEGAS_ALL"
+    ],
+    "vegas_strength": 35,
+    "notes": "Pinnacle has Under 236 at Lean, flipped earlier (not Strong). One SharpFlow wallet is on Over 235.5 (+105, $735, 0.9x usual, 22-23 in NBA totals), thin and cold.",
+    "sf_site_rec": {
+     "label": "NBA TOTALS",
+     "record": "19-25",
+     "units": "-19.0u",
+     "c": "red"
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "sport": "NBA",
+    "game": "DEN@GS",
+    "market": "ML",
+    "side": "GS",
+    "line": null,
+    "price": 150,
+    "bet": "GS ML",
+    "matchup": "NBA - DEN @ GS - 9:30pm CT",
+    "start_ct": "9:30pm CT",
+    "first_seen": "16:10",
+    "buckets": [
+     "SF_CALLED"
+    ],
+    "sf_dollars": 5000,
+    "sf_team": 5000,
+    "sf_opp": 0,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 0.6,
+    "sf_size": "0.5x",
+    "sf_mkt_rec": "3-1",
+    "sf_mkt_roi": 50.5,
+    "sf_l30_roi": 11.9,
+    "sf_first_price": 150,
+    "sf_snapshot": "15:59",
+    "notes": "One wallet, 3-1 in NBA ML (under 5 bets, thin). Pinnacle leans DEN ML -184 (Lean), so Pinnacle is on the other side.",
+    "sf_site_rec": {
+     "label": "NBA ML",
+     "record": "119-56",
+     "units": "+74.6u",
+     "c": "green",
+     "tier": "S"
+    }
+   },
+   {
+    "date": "2026-12-25",
+    "sport": "NBA",
+    "game": "DEN@GS",
+    "market": "SPREAD",
+    "side": "GS",
+    "line": 3.5,
+    "price": 104,
+    "bet": "GS +3.5",
+    "matchup": "NBA - DEN @ GS - 9:30pm CT",
+    "start_ct": "9:30pm CT",
+    "first_seen": "16:10",
+    "buckets": [
+     "SF_CALLED"
+    ],
+    "sf_dollars": 4900,
+    "sf_team": 5000,
+    "sf_opp": 0,
+    "sf_wallets": 1,
+    "sf_max_vs_usual": 0.6,
+    "sf_size": "0.5x",
+    "sf_mkt_rec": "1-2",
+    "sf_mkt_roi": -54.5,
+    "sf_l30_roi": 11.9,
+    "sf_first_price": 104,
+    "sf_snapshot": "15:59",
+    "notes": "Same wallet as GS ML, but 1-2 and -54.5% ROI in NBA spreads: cold in this market, not counted as sharp. Pinnacle spread: no lean.",
+    "sf_site_rec": {
+     "label": "NBA SPREAD",
+     "record": "38-37",
+     "units": "-6.4u",
+     "c": "red"
+    }
+   }
+  ]
+ }
+}
