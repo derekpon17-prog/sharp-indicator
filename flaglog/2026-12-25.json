@@ -50,7 +50,7 @@
    "maxVsUsual": 0.6,
    "maxDollars": 4609,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Spurs at Knicks|TOTAL|Over 213.5": {
    "sport": "NBA",
@@ -82,7 +82,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 2035,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "76ers at Lakers|ML|Lakers": {
    "sport": "NBA",
@@ -94,12 +94,13 @@
    "firstPrice": "+107",
    "tags": [
     "STRONG_UNOPPOSED",
-    "SIZED_15X"
+    "SIZED_15X",
+    "STRONG_VS_WEAK"
    ],
    "maxVsUsual": 1.5,
    "maxDollars": 1175,
-   "opposedSeen": false,
-   "snapshots": 4
+   "opposedSeen": true,
+   "snapshots": 6
   },
   "Patriots at Jets|ML|Jets": {
    "sport": "NFL",
@@ -116,7 +117,7 @@
    "maxVsUsual": 0.1,
    "maxDollars": 1045,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Spurs at Knicks|ML|Spurs": {
    "sport": "NBA",
@@ -149,10 +150,10 @@
     "STRONG_VS_OTHER",
     "SIZED_UP"
    ],
-   "maxVsUsual": 3.3,
+   "maxVsUsual": 3.6,
    "maxDollars": 24996,
    "opposedSeen": true,
-   "snapshots": 7
+   "snapshots": 12
   },
   "Buccaneers at Falcons|SPREAD|Buccaneers -2.5": {
    "sport": "NFL",
@@ -168,7 +169,7 @@
    "maxVsUsual": 1.8,
    "maxDollars": 1951,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Spurs at Knicks|TOTAL|Under 213.5": {
    "sport": "NBA",
@@ -201,7 +202,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 16489,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Packers at Bears|SPREAD|Packers": {
    "sport": "NFL",
@@ -252,7 +253,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1025,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Spurs at Knicks|SPREAD|Spurs -4.5": {
    "sport": "NBA",
@@ -300,6 +301,139 @@
    "maxVsUsual": 1.1,
    "maxDollars": 5623,
    "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Bills at Broncos|SPREAD|Broncos": {
+   "sport": "NFL",
+   "matchup": "Bills at Broncos",
+   "market": "SPREAD",
+   "pick": "Broncos",
+   "kickoffEt": "Fri, Dec 25, 4:40 PM",
+   "firstSeenAt": "2026-12-25T22:08:11.842Z",
+   "firstPrice": null,
+   "tags": [
+    "STRONG_VS_STRONG",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 282164,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Bills at Broncos|TOTAL|Under 52.5": {
+   "sport": "NFL",
+   "matchup": "Bills at Broncos",
+   "market": "TOTAL",
+   "pick": "Under 52.5",
+   "kickoffEt": "Fri, Dec 25, 4:40 PM",
+   "firstSeenAt": "2026-12-25T22:08:11.842Z",
+   "firstPrice": "+111",
+   "tags": [
+    "STRONG_VS_STRONG"
+   ],
+   "maxVsUsual": 0.8,
+   "maxDollars": 147189,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Bills at Broncos|SPREAD|Bills -2.5": {
+   "sport": "NFL",
+   "matchup": "Bills at Broncos",
+   "market": "SPREAD",
+   "pick": "Bills -2.5",
+   "kickoffEt": "Fri, Dec 25, 4:40 PM",
+   "firstSeenAt": "2026-12-25T22:08:11.842Z",
+   "firstPrice": "-122",
+   "tags": [
+    "STRONG_VS_STRONG",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.2,
+   "maxDollars": 129667,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Bills at Broncos|TOTAL|Over 52.5": {
+   "sport": "NFL",
+   "matchup": "Bills at Broncos",
+   "market": "TOTAL",
+   "pick": "Over 52.5",
+   "kickoffEt": "Fri, Dec 25, 4:40 PM",
+   "firstSeenAt": "2026-12-25T22:08:11.842Z",
+   "firstPrice": "-111",
+   "tags": [
+    "STRONG_VS_STRONG",
+    "SIZED_2X",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 6.4,
+   "maxDollars": 15076,
+   "opposedSeen": true,
+   "snapshots": 3
+  },
+  "Rams at Seahawks|SPREAD|Rams": {
+   "sport": "NFL",
+   "matchup": "Rams at Seahawks",
+   "market": "SPREAD",
+   "pick": "Rams",
+   "kickoffEt": "Fri, Dec 25, 8:15 PM",
+   "firstSeenAt": "2026-12-25T22:08:11.842Z",
+   "firstPrice": "+102",
+   "tags": [
+    "STRONG_VS_OTHER",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.8,
+   "maxDollars": 5291,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Rams at Seahawks|SPREAD|Seahawks -2.5": {
+   "sport": "NFL",
+   "matchup": "Rams at Seahawks",
+   "market": "SPREAD",
+   "pick": "Seahawks -2.5",
+   "kickoffEt": "Fri, Dec 25, 8:15 PM",
+   "firstSeenAt": "2026-12-25T22:08:11.842Z",
+   "firstPrice": "-144",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.9,
+   "maxDollars": 2000,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Bills at Broncos|ML|Broncos": {
+   "sport": "NFL",
+   "matchup": "Bills at Broncos",
+   "market": "ML",
+   "pick": "Broncos",
+   "kickoffEt": "Fri, Dec 25, 4:40 PM",
+   "firstSeenAt": "2026-12-25T22:08:11.842Z",
+   "firstPrice": "+156",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.7,
+   "maxDollars": 316150,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "76ers at Lakers|SPREAD|76ers": {
+   "sport": "NBA",
+   "matchup": "76ers at Lakers",
+   "market": "SPREAD",
+   "pick": "76ers",
+   "kickoffEt": "Fri, Dec 25, 5:00 PM",
+   "firstSeenAt": "2026-12-25T22:08:11.842Z",
+   "firstPrice": "+108",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.6,
+   "maxDollars": 9600,
+   "opposedSeen": false,
    "snapshots": 1
   }
  }
