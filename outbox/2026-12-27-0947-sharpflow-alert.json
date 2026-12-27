@@ -1,0 +1,181 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow alert** - 1 new sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow2",
+   "brand": "SHARP FLOW ALERT",
+   "title": "New sharp money",
+   "subtitle": "Positive market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 9:36am CT",
+   "sections": [
+    {
+     "heading": "NFL - 3:25PM CT",
+     "picks": [
+      {
+       "eyebrow": "49ers at Chiefs",
+       "time": "3:25pm CT",
+       "tag": {
+        "t": "EDGE - Under",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "PLAY - Under 46.5 +113",
+       "price": "+113",
+       "for": {
+        "team": "Under",
+        "rows": [
+         {
+          "team": "Under",
+          "wallet": "BreakTheBank #06c80c",
+          "wid": "06c80c",
+          "market": "UNDER 46.5",
+          "mk": "TOTAL",
+          "record": "22-7",
+          "roi": 56.7,
+          "dollars": 280229,
+          "note": "0.8x usual, L10 7-3",
+          "recs": [
+           {
+            "label": "NFL - ALL BETS",
+            "value": "101-68 (+18% ROI)"
+           },
+           {
+            "label": "NFL TOTALS - ALL BETS",
+            "value": "22-7 (+57% ROI) | last 30 days 8-3 (+61%)"
+           },
+           {
+            "label": "AT THIS SIZE (0.5x)",
+            "value": "18-16 (53%, 34 bets) - needs 55% at this price, not a recommendation"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN NFL",
+            "value": "22-14 (36 bets) | last 30 days 4-1 (5)",
+            "tag": {
+             "t": "not a press tonight (0.8x)",
+             "c": "grey"
+            }
+           }
+          ],
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NFL TOTAL · all-time record"
+         },
+         {
+          "team": "Under",
+          "wallet": "H #7f00bc",
+          "wid": "7f00bc",
+          "market": "UNDER 46.5 +113",
+          "mk": "TOTAL",
+          "record": "11-4",
+          "roi": 38,
+          "dollars": 2820,
+          "note": "1.1x usual, L10 4-6",
+          "recs": [
+           {
+            "label": "NFL - ALL BETS",
+            "value": "31-20 (+34% ROI)"
+           },
+           {
+            "label": "NFL TOTALS - ALL BETS",
+            "value": "11-4 (+38% ROI) | last 30 days 4-0 (+111%)"
+           },
+           {
+            "label": "AT THIS SIZE (1x)",
+            "value": "18-10 (64%, 28 bets)"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN NFL",
+            "value": "1-0 (1 bets, thin)",
+            "tag": {
+             "t": "not a press tonight (1.1x)",
+             "c": "grey"
+            }
+           }
+          ],
+          "status": {
+           "t": "GOOD",
+           "c": "green"
+          },
+          "same": null,
+          "recLabel": "NFL TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "Over",
+        "rows": [
+         {
+          "team": "Over",
+          "wallet": "omnibus-076daa #388d4c",
+          "wid": "388d4c",
+          "market": "OVER 48.5 +122",
+          "mk": "TOTAL",
+          "record": "2-2",
+          "roi": -84.1,
+          "dollars": 112463,
+          "note": "19.0x usual, only 4 bets here",
+          "recs": [
+           {
+            "label": "NFL - ALL BETS",
+            "value": "9-4 (+29% ROI)"
+           },
+           {
+            "label": "NFL TOTALS - ALL BETS",
+            "value": "2-2 (-84% ROI) | last 30 days 2-0 (+103%)"
+           },
+           {
+            "label": "AT THIS SIZE (1.5x+)",
+            "value": "size record unknown"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN NFL",
+            "value": "1-1 (2 bets, thin) | last 30 days 1-0 (1)",
+            "tag": {
+             "t": "PRESSING TONIGHT 19.0x",
+             "c": "orange"
+            }
+           }
+          ],
+          "status": {
+           "t": "THIN - 4 bets here - not counted",
+           "c": "red"
+          },
+          "same": null,
+          "recLabel": "NFL TOTAL · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "Under",
+         "dollars": 283049,
+         "pct": 100,
+         "c": "green"
+        },
+        {
+         "team": "Over - $112K cold, not counted",
+         "dollars": 0,
+         "pct": 0,
+         "c": "grey"
+        }
+       ],
+       "confidence": 8,
+       "callout": {
+        "plain": "11-4 (+38%) wallet on Under. ",
+        "highlight": "Nothing counted against it (cold money on Over)."
+       },
+       "footerLabel": "STRONG NFL TOTALS record 11-4 (+38%) - NEW $283K on Under 46.5 - kickoff in 5h 38m"
+      }
+     ]
+    }
+   ],
+   "legend": "Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability.",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
