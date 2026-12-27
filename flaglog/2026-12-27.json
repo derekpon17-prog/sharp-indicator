@@ -16,7 +16,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 283049,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Patriots at Jets|SPREAD|Jets": {
    "sport": "NFL",
@@ -27,12 +27,13 @@
    "firstSeenAt": "2026-12-27T15:46:29.785Z",
    "firstPrice": "-223",
    "tags": [
-    "STRONG_VS_WEAK"
+    "STRONG_VS_WEAK",
+    "SIZED_UP"
    ],
-   "maxVsUsual": 0.7,
+   "maxVsUsual": 1.1,
    "maxDollars": 4609,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 3
   },
   "Buccaneers at Falcons|ML|Falcons": {
    "sport": "NFL",
@@ -48,7 +49,7 @@
    "maxVsUsual": 0.3,
    "maxDollars": 2035,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Patriots at Jets|ML|Jets": {
    "sport": "NFL",
@@ -60,12 +61,14 @@
    "firstPrice": "-144",
    "tags": [
     "STRONG_VS_OTHER",
-    "SIZED_15X"
+    "SIZED_15X",
+    "STRONG_VS_STRONG",
+    "SIZED_2X"
    ],
-   "maxVsUsual": 1.5,
-   "maxDollars": 280142,
+   "maxVsUsual": 2.7,
+   "maxDollars": 499383,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 4
   },
   "49ers at Chiefs|TOTAL|Over 48.5": {
    "sport": "NFL",
@@ -81,7 +84,7 @@
    "maxVsUsual": 19,
    "maxDollars": 112463,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Cardinals at Saints|TOTAL|Under 46.5": {
    "sport": "NFL",
@@ -97,7 +100,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 12379,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Patriots at Jets|SPREAD|Patriots +7.5": {
    "sport": "NFL",
@@ -144,9 +147,9 @@
     "SIZED_UP"
    ],
    "maxVsUsual": 1.8,
-   "maxDollars": 13289,
-   "opposedSeen": false,
-   "snapshots": 3
+   "maxDollars": 397145,
+   "opposedSeen": true,
+   "snapshots": 7
   },
   "Texas at Wake Forest|SPREAD|Texas -3.5": {
    "sport": "CFB",
@@ -161,6 +164,270 @@
    ],
    "maxVsUsual": 1.5,
    "maxDollars": 6926,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Buccaneers at Falcons|SPREAD|Falcons +3.5": {
+   "sport": "NFL",
+   "matchup": "Buccaneers at Falcons",
+   "market": "SPREAD",
+   "pick": "Falcons +3.5",
+   "kickoffEt": "Sun, Dec 27, 1:00 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "-113",
+   "tags": [
+    "STRONG_VS_WEAK",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.8,
+   "maxDollars": 317940,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Patriots at Jets|ML|Patriots": {
+   "sport": "NFL",
+   "matchup": "Patriots at Jets",
+   "market": "ML",
+   "pick": "Patriots",
+   "kickoffEt": "Sun, Dec 27, 1:00 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "+122",
+   "tags": [
+    "STRONG_VS_STRONG",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 224950,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Browns at Ravens|SPREAD|Browns +3.5": {
+   "sport": "NFL",
+   "matchup": "Browns at Ravens",
+   "market": "SPREAD",
+   "pick": "Browns +3.5",
+   "kickoffEt": "Sun, Dec 27, 1:00 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "-127",
+   "tags": [
+    "STRONG_VS_OTHER",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.4,
+   "maxDollars": 34418,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Thunder at Rockets|ML|Rockets": {
+   "sport": "NBA",
+   "matchup": "Thunder at Rockets",
+   "market": "ML",
+   "pick": "Rockets",
+   "kickoffEt": "Sun, Dec 27, 3:40 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "-1011",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 4.1,
+   "maxDollars": 13143,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Cardinals at Saints|SPREAD|Saints": {
+   "sport": "NFL",
+   "matchup": "Cardinals at Saints",
+   "market": "SPREAD",
+   "pick": "Saints",
+   "kickoffEt": "Sun, Dec 27, 1:00 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "-150",
+   "tags": [
+    "STRONG_VS_OTHER",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.9,
+   "maxDollars": 5069,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Chargers at Dolphins|SPREAD|Chargers": {
+   "sport": "NFL",
+   "matchup": "Chargers at Dolphins",
+   "market": "SPREAD",
+   "pick": "Chargers",
+   "kickoffEt": "Sun, Dec 27, 1:00 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "-117",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 2.1,
+   "maxDollars": 2272,
+   "opposedSeen": true,
+   "snapshots": 3
+  },
+  "Timberwolves at Warriors|ML|Timberwolves": {
+   "sport": "NBA",
+   "matchup": "Timberwolves at Warriors",
+   "market": "ML",
+   "pick": "Timberwolves",
+   "kickoffEt": "Sun, Dec 27, 8:40 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "-108",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2,
+   "maxDollars": 1750,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Thunder at Rockets|SPREAD|Rockets": {
+   "sport": "NBA",
+   "matchup": "Thunder at Rockets",
+   "market": "SPREAD",
+   "pick": "Rockets",
+   "kickoffEt": "Sun, Dec 27, 3:40 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "-104",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.7,
+   "maxDollars": 1432,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Thunder at Rockets|TOTAL|Over 219.5": {
+   "sport": "NBA",
+   "matchup": "Thunder at Rockets",
+   "market": "TOTAL",
+   "pick": "Over 219.5",
+   "kickoffEt": "Sun, Dec 27, 3:40 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "+117",
+   "tags": [
+    "STRONG_VS_OTHER"
+   ],
+   "maxVsUsual": 0.2,
+   "maxDollars": 1384,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Trail Blazers at Pistons|ML|Trail Blazers": {
+   "sport": "NBA",
+   "matchup": "Trail Blazers at Pistons",
+   "market": "ML",
+   "pick": "Trail Blazers",
+   "kickoffEt": "Sun, Dec 27, 7:10 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "+122",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 6.7,
+   "maxDollars": 4798,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Patriots at Jets|SPREAD|Patriots": {
+   "sport": "NFL",
+   "matchup": "Patriots at Jets",
+   "market": "SPREAD",
+   "pick": "Patriots",
+   "kickoffEt": "Sun, Dec 27, 1:00 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "-291",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.3,
+   "maxDollars": 25413,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Panthers at Steelers|SPREAD|Steelers": {
+   "sport": "NFL",
+   "matchup": "Panthers at Steelers",
+   "market": "SPREAD",
+   "pick": "Steelers",
+   "kickoffEt": "Sun, Dec 27, 1:00 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "+122",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.9,
+   "maxDollars": 2000,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Titans at Raiders|SPREAD|Titans +3.5": {
+   "sport": "NFL",
+   "matchup": "Titans at Raiders",
+   "market": "SPREAD",
+   "pick": "Titans +3.5",
+   "kickoffEt": "Sun, Dec 27, 4:05 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "-127",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.9,
+   "maxDollars": 1624,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Thunder at Rockets|TOTAL|Under 220.5": {
+   "sport": "NBA",
+   "matchup": "Thunder at Rockets",
+   "market": "TOTAL",
+   "pick": "Under 220.5",
+   "kickoffEt": "Sun, Dec 27, 3:40 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.6,
+   "maxDollars": 4000,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Cardinals at Saints|SPREAD|Cardinals +14.5": {
+   "sport": "NFL",
+   "matchup": "Cardinals at Saints",
+   "market": "SPREAD",
+   "pick": "Cardinals +14.5",
+   "kickoffEt": "Sun, Dec 27, 1:00 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "-245",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 14550,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Browns at Ravens|ML|Browns": {
+   "sport": "NFL",
+   "matchup": "Browns at Ravens",
+   "market": "ML",
+   "pick": "Browns",
+   "kickoffEt": "Sun, Dec 27, 1:00 PM",
+   "firstSeenAt": "2026-12-27T18:54:17.778Z",
+   "firstPrice": "+150",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 200000,
    "opposedSeen": false,
    "snapshots": 1
   }
