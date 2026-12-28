@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "scannedAt": "2026-12-28T18:35:04.247Z",
+ "scannedAt": "2026-12-28T21:54:39.674Z",
  "sports": {
   "NFL": [
    {
@@ -196,6 +196,27 @@
     ]
    },
    {
+    "id": "eca4ae",
+    "gap": 2.7,
+    "overall": "45-32",
+    "sport": "11-7",
+    "returnPct": 12.4,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "San Jose Sharks at Winnipeg Jets",
+      "market": "ML",
+      "pick": "Winnipeg Jets",
+      "line": null,
+      "price": "-133",
+      "dollars": 500,
+      "vsUsual": 0.8,
+      "vsUsualAll": 0.2
+     }
+    ]
+   },
+   {
     "id": "36b57a",
     "gap": 2.3,
     "overall": "71-52",
@@ -219,64 +240,44 @@
   ],
   "CFB": [
    {
-    "id": "70be3f",
-    "gap": 3.5,
-    "overall": "862-682",
-    "sport": "57-39",
-    "returnPct": 27.7,
+    "id": "1d5a4f",
+    "gap": 3,
+    "overall": "70-40",
+    "sport": "8-4",
+    "returnPct": 34,
     "last10": "7-3",
-    "bettingBig": true,
+    "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Army at Virginia Tech",
-      "market": "ML",
-      "pick": "Virginia Tech",
-      "line": null,
-      "price": "+167",
-      "dollars": 731,
-      "vsUsual": 0.9,
-      "vsUsualAll": 5.5
-     },
-     {
-      "matchup": "Army at Virginia Tech",
+      "matchup": "Duke at Arizona",
       "market": "SPREAD",
-      "pick": "Virginia Tech",
-      "line": 2.5,
-      "price": "+127",
-      "dollars": 1482,
-      "vsUsual": 1.8,
-      "vsUsualAll": 11.2
-     },
-     {
-      "matchup": "Army at Virginia Tech",
-      "market": "TOTAL",
-      "pick": "Under 41.5",
-      "line": 41.5,
-      "price": "-111",
-      "dollars": 1089,
-      "vsUsual": 1.3,
-      "vsUsualAll": 8.3
+      "pick": "Duke +9.5",
+      "line": 9.5,
+      "price": "+158",
+      "dollars": 1489,
+      "vsUsual": 1.2,
+      "vsUsualAll": 3.1
      }
     ]
    },
    {
-    "id": "7ce881",
-    "gap": 2.7,
-    "overall": "35-15",
-    "sport": "8-3",
-    "returnPct": 8.1,
-    "last10": "8-2",
+    "id": "720df6",
+    "gap": 2.3,
+    "overall": "94-81",
+    "sport": "28-22",
+    "returnPct": 7.1,
+    "last10": "6-4",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Army at Virginia Tech",
+      "matchup": "Iowa at Notre Dame",
       "market": "SPREAD",
-      "pick": "Army",
-      "line": 4.5,
-      "price": "-475",
-      "dollars": 3363,
-      "vsUsual": 0.9,
-      "vsUsualAll": 0.9
+      "pick": "Notre Dame -9.5",
+      "line": -9.5,
+      "price": "-113",
+      "dollars": 5645,
+      "vsUsual": 0.5,
+      "vsUsualAll": 0.7
      }
     ]
    },
@@ -292,7 +293,7 @@
      {
       "matchup": "Army at Virginia Tech",
       "market": "SPREAD",
-      "pick": "Virginia Tech",
+      "pick": "Virginia Tech +16.5",
       "line": 16.5,
       "price": "-441",
       "dollars": 804,
@@ -311,16 +312,6 @@
     "bettingBig": true,
     "tonight": [
      {
-      "matchup": "Army at Virginia Tech",
-      "market": "SPREAD",
-      "pick": "Army",
-      "line": null,
-      "price": null,
-      "dollars": 15592,
-      "vsUsual": 1.7,
-      "vsUsualAll": 2.7
-     },
-     {
       "matchup": "Duke at Arizona",
       "market": "ML",
       "pick": "Duke",
@@ -333,7 +324,7 @@
      {
       "matchup": "Duke at Arizona",
       "market": "SPREAD",
-      "pick": "Duke +10.5",
+      "pick": "Duke +9.5",
       "line": null,
       "price": null,
       "dollars": 6124,
@@ -374,10 +365,10 @@
      {
       "matchup": "Duke at Arizona",
       "market": "SPREAD",
-      "pick": "Duke +10.5",
-      "line": 10.5,
-      "price": "-108",
-      "dollars": 4935,
+      "pick": "Duke +9.5",
+      "line": null,
+      "price": null,
+      "dollars": 5558,
       "vsUsual": 1.4,
       "vsUsualAll": 2.9
      }
