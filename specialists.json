@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "scannedAt": "2026-12-28T15:35:11.312Z",
+ "scannedAt": "2026-12-28T18:35:04.247Z",
  "sports": {
   "NFL": [
    {
@@ -18,9 +18,9 @@
       "pick": "Lions",
       "line": null,
       "price": "-270",
-      "dollars": 1830,
-      "vsUsual": 4.2,
-      "vsUsualAll": 6.2
+      "dollars": 2122,
+      "vsUsual": 4.9,
+      "vsUsualAll": 7.2
      }
     ]
    },
@@ -78,16 +78,6 @@
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Warriors at Suns",
-      "market": "ML",
-      "pick": "Suns",
-      "line": null,
-      "price": "-250",
-      "dollars": 883,
-      "vsUsual": 1,
-      "vsUsualAll": 0.3
-     },
-     {
       "matchup": "Pelicans at Raptors",
       "market": "ML",
       "pick": "Raptors",
@@ -95,6 +85,16 @@
       "price": "-199",
       "dollars": 976,
       "vsUsual": 1.1,
+      "vsUsualAll": 0.3
+     },
+     {
+      "matchup": "Warriors at Suns",
+      "market": "ML",
+      "pick": "Suns",
+      "line": null,
+      "price": "-250",
+      "dollars": 883,
+      "vsUsual": 1,
       "vsUsualAll": 0.3
      }
     ]
@@ -121,27 +121,6 @@
     ]
    },
    {
-    "id": "1895dc",
-    "gap": 0.6,
-    "overall": "133-103",
-    "sport": "57-43",
-    "returnPct": 8.4,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Timberwolves at Nuggets",
-      "market": "TOTAL",
-      "pick": "Under 231.5",
-      "line": 231.5,
-      "price": "-108",
-      "dollars": 785,
-      "vsUsual": 1,
-      "vsUsualAll": 0.4
-     }
-    ]
-   },
-   {
     "id": "4b0719",
     "gap": -1.5,
     "overall": "125-53",
@@ -155,7 +134,7 @@
       "market": "ML",
       "pick": "Suns",
       "line": null,
-      "price": "-350",
+      "price": "-348",
       "dollars": 606,
       "vsUsual": 0.9,
       "vsUsualAll": 0.1
@@ -166,9 +145,74 @@
       "pick": "Celtics",
       "line": null,
       "price": "-335",
-      "dollars": 593,
+      "dollars": 597,
       "vsUsual": 0.9,
       "vsUsualAll": 0.1
+     }
+    ]
+   },
+   {
+    "id": "c91c58",
+    "gap": -1.8,
+    "overall": "34-24",
+    "sport": "25-19",
+    "returnPct": 10.5,
+    "last10": "5-5",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Cavaliers at Celtics",
+      "market": "TOTAL",
+      "pick": "Under 222.5",
+      "line": 222.5,
+      "price": "-100",
+      "dollars": 510,
+      "vsUsual": 1,
+      "vsUsualAll": 0.2
+     }
+    ]
+   }
+  ],
+  "NHL": [
+   {
+    "id": "0cd77e",
+    "gap": 6.9,
+    "overall": "390-381",
+    "sport": "54-40",
+    "returnPct": 13.3,
+    "last10": "5-5",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Tampa Bay Lightning at Carolina Hurricanes",
+      "market": "SPREAD",
+      "pick": "Tampa Bay Lightning +1.5",
+      "line": 1.5,
+      "price": "-122",
+      "dollars": 998,
+      "vsUsual": 0.6,
+      "vsUsualAll": 3.5
+     }
+    ]
+   },
+   {
+    "id": "36b57a",
+    "gap": 2.3,
+    "overall": "71-52",
+    "sport": "57-38",
+    "returnPct": 21,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "St. Louis Blues at Colorado Avalanche",
+      "market": "ML",
+      "pick": "Colorado Avalanche",
+      "line": null,
+      "price": "-208",
+      "dollars": 766,
+      "vsUsual": 1.3,
+      "vsUsualAll": 0.4
      }
     ]
    }
@@ -202,6 +246,37 @@
       "dollars": 1482,
       "vsUsual": 1.8,
       "vsUsualAll": 11.2
+     },
+     {
+      "matchup": "Army at Virginia Tech",
+      "market": "TOTAL",
+      "pick": "Under 41.5",
+      "line": 41.5,
+      "price": "-111",
+      "dollars": 1089,
+      "vsUsual": 1.3,
+      "vsUsualAll": 8.3
+     }
+    ]
+   },
+   {
+    "id": "7ce881",
+    "gap": 2.7,
+    "overall": "35-15",
+    "sport": "8-3",
+    "returnPct": 8.1,
+    "last10": "8-2",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Army at Virginia Tech",
+      "market": "SPREAD",
+      "pick": "Army",
+      "line": 4.5,
+      "price": "-475",
+      "dollars": 3363,
+      "vsUsual": 0.9,
+      "vsUsualAll": 0.9
      }
     ]
    },
@@ -219,10 +294,10 @@
       "market": "SPREAD",
       "pick": "Virginia Tech",
       "line": 16.5,
-      "price": "-456",
-      "dollars": 704,
-      "vsUsual": 0.7,
-      "vsUsualAll": 3.2
+      "price": "-441",
+      "dollars": 804,
+      "vsUsual": 0.8,
+      "vsUsualAll": 3.6
      }
     ]
    },
@@ -307,25 +382,27 @@
       "vsUsualAll": 2.9
      }
     ]
-   },
+   }
+  ],
+  "CBB": [
    {
-    "id": "c911a4",
-    "gap": -0.5,
-    "overall": "462-356",
-    "sport": "14-11",
-    "returnPct": 29.8,
-    "last10": "7-3",
-    "bettingBig": false,
+    "id": "bc44b0",
+    "gap": 5.6,
+    "overall": "442-362",
+    "sport": "66-43",
+    "returnPct": 22.3,
+    "last10": "4-6",
+    "bettingBig": true,
     "tonight": [
      {
-      "matchup": "Army at Virginia Tech",
-      "market": "ML",
-      "pick": "Army",
-      "line": null,
-      "price": "-117",
-      "dollars": 926,
-      "vsUsual": 0.6,
-      "vsUsualAll": 0.1
+      "matchup": "Cornell Big Red at Washington Huskies",
+      "market": "SPREAD",
+      "pick": "Washington Huskies -15.5",
+      "line": -15.5,
+      "price": "-113",
+      "dollars": 1357,
+      "vsUsual": 2.2,
+      "vsUsualAll": 0.8
      }
     ]
    }

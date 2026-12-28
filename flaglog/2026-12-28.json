@@ -13,10 +13,10 @@
     "STRONG_UNOPPOSED",
     "SIZED_2X"
    ],
-   "maxVsUsual": 4.2,
-   "maxDollars": 1830,
+   "maxVsUsual": 4.9,
+   "maxDollars": 2122,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Army at Virginia Tech|SPREAD|Virginia Tech": {
    "sport": "CFB",
@@ -28,12 +28,13 @@
    "firstPrice": "+127",
    "tags": [
     "STRONG_VS_WEAK",
-    "SIZED_15X"
+    "SIZED_15X",
+    "STRONG_VS_STRONG"
    ],
    "maxVsUsual": 1.8,
    "maxDollars": 1482,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Pelicans at Raptors|ML|Raptors": {
    "sport": "NBA",
@@ -49,7 +50,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 1000,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Giants at Lions|SPREAD|Lions": {
    "sport": "NFL",
@@ -65,7 +66,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 16146,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Texas at Wake Forest|SPREAD|Texas -3.5": {
    "sport": "CFB",
@@ -81,7 +82,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 11233,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Army at Virginia Tech|SPREAD|Army": {
    "sport": "CFB",
@@ -92,12 +93,13 @@
    "firstSeenAt": "2026-12-28T15:46:07.822Z",
    "firstPrice": null,
    "tags": [
-    "SIZED_15X"
+    "SIZED_15X",
+    "STRONG_VS_STRONG"
    ],
    "maxVsUsual": 1.7,
    "maxDollars": 15592,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 4
   },
   "Duke at Arizona|SPREAD|Duke +10.5": {
    "sport": "CFB",
@@ -112,6 +114,55 @@
    ],
    "maxVsUsual": 1.4,
    "maxDollars": 4935,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Army at Virginia Tech|TOTAL|Under 41.5": {
+   "sport": "CFB",
+   "matchup": "Army at Virginia Tech",
+   "market": "TOTAL",
+   "pick": "Under 41.5",
+   "kickoffEt": "Mon, Dec 28, 2:00 PM",
+   "firstSeenAt": "2026-12-28T18:52:33.235Z",
+   "firstPrice": "-111",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 1089,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Cornell Big Red at Washington Huskies|SPREAD|Washington Huskies -15.5": {
+   "sport": "CBB",
+   "matchup": "Cornell Big Red at Washington Huskies",
+   "market": "SPREAD",
+   "pick": "Washington Huskies -15.5",
+   "kickoffEt": "Mon, Dec 28, 10:00 PM",
+   "firstSeenAt": "2026-12-28T18:52:33.235Z",
+   "firstPrice": "-113",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.2,
+   "maxDollars": 1357,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Timberwolves at Nuggets|ML|Timberwolves": {
+   "sport": "NBA",
+   "matchup": "Timberwolves at Nuggets",
+   "market": "ML",
+   "pick": "Timberwolves",
+   "kickoffEt": "Mon, Dec 28, 10:40 PM",
+   "firstSeenAt": "2026-12-28T18:52:33.235Z",
+   "firstPrice": "+192",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.5,
+   "maxDollars": 1500,
    "opposedSeen": false,
    "snapshots": 1
   }
