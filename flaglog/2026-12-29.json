@@ -14,9 +14,9 @@
     "SIZED_2X"
    ],
    "maxVsUsual": 3.7,
-   "maxDollars": 3670,
+   "maxDollars": 5454,
    "opposedSeen": true,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Heat at Mavericks|ML|Mavericks": {
    "sport": "NBA",
@@ -34,7 +34,7 @@
    "maxVsUsual": 9,
    "maxDollars": 1273,
    "opposedSeen": false,
-   "snapshots": 6
+   "snapshots": 9
   },
   "Marist Red Foxes at Mount St. Mary's Mountaineers|TOTAL|Under 126.5": {
    "sport": "CBB",
@@ -50,7 +50,7 @@
    "maxVsUsual": 2.7,
    "maxDollars": 1734,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Texas at Wake Forest|SPREAD|Texas -3.5": {
    "sport": "CFB",
@@ -66,7 +66,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 11233,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "St. Louis Blues at Colorado Avalanche|ML|Colorado Avalanche": {
    "sport": "NHL",
@@ -82,7 +82,7 @@
    "maxVsUsual": 1.8,
    "maxDollars": 1100,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Spurs at Grizzlies|SPREAD|Grizzlies +4.5": {
    "sport": "NBA",
@@ -97,8 +97,8 @@
    ],
    "maxVsUsual": 1.3,
    "maxDollars": 1029,
-   "opposedSeen": false,
-   "snapshots": 2
+   "opposedSeen": true,
+   "snapshots": 3
   },
   "Miami (FL) at Utah|SPREAD|Miami (FL) -1.5": {
    "sport": "CFB",
@@ -115,7 +115,7 @@
    "maxVsUsual": 1.9,
    "maxDollars": 8917,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Oklahoma State at Clemson|SPREAD|Clemson -3.5": {
    "sport": "CFB",
@@ -143,12 +143,13 @@
    "firstPrice": "-669",
    "tags": [
     "STRONG_UNOPPOSED",
-    "SIZED_15X"
+    "SIZED_15X",
+    "SIZED_2X"
    ],
-   "maxVsUsual": 1.8,
-   "maxDollars": 4476,
+   "maxVsUsual": 2.7,
+   "maxDollars": 6575,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "76ers at Kings|TOTAL|Over 229.5": {
    "sport": "NBA",
@@ -165,7 +166,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 3999,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Spurs at Grizzlies|ML|Grizzlies": {
    "sport": "NBA",
@@ -182,7 +183,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 2778,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Seattle Redhawks at Illinois Fighting Illini|SPREAD|Illinois Fighting Illini -2.5": {
    "sport": "CBB",
@@ -199,7 +200,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 1034,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Columbus Blue Jackets at Montreal Canadiens|SPREAD|Montreal Canadiens +1.5": {
    "sport": "NHL",
@@ -212,10 +213,10 @@
    "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 4.6,
-   "maxDollars": 2326,
+   "maxVsUsual": 7.6,
+   "maxDollars": 3826,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Clippers at Pacers|SPREAD|Pacers -7.5": {
    "sport": "NBA",
@@ -231,7 +232,7 @@
    "maxVsUsual": 2,
    "maxDollars": 4999,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Oklahoma State at Clemson|TOTAL|Under": {
    "sport": "CFB",
@@ -258,12 +259,14 @@
    "firstSeenAt": "2026-12-29T18:53:45.895Z",
    "firstPrice": "-146",
    "tags": [
-    "SIZED_UP"
+    "SIZED_UP",
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
    ],
-   "maxVsUsual": 1.2,
-   "maxDollars": 5762,
+   "maxVsUsual": 4.9,
+   "maxDollars": 20005,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 6
   },
   "Penn State at Kentucky|ML|Kentucky": {
    "sport": "CFB",
@@ -292,8 +295,107 @@
    "tags": [
     "SIZED_UP"
    ],
-   "maxVsUsual": 1.1,
-   "maxDollars": 5270,
+   "maxVsUsual": 1.3,
+   "maxDollars": 6136,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Oklahoma State at Clemson|SPREAD|Clemson": {
+   "sport": "CFB",
+   "matchup": "Oklahoma State at Clemson",
+   "market": "SPREAD",
+   "pick": "Clemson",
+   "kickoffEt": "Tue, Dec 29, 5:35 PM",
+   "firstSeenAt": "2026-12-29T23:17:31.507Z",
+   "firstPrice": "-104",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.5,
+   "maxDollars": 6980,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Oklahoma State at Clemson|TOTAL|Under 49.5": {
+   "sport": "CFB",
+   "matchup": "Oklahoma State at Clemson",
+   "market": "TOTAL",
+   "pick": "Under 49.5",
+   "kickoffEt": "Tue, Dec 29, 5:35 PM",
+   "firstSeenAt": "2026-12-29T23:17:31.507Z",
+   "firstPrice": "-111",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.4,
+   "maxDollars": 9277,
+   "opposedSeen": false,
+   "snapshots": 3
+  },
+  "Houston at Oregon|TOTAL|Under 59.5": {
+   "sport": "CFB",
+   "matchup": "Houston at Oregon",
+   "market": "TOTAL",
+   "pick": "Under 59.5",
+   "kickoffEt": "Tue, Dec 29, 9:00 PM",
+   "firstSeenAt": "2026-12-29T23:17:31.507Z",
+   "firstPrice": "-100",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 1012,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Magic at Hornets|ML|Hornets": {
+   "sport": "NBA",
+   "matchup": "Magic at Hornets",
+   "market": "ML",
+   "pick": "Hornets",
+   "kickoffEt": "Tue, Dec 29, 7:10 PM",
+   "firstSeenAt": "2026-12-29T23:17:31.507Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.4,
+   "maxDollars": 5439,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Heat at Mavericks|TOTAL|Over 230.5": {
+   "sport": "NBA",
+   "matchup": "Heat at Mavericks",
+   "market": "TOTAL",
+   "pick": "Over 230.5",
+   "kickoffEt": "Tue, Dec 29, 8:10 PM",
+   "firstSeenAt": "2026-12-29T23:17:31.507Z",
+   "firstPrice": "+100",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2,
+   "maxDollars": 4999,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Syracuse Orange at Florida State Seminoles|TOTAL|Under 154.5": {
+   "sport": "CBB",
+   "matchup": "Syracuse Orange at Florida State Seminoles",
+   "market": "TOTAL",
+   "pick": "Under 154.5",
+   "kickoffEt": "Tue, Dec 29, 6:00 PM",
+   "firstSeenAt": "2026-12-29T23:17:31.507Z",
+   "firstPrice": "-100",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.8,
+   "maxDollars": 1044,
    "opposedSeen": false,
    "snapshots": 1
   }
