@@ -16,7 +16,7 @@
    "maxVsUsual": 3.7,
    "maxDollars": 3670,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Heat at Mavericks|ML|Mavericks": {
    "sport": "NBA",
@@ -34,7 +34,7 @@
    "maxVsUsual": 9,
    "maxDollars": 1273,
    "opposedSeen": false,
-   "snapshots": 3
+   "snapshots": 6
   },
   "Marist Red Foxes at Mount St. Mary's Mountaineers|TOTAL|Under 126.5": {
    "sport": "CBB",
@@ -50,7 +50,7 @@
    "maxVsUsual": 2.7,
    "maxDollars": 1734,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Texas at Wake Forest|SPREAD|Texas -3.5": {
    "sport": "CFB",
@@ -66,7 +66,7 @@
    "maxVsUsual": 2.4,
    "maxDollars": 11233,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "St. Louis Blues at Colorado Avalanche|ML|Colorado Avalanche": {
    "sport": "NHL",
@@ -82,7 +82,7 @@
    "maxVsUsual": 1.8,
    "maxDollars": 1100,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Spurs at Grizzlies|SPREAD|Grizzlies +4.5": {
    "sport": "NBA",
@@ -98,7 +98,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1029,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Miami (FL) at Utah|SPREAD|Miami (FL) -1.5": {
    "sport": "CFB",
@@ -109,12 +109,13 @@
    "firstSeenAt": "2026-12-29T15:46:43.393Z",
    "firstPrice": "+108",
    "tags": [
-    "SIZED_UP"
+    "SIZED_UP",
+    "SIZED_15X"
    ],
-   "maxVsUsual": 1.2,
-   "maxDollars": 5716,
+   "maxVsUsual": 1.9,
+   "maxDollars": 8917,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Oklahoma State at Clemson|SPREAD|Clemson -3.5": {
    "sport": "CFB",
@@ -129,6 +130,170 @@
    ],
    "maxVsUsual": 1.2,
    "maxDollars": 5589,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "BYU at Georgia|ML|Georgia": {
+   "sport": "CFB",
+   "matchup": "BYU at Georgia",
+   "market": "ML",
+   "pick": "Georgia",
+   "kickoffEt": "Fri, Jan 1, 4:00 PM",
+   "firstSeenAt": "2026-12-29T18:53:45.895Z",
+   "firstPrice": "-669",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.8,
+   "maxDollars": 4476,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "76ers at Kings|TOTAL|Over 229.5": {
+   "sport": "NBA",
+   "matchup": "76ers at Kings",
+   "market": "TOTAL",
+   "pick": "Over 229.5",
+   "kickoffEt": "Tue, Dec 29, 10:10 PM",
+   "firstSeenAt": "2026-12-29T18:53:45.895Z",
+   "firstPrice": "-105",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 3999,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Spurs at Grizzlies|ML|Grizzlies": {
+   "sport": "NBA",
+   "matchup": "Spurs at Grizzlies",
+   "market": "ML",
+   "pick": "Grizzlies",
+   "kickoffEt": "Tue, Dec 29, 8:10 PM",
+   "firstSeenAt": "2026-12-29T18:53:45.895Z",
+   "firstPrice": "+156",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 2778,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Seattle Redhawks at Illinois Fighting Illini|SPREAD|Illinois Fighting Illini -2.5": {
+   "sport": "CBB",
+   "matchup": "Seattle Redhawks at Illinois Fighting Illini",
+   "market": "SPREAD",
+   "pick": "Illinois Fighting Illini -2.5",
+   "kickoffEt": "Tue, Dec 29, 7:00 PM",
+   "firstSeenAt": "2026-12-29T18:53:45.895Z",
+   "firstPrice": "-2532",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.7,
+   "maxDollars": 1034,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Columbus Blue Jackets at Montreal Canadiens|SPREAD|Montreal Canadiens +1.5": {
+   "sport": "NHL",
+   "matchup": "Columbus Blue Jackets at Montreal Canadiens",
+   "market": "SPREAD",
+   "pick": "Montreal Canadiens +1.5",
+   "kickoffEt": "Tue, Dec 29, 7:10 PM",
+   "firstSeenAt": "2026-12-29T18:53:45.895Z",
+   "firstPrice": "-300",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 4.6,
+   "maxDollars": 2326,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Clippers at Pacers|SPREAD|Pacers -7.5": {
+   "sport": "NBA",
+   "matchup": "Clippers at Pacers",
+   "market": "SPREAD",
+   "pick": "Pacers -7.5",
+   "kickoffEt": "Tue, Dec 29, 7:10 PM",
+   "firstSeenAt": "2026-12-29T18:53:45.895Z",
+   "firstPrice": "-107",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2,
+   "maxDollars": 4999,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Oklahoma State at Clemson|TOTAL|Under": {
+   "sport": "CFB",
+   "matchup": "Oklahoma State at Clemson",
+   "market": "TOTAL",
+   "pick": "Under",
+   "kickoffEt": "Tue, Dec 29, 5:30 PM",
+   "firstSeenAt": "2026-12-29T18:53:45.895Z",
+   "firstPrice": null,
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 8162,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Oklahoma State at Clemson|ML|Clemson": {
+   "sport": "CFB",
+   "matchup": "Oklahoma State at Clemson",
+   "market": "ML",
+   "pick": "Clemson",
+   "kickoffEt": "Tue, Dec 29, 5:30 PM",
+   "firstSeenAt": "2026-12-29T18:53:45.895Z",
+   "firstPrice": "-146",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.2,
+   "maxDollars": 5762,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Penn State at Kentucky|ML|Kentucky": {
+   "sport": "CFB",
+   "matchup": "Penn State at Kentucky",
+   "market": "ML",
+   "pick": "Kentucky",
+   "kickoffEt": "Wed, Dec 30, 3:00 PM",
+   "firstSeenAt": "2026-12-29T18:53:45.895Z",
+   "firstPrice": "-194",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 5322,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Houston at Oregon|SPREAD|Houston +4.5": {
+   "sport": "CFB",
+   "matchup": "Houston at Oregon",
+   "market": "SPREAD",
+   "pick": "Houston +4.5",
+   "kickoffEt": "Tue, Dec 29, 9:00 PM",
+   "firstSeenAt": "2026-12-29T18:53:45.895Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 5270,
    "opposedSeen": false,
    "snapshots": 1
   }

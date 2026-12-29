@@ -1,6 +1,6 @@
 {
  "date": "2026-12-29",
- "scannedAt": "2026-12-29T15:19:41.556Z",
+ "scannedAt": "2026-12-29T18:32:47.652Z",
  "sports": {
   "NBA": [
    {
@@ -35,6 +35,37 @@
     ]
    },
    {
+    "id": "1a6136",
+    "gap": 13.1,
+    "overall": "172-119",
+    "sport": "13-5",
+    "returnPct": 4.1,
+    "last10": "8-2",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Magic at Hornets",
+      "market": "ML",
+      "pick": "Hornets",
+      "line": null,
+      "price": "-104",
+      "dollars": 1530,
+      "vsUsual": 0.8,
+      "vsUsualAll": 0.2
+     },
+     {
+      "matchup": "Bucks at Thunder",
+      "market": "SPREAD",
+      "pick": "Thunder -10.5",
+      "line": -10.5,
+      "price": "-133",
+      "dollars": 1453,
+      "vsUsual": 0.7,
+      "vsUsualAll": 0.2
+     }
+    ]
+   },
+   {
     "id": "53a0be",
     "gap": 10.3,
     "overall": "73-84",
@@ -56,6 +87,27 @@
     ]
    },
    {
+    "id": "7971bd",
+    "gap": 5.8,
+    "overall": "27-13",
+    "sport": "11-4",
+    "returnPct": 37.6,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Spurs at Grizzlies",
+      "market": "ML",
+      "pick": "Grizzlies",
+      "line": null,
+      "price": "+156",
+      "dollars": 2778,
+      "vsUsual": 1.3,
+      "vsUsualAll": 0.8
+     }
+    ]
+   },
+   {
     "id": "10395c",
     "gap": 3.7,
     "overall": "83-71",
@@ -65,14 +117,14 @@
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "Bucks at Thunder",
-      "market": "SPREAD",
-      "pick": "Bucks +12.5",
-      "line": 12.5,
-      "price": "-103",
-      "dollars": 500,
+      "matchup": "Rockets at Lakers",
+      "market": "ML",
+      "pick": "Lakers",
+      "line": null,
+      "price": "+130",
+      "dollars": 600,
       "vsUsual": 0.2,
-      "vsUsualAll": 0.4
+      "vsUsualAll": 0.5
      },
      {
       "matchup": "Spurs at Grizzlies",
@@ -85,50 +137,40 @@
       "vsUsualAll": 0.4
      },
      {
-      "matchup": "Rockets at Lakers",
-      "market": "ML",
-      "pick": "Lakers",
-      "line": null,
-      "price": "+130",
-      "dollars": 600,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.5
-     }
-    ]
-   },
-   {
-    "id": "1895dc",
-    "gap": 0.9,
-    "overall": "133-104",
-    "sport": "57-43",
-    "returnPct": 8.4,
-    "last10": "7-3",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Spurs at Grizzlies",
+      "matchup": "Bucks at Thunder",
       "market": "SPREAD",
-      "pick": "Grizzlies +4.5",
-      "line": 4.5,
-      "price": "-100",
-      "dollars": 1029,
-      "vsUsual": 1.3,
-      "vsUsualAll": 0.5
-     },
-     {
-      "matchup": "Heat at Mavericks",
-      "market": "ML",
-      "pick": "Mavericks",
-      "line": null,
-      "price": "+110",
-      "dollars": 1273,
-      "vsUsual": 1.6,
-      "vsUsualAll": 0.6
+      "pick": "Bucks +12.5",
+      "line": 12.5,
+      "price": "-103",
+      "dollars": 500,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.4
      }
     ]
    }
   ],
   "NHL": [
+   {
+    "id": "70be3f",
+    "gap": 4.5,
+    "overall": "877-693",
+    "sport": "73-48",
+    "returnPct": 5.8,
+    "last10": "8-2",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Columbus Blue Jackets at Montreal Canadiens",
+      "market": "SPREAD",
+      "pick": "Montreal Canadiens +1.5",
+      "line": 1.5,
+      "price": "-300",
+      "dollars": 2326,
+      "vsUsual": 4.6,
+      "vsUsualAll": 17.6
+     }
+    ]
+   },
    {
     "id": "36b57a",
     "gap": 2.3,
@@ -138,6 +180,16 @@
     "last10": "7-3",
     "bettingBig": true,
     "tonight": [
+     {
+      "matchup": "St. Louis Blues at Colorado Avalanche",
+      "market": "ML",
+      "pick": "Colorado Avalanche",
+      "line": null,
+      "price": "-205",
+      "dollars": 956,
+      "vsUsual": 1.6,
+      "vsUsualAll": 0.5
+     },
      {
       "matchup": "Toronto Maple Leafs at Anaheim Ducks",
       "market": "ML",
@@ -149,14 +201,14 @@
       "vsUsualAll": 0.3
      },
      {
-      "matchup": "St. Louis Blues at Colorado Avalanche",
+      "matchup": "Washington Capitals at New York Islanders",
       "market": "ML",
-      "pick": "Colorado Avalanche",
+      "pick": "Washington Capitals",
       "line": null,
-      "price": "-205",
-      "dollars": 956,
-      "vsUsual": 1.6,
-      "vsUsualAll": 0.5
+      "price": "-131",
+      "dollars": 627,
+      "vsUsual": 1,
+      "vsUsualAll": 0.3
      }
     ]
    },
@@ -201,6 +253,16 @@
       "dollars": 587,
       "vsUsual": 1.4,
       "vsUsualAll": 0.2
+     },
+     {
+      "matchup": "Oklahoma State at Clemson",
+      "market": "ML",
+      "pick": "Clemson",
+      "line": null,
+      "price": "-135",
+      "dollars": 540,
+      "vsUsual": 1.3,
+      "vsUsualAll": 0.2
      }
     ]
    },
@@ -226,6 +288,27 @@
     ]
    },
    {
+    "id": "70be3f",
+    "gap": 2,
+    "overall": "877-693",
+    "sport": "59-43",
+    "returnPct": 24,
+    "last10": "5-5",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Oklahoma State at Clemson",
+      "market": "SPREAD",
+      "pick": "Clemson -3.5",
+      "line": -3.5,
+      "price": "+104",
+      "dollars": 980,
+      "vsUsual": 1.2,
+      "vsUsualAll": 7.4
+     }
+    ]
+   },
+   {
     "id": "c911a4",
     "gap": 1.1,
     "overall": "466-357",
@@ -237,7 +320,7 @@
      {
       "matchup": "Penn State at Kentucky",
       "market": "SPREAD",
-      "pick": "Kentucky -6.5",
+      "pick": "Kentucky",
       "line": -6.5,
       "price": "+112",
       "dollars": 841,
@@ -256,24 +339,44 @@
     "bettingBig": true,
     "tonight": [
      {
+      "matchup": "Texas at Wake Forest",
+      "market": "SPREAD",
+      "pick": "Texas -3.5",
+      "line": -3.5,
+      "price": "+101",
+      "dollars": 11233,
+      "vsUsual": 2.4,
+      "vsUsualAll": 3.7
+     },
+     {
       "matchup": "Miami (FL) at Utah",
       "market": "SPREAD",
       "pick": "Miami (FL) -1.5",
       "line": -1.5,
       "price": "+108",
-      "dollars": 5716,
-      "vsUsual": 1.2,
-      "vsUsualAll": 1.9
+      "dollars": 8917,
+      "vsUsual": 1.9,
+      "vsUsualAll": 2.9
+     },
+     {
+      "matchup": "Oklahoma State at Clemson",
+      "market": "TOTAL",
+      "pick": "Under",
+      "line": null,
+      "price": null,
+      "dollars": 8162,
+      "vsUsual": 1.3,
+      "vsUsualAll": 2
      },
      {
       "matchup": "Oklahoma State at Clemson",
       "market": "ML",
       "pick": "Clemson",
       "line": null,
-      "price": "-138",
-      "dollars": 1783,
-      "vsUsual": 0.4,
-      "vsUsualAll": 0.6
+      "price": "-146",
+      "dollars": 5762,
+      "vsUsual": 1.2,
+      "vsUsualAll": 1.9
      },
      {
       "matchup": "Oklahoma State at Clemson",
@@ -286,14 +389,44 @@
       "vsUsualAll": 1.8
      },
      {
-      "matchup": "Texas at Wake Forest",
+      "matchup": "Penn State at Kentucky",
+      "market": "ML",
+      "pick": "Kentucky",
+      "line": null,
+      "price": "-194",
+      "dollars": 5322,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "Houston at Oregon",
       "market": "SPREAD",
-      "pick": "Texas -3.5",
-      "line": -3.5,
-      "price": "+101",
-      "dollars": 11233,
-      "vsUsual": 2.4,
-      "vsUsualAll": 3.7
+      "pick": "Houston +4.5",
+      "line": 4.5,
+      "price": "-108",
+      "dollars": 5270,
+      "vsUsual": 1.1,
+      "vsUsualAll": 1.7
+     },
+     {
+      "matchup": "Houston at Oregon",
+      "market": "ML",
+      "pick": "Houston",
+      "line": null,
+      "price": "+174",
+      "dollars": 2110,
+      "vsUsual": 0.5,
+      "vsUsualAll": 0.7
+     },
+     {
+      "matchup": "Penn State at Kentucky",
+      "market": "SPREAD",
+      "pick": "Kentucky",
+      "line": -4.5,
+      "price": "-113",
+      "dollars": 1472,
+      "vsUsual": 0.3,
+      "vsUsualAll": 0.5
      }
     ]
    }
@@ -301,23 +434,13 @@
   "CBB": [
    {
     "id": "1d5a4f",
-    "gap": 8.1,
-    "overall": "74-42",
+    "gap": 7.5,
+    "overall": "76-42",
     "sport": "23-9",
     "returnPct": 52.2,
     "last10": "6-4",
     "bettingBig": true,
     "tonight": [
-     {
-      "matchup": "South Carolina State Bulldogs at South Carolina Gamecocks",
-      "market": "ML",
-      "pick": "South Carolina Gamecocks",
-      "line": null,
-      "price": "-3348",
-      "dollars": 534,
-      "vsUsual": 0.9,
-      "vsUsualAll": 1.1
-     },
      {
       "matchup": "Quinnipiac Bobcats at Rider Broncs",
       "market": "TOTAL",
@@ -327,6 +450,26 @@
       "dollars": 3670,
       "vsUsual": 3.7,
       "vsUsualAll": 4.7
+     },
+     {
+      "matchup": "Seattle Redhawks at Illinois Fighting Illini",
+      "market": "SPREAD",
+      "pick": "Illinois Fighting Illini -2.5",
+      "line": -2.5,
+      "price": "-2532",
+      "dollars": 1034,
+      "vsUsual": 1.7,
+      "vsUsualAll": 2.2
+     },
+     {
+      "matchup": "South Carolina State Bulldogs at South Carolina Gamecocks",
+      "market": "ML",
+      "pick": "South Carolina Gamecocks",
+      "line": null,
+      "price": "-3348",
+      "dollars": 534,
+      "vsUsual": 0.9,
+      "vsUsualAll": 1.1
      }
     ]
    },
@@ -381,16 +524,6 @@
       "vsUsualAll": 1
      },
      {
-      "matchup": "Pepperdine Waves at Loyola Marymount Lions",
-      "market": "SPREAD",
-      "pick": "Pepperdine Waves -2.5",
-      "line": -2.5,
-      "price": "-100",
-      "dollars": 752,
-      "vsUsual": 1.2,
-      "vsUsualAll": 0.4
-     },
-     {
       "matchup": "Omaha Mavericks at Kansas State Wildcats",
       "market": "SPREAD",
       "pick": "Kansas State Wildcats -17.5",
@@ -399,6 +532,16 @@
       "dollars": 916,
       "vsUsual": 1.5,
       "vsUsualAll": 0.5
+     },
+     {
+      "matchup": "Pepperdine Waves at Loyola Marymount Lions",
+      "market": "SPREAD",
+      "pick": "Pepperdine Waves -2.5",
+      "line": -2.5,
+      "price": "-100",
+      "dollars": 752,
+      "vsUsual": 1.2,
+      "vsUsualAll": 0.4
      },
      {
       "matchup": "Quinnipiac Bobcats at Rider Broncs",
@@ -419,6 +562,16 @@
       "dollars": 615,
       "vsUsual": 1,
       "vsUsualAll": 0.4
+     },
+     {
+      "matchup": "Air Force Falcons at Utah Utes",
+      "market": "TOTAL",
+      "pick": "Over 162.5",
+      "line": 162.5,
+      "price": "-104",
+      "dollars": 574,
+      "vsUsual": 0.9,
+      "vsUsualAll": 0.3
      }
     ]
    },
@@ -440,6 +593,27 @@
       "dollars": 600,
       "vsUsual": 1.1,
       "vsUsualAll": 0.2
+     }
+    ]
+   },
+   {
+    "id": "4c8ed9",
+    "gap": 3.8,
+    "overall": "558-473",
+    "sport": "110-80",
+    "returnPct": 9.2,
+    "last10": "6-4",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Texas A&M-Corpus Christi Islanders at Houston Cougars",
+      "market": "TOTAL",
+      "pick": "Under 141.5",
+      "line": 141.5,
+      "price": "-133",
+      "dollars": 956,
+      "vsUsual": 1.8,
+      "vsUsualAll": 4.3
      }
     ]
    }
