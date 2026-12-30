@@ -13,10 +13,10 @@
     "STRONG_UNOPPOSED",
     "SIZED_2X"
    ],
-   "maxVsUsual": 4,
-   "maxDollars": 9909,
+   "maxVsUsual": 4.1,
+   "maxDollars": 10090,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Seattle Kraken at Vancouver Canucks|TOTAL|Over 6.5": {
    "sport": "NHL",
@@ -32,7 +32,7 @@
    "maxVsUsual": 2.9,
    "maxDollars": 1506,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "76ers at Suns|SPREAD|76ers +4.5": {
    "sport": "NBA",
@@ -48,7 +48,7 @@
    "maxVsUsual": 1.9,
    "maxDollars": 4999,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Pelicans at Pistons|ML|Pistons": {
    "sport": "NBA",
@@ -64,7 +64,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 3080,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Rockets at Warriors|TOTAL|Over": {
    "sport": "NBA",
@@ -81,7 +81,7 @@
    "maxVsUsual": 1.9,
    "maxDollars": 4999,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Oregon Ducks at Ohio State Buckeyes|SPREAD|Oregon Ducks +8.5": {
    "sport": "CBB",
@@ -97,7 +97,7 @@
    "maxVsUsual": 3.5,
    "maxDollars": 1840,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Colorado Avalanche at Utah|ML|Colorado Avalanche": {
    "sport": "NHL",
@@ -113,7 +113,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 1261,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Penn State at Kentucky|TOTAL|Over 42.5": {
    "sport": "CFB",
@@ -144,6 +144,87 @@
    ],
    "maxVsUsual": 1.3,
    "maxDollars": 3999,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "76ers at Suns|ML|76ers": {
+   "sport": "NBA",
+   "matchup": "76ers at Suns",
+   "market": "ML",
+   "pick": "76ers",
+   "kickoffEt": "Wed, Dec 30, 9:10 PM",
+   "firstSeenAt": "2026-12-30T23:15:26.040Z",
+   "firstPrice": "+155",
+   "tags": [
+    "STRONG_VS_OTHER",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.6,
+   "maxDollars": 1170,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Miami (FL) at Utah|ML|Utah": {
+   "sport": "CFB",
+   "matchup": "Miami (FL) at Utah",
+   "market": "ML",
+   "pick": "Utah",
+   "kickoffEt": "Wed, Dec 30, 7:30 PM",
+   "firstSeenAt": "2026-12-30T23:15:26.041Z",
+   "firstPrice": "-104",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.3,
+   "maxDollars": 3635,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Penn State at Kentucky|SPREAD|Penn State +1.5": {
+   "sport": "CFB",
+   "matchup": "Penn State at Kentucky",
+   "market": "SPREAD",
+   "pick": "Penn State +1.5",
+   "kickoffEt": "Wed, Dec 30, 3:03 PM",
+   "firstSeenAt": "2026-12-30T23:15:26.041Z",
+   "firstPrice": null,
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.7,
+   "maxDollars": 2335,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Ravens at Bengals|SPREAD|Bengals -9.5": {
+   "sport": "NFL",
+   "matchup": "Ravens at Bengals",
+   "market": "SPREAD",
+   "pick": "Bengals -9.5",
+   "kickoffEt": "Thu, Dec 31, 8:16 PM",
+   "firstSeenAt": "2026-12-30T23:15:26.041Z",
+   "firstPrice": "-121",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.4,
+   "maxDollars": 9190,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Seton Hall Pirates at DePaul Blue Demons|ML|DePaul Blue Demons": {
+   "sport": "CBB",
+   "matchup": "Seton Hall Pirates at DePaul Blue Demons",
+   "market": "ML",
+   "pick": "DePaul Blue Demons",
+   "kickoffEt": "Wed, Dec 30, 4:00 PM",
+   "firstSeenAt": "2026-12-30T23:15:26.041Z",
+   "firstPrice": "-213",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 2622,
    "opposedSeen": false,
    "snapshots": 1
   }
