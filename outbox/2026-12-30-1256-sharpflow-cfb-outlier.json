@@ -1,0 +1,150 @@
+{
+ "route": "Sharp Signals",
+ "content": "**Sharp Flow - CFB one-off - first game 2:00pm CT** - 1 sharp-money side",
+ "boards": [
+  {
+   "design": "sharpflow2",
+   "brand": "SHARP FLOW",
+   "title": "CFB - sharp wallets",
+   "subtitle": "Wallets with positive CFB market ROI and last-30 ROI, $500+ per side (more for NHL and spreads) - SharpFlow snapshot 12:35pm CT",
+   "sections": [
+    {
+     "heading": "CFB - 2:00PM CT",
+     "picks": [
+      {
+       "eyebrow": "Penn State at Kentucky",
+       "time": "2:00pm CT",
+       "tag": {
+        "t": "EDGE - Over",
+        "icon": "🎯"
+       },
+       "sources": [
+        "SHARP FLOW"
+       ],
+       "bet": "PLAY - Over 42.5 -133",
+       "siteRec": {
+        "label": "CFB TOTALS",
+        "tier": null,
+        "record": "22-28",
+        "units": "-14.3u",
+        "c": "red",
+        "t": "CFB TOTALS 22-28 -14.3u"
+       },
+       "price": "-133",
+       "for": {
+        "team": "Over",
+        "rows": [
+         {
+          "team": "Over",
+          "wallet": "ferdinand2 #70be3f",
+          "wid": "70be3f",
+          "market": "OVER 42.5 -133",
+          "mk": "TOTAL",
+          "record": "21-14",
+          "roi": 34.2,
+          "dollars": 1140,
+          "note": "1.4x usual, L10 3-7",
+          "recs": [
+           {
+            "label": "CFB - ALL BETS",
+            "value": "60-46 (+21% ROI)"
+           },
+           {
+            "label": "CFB TOTALS - ALL BETS",
+            "value": "21-14 (+34% ROI) | last 30 days 11-5 (+34%)"
+           },
+           {
+            "label": "AT THIS SIZE (1x)",
+            "value": "15-8 (65%, 23 bets)"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN CFB",
+            "value": "12-5 (17 bets) | last 30 days 5-1 (6)",
+            "tag": {
+             "t": "not a press tonight (1.4x)",
+             "c": "grey"
+            }
+           }
+          ],
+          "status": {
+           "t": "COLD",
+           "c": "red"
+          },
+          "same": null,
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "against": {
+        "team": "Under",
+        "rows": [
+         {
+          "team": "Under",
+          "wallet": "forecastication4 #4c8ed9",
+          "wid": "4c8ed9",
+          "market": "UNDER 44.5 -104",
+          "mk": "TOTAL",
+          "record": "22-16",
+          "roi": 4,
+          "dollars": 627,
+          "note": "0.6x usual, L10 5-5",
+          "recs": [
+           {
+            "label": "CFB - ALL BETS",
+            "value": "94-74 (+11% ROI)"
+           },
+           {
+            "label": "CFB TOTALS - ALL BETS",
+            "value": "22-16 (+4% ROI) | last 30 days 3-7 (-68%)"
+           },
+           {
+            "label": "AT THIS SIZE (0.5x)",
+            "value": "13-17 (43%, 30 bets) - needs 55% at this price, not a recommendation"
+           },
+           {
+            "label": "WHEN PRESSING (1.5x+ usual) IN CFB",
+            "value": "24-16 (40 bets) | last 30 days 3-4 (7)",
+            "tag": {
+             "t": "not a press tonight (0.6x)",
+             "c": "grey"
+            }
+           }
+          ],
+          "status": {
+           "t": "COLD - not counted",
+           "c": "red"
+          },
+          "same": null,
+          "recLabel": "CFB TOTAL · all-time record"
+         }
+        ]
+       },
+       "moneyBar": [
+        {
+         "team": "Over",
+         "dollars": 1140,
+         "pct": 100,
+         "c": "green"
+        },
+        {
+         "team": "Under - $627 cold, not counted",
+         "dollars": 0,
+         "pct": 0,
+         "c": "grey"
+        }
+       ],
+       "confidence": 8,
+       "callout": {
+        "plain": "21-14 (+34%) wallet on Over. ",
+        "highlight": "Nothing counted against it (cold money on Under)."
+       },
+       "footerLabel": "SHARP FLOW READ"
+      }
+     ]
+    }
+   ],
+   "legend": "Not counted (negative market ROI or cold last 30 days): Under 44.5 $627 (cold form 3-7 L30 here, -68% ROI) | Confidence (0-9): how clean the read is - a bigger ROI edge and a deeper sample push it up, a contradicted or thin signal pulls it down. Not a win probability. Quality wallet = 10+ bets here at +15% ROI. ★ = good tail",
+   "footer": "Wallet money, not a pick. Leans, not guarantees"
+  }
+ ]
+}
