@@ -16,7 +16,7 @@
    "maxVsUsual": 4,
    "maxDollars": 9909,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Seattle Kraken at Vancouver Canucks|TOTAL|Over 6.5": {
    "sport": "NHL",
@@ -32,7 +32,7 @@
    "maxVsUsual": 2.9,
    "maxDollars": 1506,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "76ers at Suns|SPREAD|76ers +4.5": {
    "sport": "NBA",
@@ -48,7 +48,7 @@
    "maxVsUsual": 1.9,
    "maxDollars": 4999,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Pelicans at Pistons|ML|Pistons": {
    "sport": "NBA",
@@ -63,6 +63,87 @@
    ],
    "maxVsUsual": 1.1,
    "maxDollars": 3080,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Rockets at Warriors|TOTAL|Over": {
+   "sport": "NBA",
+   "matchup": "Rockets at Warriors",
+   "market": "TOTAL",
+   "pick": "Over",
+   "kickoffEt": "Wed, Dec 30, 10:10 PM",
+   "firstSeenAt": "2026-12-30T18:56:01.883Z",
+   "firstPrice": "-100",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.9,
+   "maxDollars": 4999,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Oregon Ducks at Ohio State Buckeyes|SPREAD|Oregon Ducks +8.5": {
+   "sport": "CBB",
+   "matchup": "Oregon Ducks at Ohio State Buckeyes",
+   "market": "SPREAD",
+   "pick": "Oregon Ducks +8.5",
+   "kickoffEt": "Wed, Dec 30, 4:00 PM",
+   "firstSeenAt": "2026-12-30T18:56:01.883Z",
+   "firstPrice": "+117",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 3.5,
+   "maxDollars": 1840,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Colorado Avalanche at Utah|ML|Colorado Avalanche": {
+   "sport": "NHL",
+   "matchup": "Colorado Avalanche at Utah",
+   "market": "ML",
+   "pick": "Colorado Avalanche",
+   "kickoffEt": "Thu, Dec 31, 6:10 PM",
+   "firstSeenAt": "2026-12-30T18:56:01.883Z",
+   "firstPrice": "-127",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.1,
+   "maxDollars": 1261,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Penn State at Kentucky|TOTAL|Over 42.5": {
+   "sport": "CFB",
+   "matchup": "Penn State at Kentucky",
+   "market": "TOTAL",
+   "pick": "Over 42.5",
+   "kickoffEt": "Wed, Dec 30, 3:00 PM",
+   "firstSeenAt": "2026-12-30T18:56:01.883Z",
+   "firstPrice": "-133",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.4,
+   "maxDollars": 1140,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "76ers at Suns|TOTAL|Over 219.5": {
+   "sport": "NBA",
+   "matchup": "76ers at Suns",
+   "market": "TOTAL",
+   "pick": "Over 219.5",
+   "kickoffEt": "Wed, Dec 30, 9:10 PM",
+   "firstSeenAt": "2026-12-30T18:56:01.883Z",
+   "firstPrice": "-117",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 3999,
    "opposedSeen": false,
    "snapshots": 1
   }
