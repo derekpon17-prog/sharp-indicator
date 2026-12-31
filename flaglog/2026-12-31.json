@@ -16,7 +16,7 @@
    "maxVsUsual": 6.4,
    "maxDollars": 15780,
    "opposedSeen": false,
-   "snapshots": 4
+   "snapshots": 6
   },
   "Magic at Pacers|TOTAL|Under 217.5": {
    "sport": "NBA",
@@ -81,7 +81,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 1261,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Spurs at Hornets|TOTAL|Under 208.5": {
    "sport": "NBA",
@@ -195,7 +195,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 2750,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Ravens at Bengals|SPREAD|Bengals": {
    "sport": "NFL",
@@ -208,12 +208,13 @@
    "tags": [
     "STRONG_UNOPPOSED",
     "SIZED_2X",
-    "SIZED_UP"
+    "SIZED_UP",
+    "STRONG_VS_STRONG"
    ],
-   "maxVsUsual": 3.4,
-   "maxDollars": 9190,
-   "opposedSeen": false,
-   "snapshots": 3
+   "maxVsUsual": 5.5,
+   "maxDollars": 12323,
+   "opposedSeen": true,
+   "snapshots": 6
   },
   "USC at Ole Miss|SPREAD|Ole Miss -3.5": {
    "sport": "CFB",
@@ -230,7 +231,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 1272,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Spurs at Hornets|SPREAD|Hornets": {
    "sport": "NBA",
@@ -259,10 +260,10 @@
    "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 2.9,
-   "maxDollars": 1755,
+   "maxVsUsual": 3.3,
+   "maxDollars": 1995,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Florida at Nebraska|ML|Florida": {
    "sport": "CFB",
@@ -310,7 +311,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 4824,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "SMU at UCLA|ML|UCLA": {
    "sport": "CFB",
@@ -325,6 +326,103 @@
    ],
    "maxVsUsual": 1.1,
    "maxDollars": 1365,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Ravens at Bengals|SPREAD|Ravens": {
+   "sport": "NFL",
+   "matchup": "Ravens at Bengals",
+   "market": "SPREAD",
+   "pick": "Ravens",
+   "kickoffEt": "Thu, Dec 31, 8:16 PM",
+   "firstSeenAt": "2026-12-31T23:15:55.963Z",
+   "firstPrice": "+104",
+   "tags": [
+    "STRONG_VS_STRONG"
+   ],
+   "maxVsUsual": 0.1,
+   "maxDollars": 8617,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Lakers at Pelicans|SPREAD|Lakers -10.5": {
+   "sport": "NBA",
+   "matchup": "Lakers at Pelicans",
+   "market": "SPREAD",
+   "pick": "Lakers -10.5",
+   "kickoffEt": "Thu, Dec 31, 8:10 PM",
+   "firstSeenAt": "2026-12-31T23:15:55.963Z",
+   "firstPrice": "-100",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.9,
+   "maxDollars": 5731,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Knicks at Suns|ML|Knicks": {
+   "sport": "NBA",
+   "matchup": "Knicks at Suns",
+   "market": "ML",
+   "pick": "Knicks",
+   "kickoffEt": "Thu, Dec 31, 9:11 PM",
+   "firstSeenAt": "2026-12-31T23:15:55.963Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 3.5,
+   "maxDollars": 2902,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Nuggets at Timberwolves|ML|Nuggets": {
+   "sport": "NBA",
+   "matchup": "Nuggets at Timberwolves",
+   "market": "ML",
+   "pick": "Nuggets",
+   "kickoffEt": "Thu, Dec 31, 4:08 PM",
+   "firstSeenAt": "2026-12-31T23:15:55.963Z",
+   "firstPrice": "-127",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 3.4,
+   "maxDollars": 17033,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Marquette Golden Eagles at Creighton Bluejays|SPREAD|Marquette Golden Eagles +2.5": {
+   "sport": "CBB",
+   "matchup": "Marquette Golden Eagles at Creighton Bluejays",
+   "market": "SPREAD",
+   "pick": "Marquette Golden Eagles +2.5",
+   "kickoffEt": "Thu, Dec 31, 5:02 PM",
+   "firstSeenAt": "2026-12-31T23:15:55.963Z",
+   "firstPrice": "-113",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.7,
+   "maxDollars": 4999,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Nets at Kings|ML|Nets": {
+   "sport": "NBA",
+   "matchup": "Nets at Kings",
+   "market": "ML",
+   "pick": "Nets",
+   "kickoffEt": "Thu, Dec 31, 6:10 PM",
+   "firstSeenAt": "2026-12-31T23:15:55.963Z",
+   "firstPrice": "-187",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.7,
+   "maxDollars": 4359,
    "opposedSeen": false,
    "snapshots": 1
   }
