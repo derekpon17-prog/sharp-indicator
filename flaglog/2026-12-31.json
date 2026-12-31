@@ -16,7 +16,7 @@
    "maxVsUsual": 6.4,
    "maxDollars": 15780,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Magic at Pacers|TOTAL|Under 217.5": {
    "sport": "NBA",
@@ -33,7 +33,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 4000,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Montreal Canadiens at Tampa Bay Lightning|SPREAD|Tampa Bay Lightning +1.5": {
    "sport": "NHL",
@@ -49,7 +49,7 @@
    "maxVsUsual": 2.7,
    "maxDollars": 1440,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Florida International Golden Panthers at New Mexico State Aggies|TOTAL|Under 154.5": {
    "sport": "CBB",
@@ -65,7 +65,7 @@
    "maxVsUsual": 2.3,
    "maxDollars": 1422,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Colorado Avalanche at Utah|ML|Colorado Avalanche": {
    "sport": "NHL",
@@ -81,7 +81,7 @@
    "maxVsUsual": 2.1,
    "maxDollars": 1261,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Spurs at Hornets|TOTAL|Under 208.5": {
    "sport": "NBA",
@@ -108,12 +108,13 @@
    "firstSeenAt": "2026-12-31T15:49:15.358Z",
    "firstPrice": "-355",
    "tags": [
-    "SIZED_15X"
+    "SIZED_15X",
+    "SIZED_UP"
    ],
    "maxVsUsual": 1.9,
    "maxDollars": 4679,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 3
   },
   "SMU at UCLA|SPREAD|SMU +9.5": {
    "sport": "CFB",
@@ -129,7 +130,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 1663,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Montreal Canadiens at Tampa Bay Lightning|ML|Montreal Canadiens": {
    "sport": "NHL",
@@ -140,12 +141,13 @@
    "firstSeenAt": "2026-12-31T15:49:15.358Z",
    "firstPrice": "-104",
    "tags": [
-    "SIZED_15X"
+    "SIZED_15X",
+    "SIZED_2X"
    ],
-   "maxVsUsual": 1.7,
-   "maxDollars": 1078,
+   "maxVsUsual": 2.8,
+   "maxDollars": 1778,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Ravens at Bengals|SPREAD|Bengals -9.5": {
    "sport": "NFL",
@@ -177,7 +179,7 @@
    "maxVsUsual": 1.1,
    "maxDollars": 2760,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Heat at Thunder|ML|Thunder": {
    "sport": "NBA",
@@ -192,6 +194,137 @@
    ],
    "maxVsUsual": 1.1,
    "maxDollars": 2750,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Ravens at Bengals|SPREAD|Bengals": {
+   "sport": "NFL",
+   "matchup": "Ravens at Bengals",
+   "market": "SPREAD",
+   "pick": "Bengals",
+   "kickoffEt": "Thu, Dec 31, 8:16 PM",
+   "firstSeenAt": "2026-12-31T18:53:03.662Z",
+   "firstPrice": "+127",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_2X",
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 3.4,
+   "maxDollars": 9190,
+   "opposedSeen": false,
+   "snapshots": 3
+  },
+  "USC at Ole Miss|SPREAD|Ole Miss -3.5": {
+   "sport": "CFB",
+   "matchup": "USC at Ole Miss",
+   "market": "SPREAD",
+   "pick": "Ole Miss -3.5",
+   "kickoffEt": "Thu, Dec 31, 3:45 PM",
+   "firstSeenAt": "2026-12-31T18:53:03.662Z",
+   "firstPrice": "-124",
+   "tags": [
+    "STRONG_UNOPPOSED",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.7,
+   "maxDollars": 1272,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Spurs at Hornets|SPREAD|Hornets": {
+   "sport": "NBA",
+   "matchup": "Spurs at Hornets",
+   "market": "SPREAD",
+   "pick": "Hornets",
+   "kickoffEt": "Thu, Dec 31, 1:11 PM",
+   "firstSeenAt": "2026-12-31T18:53:03.662Z",
+   "firstPrice": null,
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 4.2,
+   "maxDollars": 15297,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Minnesota Wild at Pittsburgh Penguins|ML|Minnesota Wild": {
+   "sport": "NHL",
+   "matchup": "Minnesota Wild at Pittsburgh Penguins",
+   "market": "ML",
+   "pick": "Minnesota Wild",
+   "kickoffEt": "Fri, Jan 1, 6:10 PM",
+   "firstSeenAt": "2026-12-31T18:53:03.662Z",
+   "firstPrice": "-188",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.9,
+   "maxDollars": 1755,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Florida at Nebraska|ML|Florida": {
+   "sport": "CFB",
+   "matchup": "Florida at Nebraska",
+   "market": "ML",
+   "pick": "Florida",
+   "kickoffEt": "Thu, Dec 31, 12:03 PM",
+   "firstSeenAt": "2026-12-31T18:53:03.662Z",
+   "firstPrice": "-113",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.9,
+   "maxDollars": 1325,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Troy Trojans at Appalachian State Mountaineers|SPREAD|Appalachian State Mountaineers -7.5": {
+   "sport": "CBB",
+   "matchup": "Troy Trojans at Appalachian State Mountaineers",
+   "market": "SPREAD",
+   "pick": "Appalachian State Mountaineers -7.5",
+   "kickoffEt": "Thu, Dec 31, 1:02 PM",
+   "firstSeenAt": "2026-12-31T18:53:03.662Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.9,
+   "maxDollars": 1190,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Vikings at Jets|SPREAD|Jets +4.5": {
+   "sport": "NFL",
+   "matchup": "Vikings at Jets",
+   "market": "SPREAD",
+   "pick": "Jets +4.5",
+   "kickoffEt": "Sun, Jan 3, 1:01 PM",
+   "firstSeenAt": "2026-12-31T18:53:03.662Z",
+   "firstPrice": "-111",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 4824,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "SMU at UCLA|ML|UCLA": {
+   "sport": "CFB",
+   "matchup": "SMU at UCLA",
+   "market": "ML",
+   "pick": "UCLA",
+   "kickoffEt": "Thu, Dec 31, 2:00 PM",
+   "firstSeenAt": "2026-12-31T18:53:03.662Z",
+   "firstPrice": "-355",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.1,
+   "maxDollars": 1365,
    "opposedSeen": false,
    "snapshots": 1
   }

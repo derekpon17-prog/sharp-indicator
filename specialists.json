@@ -1,8 +1,50 @@
 {
  "date": "2026-12-31",
- "scannedAt": "2026-12-31T15:29:25.817Z",
+ "scannedAt": "2026-12-31T18:38:40.174Z",
  "sports": {
   "NFL": [
+   {
+    "id": "7ef139",
+    "gap": 17.9,
+    "overall": "216-227",
+    "sport": "6-3",
+    "returnPct": 26.5,
+    "last10": "6-3",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Ravens at Bengals",
+      "market": "SPREAD",
+      "pick": "Bengals",
+      "line": -13.5,
+      "price": "+127",
+      "dollars": 7735,
+      "vsUsual": 3.4,
+      "vsUsualAll": 0.6
+     }
+    ]
+   },
+   {
+    "id": "4ab0f8",
+    "gap": 7.8,
+    "overall": "59-12",
+    "sport": "10-1",
+    "returnPct": 31,
+    "last10": "9-1",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Ravens at Bengals",
+      "market": "ML",
+      "pick": "Bengals",
+      "line": null,
+      "price": "-525",
+      "dollars": 1071,
+      "vsUsual": 0.7,
+      "vsUsualAll": 0.5
+     }
+    ]
+   },
    {
     "id": "bc44b0",
     "gap": 3,
@@ -13,14 +55,66 @@
     "bettingBig": false,
     "tonight": [
      {
+      "matchup": "Giants at Cowboys",
+      "market": "SPREAD",
+      "pick": "Cowboys -3.5",
+      "line": -3.5,
+      "price": "+133",
+      "dollars": 826,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.5
+     },
+     {
       "matchup": "Ravens at Bengals",
       "market": "SPREAD",
-      "pick": "Bengals -9.5",
+      "pick": "Bengals",
       "line": -9.5,
       "price": "-121",
       "dollars": 9190,
       "vsUsual": 1.4,
       "vsUsualAll": 5.5
+     }
+    ]
+   },
+   {
+    "id": "fd66fc",
+    "gap": 0,
+    "overall": "7-3",
+    "sport": "7-3",
+    "returnPct": 48.9,
+    "last10": "7-3",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Ravens at Bengals",
+      "market": "TOTAL",
+      "pick": "Over 50.5",
+      "line": 50.5,
+      "price": "-122",
+      "dollars": 500,
+      "vsUsual": 0.5,
+      "vsUsualAll": 0.1
+     }
+    ]
+   },
+   {
+    "id": "c772ae",
+    "gap": -0.3,
+    "overall": "31-19",
+    "sport": "29-18",
+    "returnPct": 31,
+    "last10": "5-5",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Vikings at Jets",
+      "market": "SPREAD",
+      "pick": "Jets +4.5",
+      "line": 4.5,
+      "price": "-111",
+      "dollars": 4824,
+      "vsUsual": 1.1,
+      "vsUsualAll": 2.6
      }
     ]
    }
@@ -61,10 +155,52 @@
       "market": "ML",
       "pick": "Spurs",
       "line": null,
-      "price": "-355",
-      "dollars": 780,
-      "vsUsual": 0.7,
-      "vsUsualAll": 0.3
+      "price": "-285",
+      "dollars": 1480,
+      "vsUsual": 1.4,
+      "vsUsualAll": 0.5
+     }
+    ]
+   },
+   {
+    "id": "cd36dd",
+    "gap": 8.8,
+    "overall": "51-47",
+    "sport": "28-18",
+    "returnPct": 6.2,
+    "last10": "9-1",
+    "bettingBig": true,
+    "tonight": [
+     {
+      "matchup": "Spurs at Hornets",
+      "market": "SPREAD",
+      "pick": "Hornets",
+      "line": null,
+      "price": null,
+      "dollars": 15297,
+      "vsUsual": 4.2,
+      "vsUsualAll": 31.3
+     }
+    ]
+   },
+   {
+    "id": "4ab0f8",
+    "gap": 4.9,
+    "overall": "59-12",
+    "sport": "22-3",
+    "returnPct": 14.4,
+    "last10": "9-1",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Bucks at Hawks",
+      "market": "ML",
+      "pick": "Hawks",
+      "line": null,
+      "price": "-400",
+      "dollars": 1112,
+      "vsUsual": 0.9,
+      "vsUsualAll": 0.5
      }
     ]
    },
@@ -80,22 +216,12 @@
      {
       "matchup": "Spurs at Hornets",
       "market": "TOTAL",
-      "pick": "Over 207.5",
-      "line": 207.5,
-      "price": "-104",
-      "dollars": 1200,
+      "pick": "Over",
+      "line": null,
+      "price": null,
+      "dollars": 1755,
       "vsUsual": 0.4,
       "vsUsualAll": 1
-     },
-     {
-      "matchup": "Bucks at Hawks",
-      "market": "SPREAD",
-      "pick": "Bucks +10.5",
-      "line": 10.5,
-      "price": "+103",
-      "dollars": 550,
-      "vsUsual": 0.2,
-      "vsUsualAll": 0.4
      },
      {
       "matchup": "Magic at Pacers",
@@ -118,51 +244,30 @@
       "vsUsualAll": 0.6
      }
     ]
-   },
-   {
-    "id": "51176e",
-    "gap": 0.9,
-    "overall": "329-267",
-    "sport": "96-75",
-    "returnPct": 9.4,
-    "last10": "3-7",
-    "bettingBig": true,
-    "tonight": [
-     {
-      "matchup": "Spurs at Hornets",
-      "market": "TOTAL",
-      "pick": "Under 208.5",
-      "line": 208.5,
-      "price": "-113",
-      "dollars": 4999,
-      "vsUsual": 1.9,
-      "vsUsualAll": 3.9
-     }
-    ]
-   },
-   {
-    "id": "76b487",
-    "gap": 0,
-    "overall": "27-22",
-    "sport": "27-22",
-    "returnPct": 3.3,
-    "last10": "7-3",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Knicks at Suns",
-      "market": "TOTAL",
-      "pick": "Under 213.5",
-      "line": 213.5,
-      "price": "+108",
-      "dollars": 960,
-      "vsUsual": 1.2,
-      "vsUsualAll": 0.3
-     }
-    ]
    }
   ],
   "NHL": [
+   {
+    "id": "40d814",
+    "gap": 18.9,
+    "overall": "167-170",
+    "sport": "13-6",
+    "returnPct": 51.7,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Minnesota Wild at Pittsburgh Penguins",
+      "market": "ML",
+      "pick": "Pittsburgh Penguins",
+      "line": null,
+      "price": "+179",
+      "dollars": 920,
+      "vsUsual": 0.8,
+      "vsUsualAll": 0.5
+     }
+    ]
+   },
    {
     "id": "0cd77e",
     "gap": 5.9,
@@ -181,6 +286,27 @@
       "dollars": 999,
       "vsUsual": 0.6,
       "vsUsualAll": 3.7
+     }
+    ]
+   },
+   {
+    "id": "ab4b6e",
+    "gap": 3.3,
+    "overall": "434-363",
+    "sport": "63-46",
+    "returnPct": 8.9,
+    "last10": "6-4",
+    "bettingBig": false,
+    "tonight": [
+     {
+      "matchup": "Carolina Hurricanes at Detroit Red Wings",
+      "market": "ML",
+      "pick": "Detroit Red Wings",
+      "line": null,
+      "price": "+245",
+      "dollars": 4638,
+      "vsUsual": 0.1,
+      "vsUsualAll": 0.1
      }
     ]
    },
@@ -223,48 +349,16 @@
       "dollars": 1261,
       "vsUsual": 2.1,
       "vsUsualAll": 0.6
-     }
-    ]
-   },
-   {
-    "id": "eca4ae",
-    "gap": -0.7,
-    "overall": "48-35",
-    "sport": "12-9",
-    "returnPct": 7.2,
-    "last10": "5-5",
-    "bettingBig": true,
-    "tonight": [
+     },
      {
-      "matchup": "Montreal Canadiens at Tampa Bay Lightning",
+      "matchup": "Minnesota Wild at Pittsburgh Penguins",
       "market": "ML",
-      "pick": "Montreal Canadiens",
+      "pick": "Minnesota Wild",
       "line": null,
-      "price": "-104",
-      "dollars": 1078,
-      "vsUsual": 1.7,
-      "vsUsualAll": 0.5
-     }
-    ]
-   },
-   {
-    "id": "b70cbc",
-    "gap": -0.9,
-    "overall": "126-96",
-    "sport": "19-15",
-    "returnPct": 40.5,
-    "last10": "6-4",
-    "bettingBig": false,
-    "tonight": [
-     {
-      "matchup": "Colorado Avalanche at Utah",
-      "market": "ML",
-      "pick": "Colorado Avalanche",
-      "line": null,
-      "price": "-117",
-      "dollars": 21428,
-      "vsUsual": 0.6,
-      "vsUsualAll": 0.9
+      "price": "-188",
+      "dollars": 1755,
+      "vsUsual": 2.9,
+      "vsUsualAll": 0.8
      }
     ]
    }
@@ -292,23 +386,23 @@
     ]
    },
    {
-    "id": "7ce881",
-    "gap": 3.6,
-    "overall": "44-16",
-    "sport": "10-3",
-    "returnPct": 9.9,
-    "last10": "8-2",
-    "bettingBig": false,
+    "id": "5c2194",
+    "gap": 5.7,
+    "overall": "114-110",
+    "sport": "30-23",
+    "returnPct": 3.5,
+    "last10": "6-4",
+    "bettingBig": true,
     "tonight": [
      {
       "matchup": "Florida at Nebraska",
-      "market": "SPREAD",
-      "pick": "Nebraska +8.5",
-      "line": 8.5,
-      "price": "-327",
-      "dollars": 2941,
-      "vsUsual": 0.8,
-      "vsUsualAll": 0.8
+      "market": "ML",
+      "pick": "Florida",
+      "line": null,
+      "price": "-113",
+      "dollars": 1325,
+      "vsUsual": 1.9,
+      "vsUsualAll": 0.9
      }
     ]
    },
@@ -355,23 +449,23 @@
     ]
    },
    {
-    "id": "70be3f",
-    "gap": 1,
-    "overall": "951-750",
-    "sport": "62-47",
-    "returnPct": 20.1,
-    "last10": "4-6",
+    "id": "bc44b0",
+    "gap": 1.2,
+    "overall": "459-376",
+    "sport": "64-50",
+    "returnPct": 13.8,
+    "last10": "6-4",
     "bettingBig": false,
     "tonight": [
      {
-      "matchup": "SMU at UCLA",
-      "market": "SPREAD",
-      "pick": "UCLA -8.5",
-      "line": -8.5,
-      "price": "-108",
-      "dollars": 769,
-      "vsUsual": 0.9,
-      "vsUsualAll": 7.3
+      "matchup": "USC at Ole Miss",
+      "market": "TOTAL",
+      "pick": "Over 69.5",
+      "line": 69.5,
+      "price": "+118",
+      "dollars": 559,
+      "vsUsual": 0.2,
+      "vsUsualAll": 0.3
      }
     ]
    }
@@ -387,6 +481,16 @@
     "bettingBig": true,
     "tonight": [
      {
+      "matchup": "Troy Trojans at Appalachian State Mountaineers",
+      "market": "SPREAD",
+      "pick": "Appalachian State Mountaineers -7.5",
+      "line": -7.5,
+      "price": "-108",
+      "dollars": 1190,
+      "vsUsual": 1.9,
+      "vsUsualAll": 0.7
+     },
+     {
       "matchup": "Western Kentucky Hilltoppers at Kennesaw State Owls",
       "market": "ML",
       "pick": "Western Kentucky Hilltoppers",
@@ -397,16 +501,6 @@
       "vsUsualAll": 0.4
      },
      {
-      "matchup": "UC Santa Barbara Gauchos at California Baptist Lancers",
-      "market": "SPREAD",
-      "pick": "California Baptist Lancers +8.5",
-      "line": 8.5,
-      "price": "-100",
-      "dollars": 546,
-      "vsUsual": 0.9,
-      "vsUsualAll": 0.3
-     },
-     {
       "matchup": "Florida International Golden Panthers at New Mexico State Aggies",
       "market": "TOTAL",
       "pick": "Under 154.5",
@@ -415,6 +509,16 @@
       "dollars": 1422,
       "vsUsual": 2.3,
       "vsUsualAll": 0.9
+     },
+     {
+      "matchup": "UC Santa Barbara Gauchos at California Baptist Lancers",
+      "market": "SPREAD",
+      "pick": "California Baptist Lancers +8.5",
+      "line": 8.5,
+      "price": "-100",
+      "dollars": 546,
+      "vsUsual": 0.9,
+      "vsUsualAll": 0.3
      },
      {
       "matchup": "Southeast Missouri State Redhawks at Eastern Illinois Panthers",
