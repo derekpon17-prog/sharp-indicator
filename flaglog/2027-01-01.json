@@ -16,7 +16,7 @@
    "maxVsUsual": 6.4,
    "maxDollars": 15780,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Spurs at Wizards|SPREAD|Spurs": {
    "sport": "NBA",
@@ -32,7 +32,7 @@
    "maxVsUsual": 1,
    "maxDollars": 3850,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Celtics at Jazz|SPREAD|Celtics -7.5": {
    "sport": "NBA",
@@ -48,7 +48,7 @@
    "maxVsUsual": 0.8,
    "maxDollars": 2080,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Mavericks at Rockets|SPREAD|Mavericks +14.5": {
    "sport": "NBA",
@@ -64,7 +64,7 @@
    "maxVsUsual": 1.3,
    "maxDollars": 1907,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Celtics at Jazz|TOTAL|Under 225.5": {
    "sport": "NBA",
@@ -81,7 +81,7 @@
    "maxVsUsual": 1.2,
    "maxDollars": 1000,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Texas at Wake Forest|ML|Texas": {
    "sport": "CFB",
@@ -97,7 +97,7 @@
    "maxVsUsual": 3.9,
    "maxDollars": 1390,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Minnesota Wild at Pittsburgh Penguins|ML|Minnesota Wild": {
    "sport": "NHL",
@@ -113,7 +113,7 @@
    "maxVsUsual": 3.2,
    "maxDollars": 1995,
    "opposedSeen": true,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Chiefs at Chargers|ML|Chiefs": {
    "sport": "NFL",
@@ -129,7 +129,7 @@
    "maxVsUsual": 3.2,
    "maxDollars": 1560,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Iowa at Notre Dame|ML|Notre Dame": {
    "sport": "CFB",
@@ -145,7 +145,7 @@
    "maxVsUsual": 2,
    "maxDollars": 7021,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Celtics at Jazz|ML|Celtics": {
    "sport": "NBA",
@@ -161,7 +161,7 @@
    "maxVsUsual": 1.7,
    "maxDollars": 4439,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Iowa at Notre Dame|SPREAD|Notre Dame": {
    "sport": "CFB",
@@ -193,7 +193,7 @@
    "maxVsUsual": 1.4,
    "maxDollars": 3700,
    "opposedSeen": false,
-   "snapshots": 1
+   "snapshots": 2
   },
   "Magic at Pistons|ML|Pistons": {
    "sport": "NBA",
@@ -208,8 +208,8 @@
    ],
    "maxVsUsual": 1.4,
    "maxDollars": 3645,
-   "opposedSeen": false,
-   "snapshots": 1
+   "opposedSeen": true,
+   "snapshots": 2
   },
   "Vikings at Jets|SPREAD|Jets +4.5": {
    "sport": "NFL",
@@ -224,6 +224,70 @@
    ],
    "maxVsUsual": 1.1,
    "maxDollars": 4824,
+   "opposedSeen": false,
+   "snapshots": 2
+  },
+  "Boston Bruins at Chicago Blackhawks|ML|Boston Bruins": {
+   "sport": "NHL",
+   "matchup": "Boston Bruins at Chicago Blackhawks",
+   "market": "ML",
+   "pick": "Boston Bruins",
+   "kickoffEt": "Fri, Jan 1, 3:10 PM",
+   "firstSeenAt": "2027-01-01T18:54:35.672Z",
+   "firstPrice": "-127",
+   "tags": [
+    "STRONG_UNOPPOSED"
+   ],
+   "maxVsUsual": 0.9,
+   "maxDollars": 3500,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Texas at Wake Forest|SPREAD|Wake Forest": {
+   "sport": "CFB",
+   "matchup": "Texas at Wake Forest",
+   "market": "SPREAD",
+   "pick": "Wake Forest",
+   "kickoffEt": "Fri, Jan 1, 8:00 PM",
+   "firstSeenAt": "2027-01-01T18:54:35.672Z",
+   "firstPrice": "-108",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.5,
+   "maxDollars": 27579,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Clippers at Raptors|TOTAL|Over 217.5": {
+   "sport": "NBA",
+   "matchup": "Clippers at Raptors",
+   "market": "TOTAL",
+   "pick": "Over 217.5",
+   "kickoffEt": "Fri, Jan 1, 7:40 PM",
+   "firstSeenAt": "2027-01-01T18:54:35.672Z",
+   "firstPrice": "-121",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.7,
+   "maxDollars": 1111,
+   "opposedSeen": true,
+   "snapshots": 1
+  },
+  "Texas at Wake Forest|TOTAL|Over 45.5": {
+   "sport": "CFB",
+   "matchup": "Texas at Wake Forest",
+   "market": "TOTAL",
+   "pick": "Over 45.5",
+   "kickoffEt": "Fri, Jan 1, 8:00 PM",
+   "firstSeenAt": "2027-01-01T18:54:35.672Z",
+   "firstPrice": "+113",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.3,
+   "maxDollars": 4667,
    "opposedSeen": false,
    "snapshots": 1
   }
