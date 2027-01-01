@@ -94,10 +94,10 @@
    "tags": [
     "SIZED_2X"
    ],
-   "maxVsUsual": 3.9,
+   "maxVsUsual": 4.1,
    "maxDollars": 1390,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Minnesota Wild at Pittsburgh Penguins|ML|Minnesota Wild": {
    "sport": "NHL",
@@ -113,7 +113,7 @@
    "maxVsUsual": 3.2,
    "maxDollars": 1995,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Chiefs at Chargers|ML|Chiefs": {
    "sport": "NFL",
@@ -129,7 +129,7 @@
    "maxVsUsual": 3.2,
    "maxDollars": 1560,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Iowa at Notre Dame|ML|Notre Dame": {
    "sport": "CFB",
@@ -158,10 +158,10 @@
    "tags": [
     "SIZED_15X"
    ],
-   "maxVsUsual": 1.7,
+   "maxVsUsual": 1.8,
    "maxDollars": 4439,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Iowa at Notre Dame|SPREAD|Notre Dame": {
    "sport": "CFB",
@@ -188,12 +188,13 @@
    "firstSeenAt": "2027-01-01T15:46:28.556Z",
    "firstPrice": "-285",
    "tags": [
-    "SIZED_UP"
+    "SIZED_UP",
+    "SIZED_15X"
    ],
-   "maxVsUsual": 1.4,
+   "maxVsUsual": 1.5,
    "maxDollars": 3700,
    "opposedSeen": false,
-   "snapshots": 2
+   "snapshots": 3
   },
   "Magic at Pistons|ML|Pistons": {
    "sport": "NBA",
@@ -204,12 +205,13 @@
    "firstSeenAt": "2027-01-01T15:46:28.556Z",
    "firstPrice": "-228",
    "tags": [
-    "SIZED_UP"
+    "SIZED_UP",
+    "SIZED_15X"
    ],
-   "maxVsUsual": 1.4,
+   "maxVsUsual": 1.5,
    "maxDollars": 3645,
    "opposedSeen": true,
-   "snapshots": 2
+   "snapshots": 4
   },
   "Vikings at Jets|SPREAD|Jets +4.5": {
    "sport": "NFL",
@@ -256,8 +258,8 @@
    ],
    "maxVsUsual": 2.5,
    "maxDollars": 27579,
-   "opposedSeen": false,
-   "snapshots": 1
+   "opposedSeen": true,
+   "snapshots": 2
   },
   "Clippers at Raptors|TOTAL|Over 217.5": {
    "sport": "NBA",
@@ -289,6 +291,88 @@
    "maxVsUsual": 1.3,
    "maxDollars": 4667,
    "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Philadelphia Flyers at San Jose Sharks|ML|San Jose Sharks": {
+   "sport": "NHL",
+   "matchup": "Philadelphia Flyers at San Jose Sharks",
+   "market": "ML",
+   "pick": "San Jose Sharks",
+   "kickoffEt": "Fri, Jan 1, 4:08 PM",
+   "firstSeenAt": "2027-01-01T23:18:03.041Z",
+   "firstPrice": "-113",
+   "tags": [
+    "STRONG_VS_STRONG",
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 3,
+   "maxDollars": 2326,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Philadelphia Flyers at San Jose Sharks|ML|Philadelphia Flyers": {
+   "sport": "NHL",
+   "matchup": "Philadelphia Flyers at San Jose Sharks",
+   "market": "ML",
+   "pick": "Philadelphia Flyers",
+   "kickoffEt": "Fri, Jan 1, 4:08 PM",
+   "firstSeenAt": "2027-01-01T23:18:03.041Z",
+   "firstPrice": "-770",
+   "tags": [
+    "STRONG_VS_STRONG",
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.6,
+   "maxDollars": 1770,
+   "opposedSeen": true,
+   "snapshots": 2
+  },
+  "Clippers at Raptors|SPREAD|Raptors": {
+   "sport": "NBA",
+   "matchup": "Clippers at Raptors",
+   "market": "SPREAD",
+   "pick": "Raptors",
+   "kickoffEt": "Fri, Jan 1, 7:40 PM",
+   "firstSeenAt": "2027-01-01T23:18:03.041Z",
+   "firstPrice": "+100",
+   "tags": [
+    "SIZED_2X"
+   ],
+   "maxVsUsual": 2.4,
+   "maxDollars": 2079,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "Giants at Cowboys|ML|Cowboys": {
+   "sport": "NFL",
+   "matchup": "Giants at Cowboys",
+   "market": "ML",
+   "pick": "Cowboys",
+   "kickoffEt": "Sun, Jan 3, 1:01 PM",
+   "firstSeenAt": "2027-01-01T23:18:03.041Z",
+   "firstPrice": "-138",
+   "tags": [
+    "SIZED_15X"
+   ],
+   "maxVsUsual": 1.9,
+   "maxDollars": 5800,
+   "opposedSeen": false,
+   "snapshots": 1
+  },
+  "New Jersey Devils at Anaheim Ducks|ML|New Jersey Devils": {
+   "sport": "NHL",
+   "matchup": "New Jersey Devils at Anaheim Ducks",
+   "market": "ML",
+   "pick": "New Jersey Devils",
+   "kickoffEt": "Fri, Jan 1, 4:08 PM",
+   "firstSeenAt": "2027-01-01T23:18:03.041Z",
+   "firstPrice": "-133",
+   "tags": [
+    "SIZED_UP"
+   ],
+   "maxVsUsual": 1.4,
+   "maxDollars": 1000,
+   "opposedSeen": true,
    "snapshots": 1
   }
  }
